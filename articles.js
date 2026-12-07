@@ -853,5 +853,1245 @@ body:`<p>Technical questions are how interviewers check that you understand acco
 <tr><td>What is an LBO?</td><td>Buying a company using significant borrowed money, repaid from its cash flows</td></tr></tbody></table></div>
 <h2>How to study</h2>
 <p>Learn the three statements first, because almost every other answer builds on them. Then valuation, then specialised topics such as LBOs or M&amp;A accretion and dilution. Use a real company's annual report to trace how the statements link. Interviewers value candidates who can explain concepts simply more than those who recite definitions.</p>
-<div class="note"><b>Practise out loud</b>Technical answers that sound fine in your head often fall apart when spoken. Practise with a friend or record yourself, aiming for clear, structured answers of under a minute each.</div>`}
+<div class="note"><b>Practise out loud</b>Technical answers that sound fine in your head often fall apart when spoken. Practise with a friend or record yourself, aiming for clear, structured answers of under a minute each.</div>`},
+{id:'lump-sum-vs-drip-feed',cat:'investing',date:'2026-08-23',
+title:'Lump sum or drip-feed? Pound-cost averaging explained',
+dek:'If you have a large sum to invest, should it go in all at once or bit by bit? The data favours one answer. Human nature often prefers the other.',
+body:`<p>Suppose you inherit £20,000 or receive a large bonus and plan to invest it for the long term. You can invest it all today, or spread it over several months. Spreading it out is called <strong>pound-cost averaging</strong> (dollar-cost averaging in the US). Both approaches are reasonable. They differ in what they optimise for.</p>
+<h2>What the data says</h2>
+<p>Markets have tended to rise over time. So, on average, money invested sooner has more time in the market and ends higher. Vanguard's research across US, UK and Australian markets found that investing a lump sum immediately beat spreading it over twelve months roughly two-thirds of the time. The longer the drip-feed period, the larger the average shortfall.</p>
+<h2>Why drip-feeding is still popular</h2>
+<p>The case for averaging is about regret, not returns. Investing everything the day before a 30% fall is painful, and the fear of that moment stops many people from investing at all. Drip-feeding limits the worst-case regret: if markets fall early, later instalments buy at lower prices. For someone who would otherwise keep the money in cash indefinitely, averaging is far better than waiting.</p>
+<h2>How averaging smooths prices</h2>
+<div class="scroll"><table><thead><tr><th>Month</th><th class="n">Invested</th><th class="n">Price per unit</th><th class="n">Units bought</th></tr></thead><tbody>
+<tr><td>1</td><td class="n">£1,000</td><td class="n">£10.00</td><td class="n">100.0</td></tr>
+<tr><td>2</td><td class="n">£1,000</td><td class="n">£8.00</td><td class="n">125.0</td></tr>
+<tr><td>3</td><td class="n">£1,000</td><td class="n">£12.50</td><td class="n">80.0</td></tr>
+<tr><td>Total</td><td class="n">£3,000</td><td class="n">Average £10.17</td><td class="n">305.0</td></tr></tbody></table></div>
+<p class="cap">Illustrative. Average cost per unit was £9.84 (£3,000 ÷ 305), below the simple average price of £10.17, because more units were bought when the price was low.</p>
+<p>That effect is real but modest, and it only helps relative to buying at the average price. It does not beat investing everything at the start of a rising market.</p>
+<h2>The difference between averaging and regular investing</h2>
+<p>Most people already pound-cost average without choosing to: they invest a slice of each month's salary. That is not a strategy decision; it is simply investing money as it arrives, which is the right thing to do. The real decision only arises when you hold a lump sum that is available now.</p>
+<h2>A practical middle path</h2>
+<ul><li><strong>If you are comfortable with risk:</strong> invest the lump sum at once, in line with your chosen asset allocation.</li><li><strong>If you are nervous:</strong> invest half now and the rest over three to six months on fixed dates, set up as automatic purchases so you cannot hesitate.</li><li><strong>If the money is large relative to your existing portfolio:</strong> check that your allocation includes enough bonds or cash to sleep at night. The allocation decision matters more than the timing decision.</li></ul>
+<h2>Costs to watch</h2>
+<p>Some brokers charge per trade. Splitting £12,000 into twelve purchases with a £5 fee each costs £60, which eats into any benefit. Many platforms offer free regular investment plans that avoid this, so check before choosing a schedule.</p>
+<h2>What about waiting for a dip?</h2>
+<p>A third option tempts many people: holding cash until the market falls. The problem is that dips are only obvious in hindsight. Markets often rise for long stretches before any meaningful fall, and the eventual dip may start from a higher level than today. Research on "buy the dip" strategies has generally found they lag simply investing, because the cash spends so much time waiting. If you are going to spread your investment, do it on fixed dates decided in advance, not on your reading of the news. The aim is to remove the decision, not to make a better one.</p>
+<div class="note"><b>The honest summary</b>Lump sum wins more often on returns. Drip-feeding wins on peace of mind. Either beats leaving long-term money in cash while you wait for the perfect moment, which never announces itself.</div>`},
+{id:'market-crashes-history',cat:'investing',date:'2026-07-27',
+title:'What history says about market crashes and recoveries',
+dek:'Crashes feel unprecedented while they happen. Looking back, they follow patterns that long-term investors can plan for.',
+body:`<p>Every few years, stock markets fall sharply. Each time, the cause feels new and the fear feels justified. Studying past crashes does not tell you when the next one comes, but it does show what they tend to look like, how long recovery has taken and what investors who held on experienced.</p>
+<h2>Five crashes worth knowing</h2>
+<div class="scroll"><table><thead><tr><th>Episode</th><th>Trigger</th><th>Approximate US fall</th><th>What followed</th></tr></thead><tbody>
+<tr><td>1929 to 1932</td><td>Speculation, bank failures, policy mistakes</td><td>Close to 90%</td><td>The Great Depression; recovery in nominal prices took decades</td></tr>
+<tr><td>1987, Black Monday</td><td>Programme trading, overvaluation</td><td>About 22% in a single day</td><td>Recovered within about two years</td></tr>
+<tr><td>2000 to 2002</td><td>Dot-com bubble bursting</td><td>About 49% for the S&amp;P 500, far more for the Nasdaq</td><td>A slow recovery over several years</td></tr>
+<tr><td>2007 to 2009</td><td>Global financial crisis</td><td>About 57%</td><td>Long bull market after March 2009</td></tr>
+<tr><td>2020</td><td>Covid-19 pandemic</td><td>About 34% in about a month</td><td>Recovered to new highs within months</td></tr></tbody></table></div>
+<p class="cap">Approximate peak-to-trough falls in US large-company indices, rounded. Other markets had different paths.</p>
+<h2>Patterns that repeat</h2>
+<ul><li><strong>Falls are fast; recoveries are slow.</strong> Markets often lose in months what they took years to build, then spend longer climbing back.</li><li><strong>The best days cluster near the worst ones.</strong> Many of the biggest single-day gains in history came during bear markets. Selling in a panic often means missing the rebound.</li><li><strong>Valuations matter for recovery speed.</strong> The 1929 and 2000 crashes began from very high valuations, and recoveries took far longer than in 1987 or 2020.</li><li><strong>Diversification helps.</strong> After 2000, a US investor who also held smaller companies, value stocks, international shares or bonds recovered much sooner than one holding only large US technology companies.</li></ul>
+<h2>Reinvested dividends change the picture</h2>
+<p>Recovery times quoted in headlines usually use price indices. Including reinvested dividends shortens them, sometimes considerably. An investor who kept contributing during the downturn recovered sooner still, because each contribution bought shares at depressed prices.</p>
+<h2>The 1929 exception, and Japan</h2>
+<p>History also contains warnings. US prices took about a quarter of a century to regain their 1929 peak in nominal terms. Japan's Nikkei index peaked in 1989 and did not regain that level until 2024. Both started from extreme valuations, and both are reminders that a single market can disappoint for decades. Global diversification is the main defence against being in the wrong market at the wrong time.</p>
+<h2>Preparing before the next one</h2>
+<ol><li>Hold an emergency fund so you never need to sell investments in a downturn.</li><li>Choose an allocation you can hold through a 35 to 50% fall in equities.</li><li>Automate contributions so they continue when headlines are worst.</li><li>Write down, now, what you will do in a crash. Usually the answer is "keep going and rebalance".</li></ol>
+<h2>What not to do during a crash</h2>
+<p>Studies of investor behaviour show the same pattern after every crash: money flows out of equity funds near the bottom and returns after prices have recovered. The most damaging decisions are selling everything, stopping regular contributions, and switching to whatever has held up best. A useful habit is to look at your portfolio less often during turbulent periods. Checking daily makes losses feel larger and more urgent than they are for a long-term investor. If the plan was sound before the crash, it is usually still sound during it.</p>
+<div class="note"><b>Perspective in one sentence</b>Over every rolling twenty-year period in modern US market history, a diversified stock portfolio with dividends reinvested ended higher than it started, but not every investor stayed invested long enough to collect.</div>`},
+{id:'risk-is-not-volatility',cat:'investing',date:'2026-06-30',
+title:'Risk is not volatility: drawdowns, sequence risk and permanent loss',
+dek:'Finance textbooks measure risk as price swings. What actually hurts investors is losing money permanently, or at the wrong moment.',
+body:`<p>In academic finance, risk usually means volatility: how much an investment's returns jump around, measured by standard deviation. It is useful because it is easy to calculate. But ask most investors what scares them and the answer is different: losing money they cannot get back, or being forced to sell at the bottom.</p>
+<p>Three kinds of risk matter more than day-to-day swings.</p>
+<h2>1. Permanent loss of capital</h2>
+<p>A diversified index that falls 30% has historically recovered. A single company that falls 90% because its business has failed may never recover. Concentration, leverage and buying assets whose value depends on a story rather than cash flows are the main routes to permanent loss. Diversification and avoiding borrowed money remove most of it.</p>
+<h2>2. Drawdowns that break your plan</h2>
+<p>A drawdown is the fall from a peak to a trough. The maths of recovery is unforgiving:</p>
+<div class="scroll"><table><thead><tr><th>Loss</th><th class="n">Gain needed to recover</th></tr></thead><tbody>
+<tr><td>10%</td><td class="n">11%</td></tr><tr><td>20%</td><td class="n">25%</td></tr><tr><td>33%</td><td class="n">50%</td></tr><tr><td>50%</td><td class="n">100%</td></tr><tr><td>75%</td><td class="n">300%</td></tr></tbody></table></div>
+<p>Large drawdowns are also where behaviour fails. An investor who sells after a 40% fall turns a temporary loss into a permanent one.</p>
+<h2>3. Sequence of returns risk</h2>
+<p>When you are adding money, a crash early on is a gift: you buy cheaply. When you are withdrawing money, a crash early on is dangerous, because you sell assets at low prices to fund spending, leaving less to recover. Two retirees with identical average returns can end with very different outcomes depending only on the order in which those returns arrived.</p>
+<div class="scroll"><table><thead><tr><th></th><th>Early-crash retiree</th><th>Late-crash retiree</th></tr></thead><tbody>
+<tr><td>Years 1 to 2</td><td>Markets fall sharply while withdrawing</td><td>Markets rise steadily</td></tr>
+<tr><td>Later years</td><td>Markets rise steadily</td><td>Markets fall sharply</td></tr>
+<tr><td>Average return</td><td>Identical</td><td>Identical</td></tr>
+<tr><td>Typical outcome</td><td>Much smaller pot</td><td>Much larger pot</td></tr></tbody></table></div>
+<p class="cap">Illustrative comparison. The order of returns matters once withdrawals begin.</p>
+<p>Defences include holding several years of spending in cash or bonds at the start of retirement, flexible withdrawals that fall after bad years, and moving gradually towards lower risk as withdrawals approach.</p>
+<h2>Where volatility still matters</h2>
+<p>Volatility is not irrelevant. Higher volatility means a wider range of outcomes over short periods, which matters for money needed soon. It also matters psychologically: a portfolio that swings violently is harder to hold. The point is to match volatility to time horizon, not to avoid it entirely. For money not needed for decades, volatility is the price of higher expected returns.</p>
+<h2>Questions to ask about any investment</h2>
+<ul><li>What is the realistic worst case, and could it be permanent?</li><li>Is there leverage, and could I be forced to sell?</li><li>How would I react to a 40% fall, honestly?</li><li>When will I need this money?</li></ul>
+<h2>Measuring risk in your own portfolio</h2>
+<p>Instead of standard deviation, try three simple measures. First, the largest historical drawdown of each fund you own, which most factsheets or data providers show. Second, the largest single position as a share of the portfolio: anything over 10 to 15% in one company deserves thought. Third, how many years of planned spending you hold outside equities if you are drawing income. These three numbers say more about whether a portfolio can survive a bad decade than any volatility figure. Revisit them once a year, alongside your rebalancing check, and adjust before the market forces you to.</p>
+<div class="note"><b>A better definition</b>Risk is the chance of not having the money you need, when you need it. Volatility is just one ingredient.</div>`},
+{id:'factor-investing',cat:'investing',date:'2026-06-03',
+title:'Factor investing: value, momentum, quality and size',
+dek:'Decades of research suggest certain kinds of stocks have earned higher returns over time. Capturing them is harder than the papers make it look.',
+body:`<p>A factor is a characteristic of stocks that helps explain differences in their returns. The market itself is the first factor: stocks as a whole have beaten cash over long periods. Academic research, notably by Eugene Fama and Kenneth French, identified others that seemed to add returns beyond the market.</p>
+<h2>The main factors</h2>
+<div class="scroll"><table><thead><tr><th>Factor</th><th>What it buys</th><th>Common explanation</th></tr></thead><tbody>
+<tr><td>Value</td><td>Stocks cheap relative to earnings, book value or cash flow</td><td>Compensation for risk, or investor overreaction to bad news</td></tr>
+<tr><td>Size</td><td>Smaller companies</td><td>Higher risk and lower liquidity</td></tr>
+<tr><td>Momentum</td><td>Stocks that have risen most over the past year</td><td>Investors underreact to news, so trends persist</td></tr>
+<tr><td>Quality</td><td>Profitable companies with stable earnings and low debt</td><td>Investors underappreciate boring, reliable businesses</td></tr>
+<tr><td>Low volatility</td><td>Stocks with smaller price swings</td><td>Investors overpay for exciting, lottery-like stocks</td></tr></tbody></table></div>
+<h2>Why factors are hard to harvest</h2>
+<ul><li><strong>Long droughts.</strong> Value stocks lagged growth stocks for much of the 2010s. A factor can underperform for a decade, which tests even patient investors.</li><li><strong>Crowding.</strong> Once a premium is published and packaged into cheap funds, more money chases it and it may shrink.</li><li><strong>Definitions matter.</strong> Two "value" funds can hold very different stocks depending on the measure used.</li><li><strong>Costs.</strong> Momentum strategies trade often, and trading costs eat into returns.</li></ul>
+<h2>How investors use factors</h2>
+<p>Factor exposure is available through so-called smart beta ETFs that tilt towards one or more factors, and through multi-factor funds that combine them. Because factors tend to perform at different times, combining several can smooth the ride: momentum and value, for example, have often moved in opposite directions.</p>
+<p>A common approach is to keep a broad market fund as the core and add a modest tilt towards one or two factors, held for the long term. Switching between factors based on recent performance tends to buy them after they have done well, the opposite of what works.</p>
+<h2>Factors in your own stock picking</h2>
+<p>Even if you never buy a factor fund, factors explain a lot about individual stock portfolios. A portfolio of fast-growing technology companies is a bet on growth and often momentum. A portfolio of dividend payers is often a tilt towards value and low volatility. Knowing your factor exposure explains why your portfolio behaves the way it does in different markets, and stops you mistaking a factor rally for personal skill.</p>
+<h2>Should you bother?</h2>
+<p>For most investors, a global market-cap index captures the biggest and most reliable premium, the equity premium, at the lowest cost. Factor tilts may add a little over very long periods, with real risk of lagging for years. They suit investors who understand the evidence, accept the droughts and will not abandon the tilt at the worst moment.</p>
+<h2>A short history of the research</h2>
+<p>The capital asset pricing model of the 1960s explained returns with a single factor, market risk. In 1992 and 1993, Fama and French showed that size and value added explanatory power, creating the three-factor model. Mark Carhart added momentum in 1997. Later work by Fama and French added profitability and investment, while others documented low volatility and quality effects. Researchers have since proposed hundreds of factors, many of which do not survive careful testing. That "factor zoo" is a reminder to rely on the few with long histories across many markets and a plausible economic explanation.</p>
+<div class="note"><b>The test before adding a factor fund</b>Would you hold it through ten years of underperforming the market? If not, the premium is not one you can collect.</div>`},
+{id:'compounding-maths',cat:'investing',date:'2026-05-07',
+title:'The maths of compounding, and why the last years matter most',
+dek:'Compound growth is slow, then sudden. Understanding its shape changes how you think about starting early and staying invested.',
+body:`<p>Compounding means earning returns on previous returns. With simple interest, £10,000 at 7% earns £700 every year. With compound interest, the second year's £700 also earns 7%, and so on. The difference starts small and becomes enormous.</p>
+<h2>The shape of the curve</h2>
+<div class="scroll"><table><thead><tr><th>Year</th><th class="n">£10,000 at 7%, compounded yearly</th><th class="n">Growth in that year</th></tr></thead><tbody>
+<tr><td>1</td><td class="n">£10,700</td><td class="n">£700</td></tr>
+<tr><td>10</td><td class="n">£19,672</td><td class="n">£1,287</td></tr>
+<tr><td>20</td><td class="n">£38,697</td><td class="n">£2,532</td></tr>
+<tr><td>30</td><td class="n">£76,123</td><td class="n">£4,980</td></tr>
+<tr><td>40</td><td class="n">£149,745</td><td class="n">£9,796</td></tr></tbody></table></div>
+<p class="cap">Illustrative, no contributions, fees or tax.</p>
+<p>The money roughly doubles every ten years at 7%. That means the last decade of a forty-year period adds more than the first three decades combined. In the table, the value grows by about £74,000 between years 30 and 40, compared with about £66,000 in the first thirty years.</p>
+<h2>The rule of 72</h2>
+<p>A quick way to estimate doubling time: divide 72 by the annual return in percent. At 6%, money doubles in about 12 years; at 9%, about 8 years; at 3%, about 24 years. The rule also works for inflation: at 3% inflation, prices double in about 24 years.</p>
+<h2>Three lessons from the maths</h2>
+<ul><li><strong>Start early.</strong> Each year added at the start is effectively a year added at the end, where growth is largest.</li><li><strong>Do not interrupt it.</strong> Withdrawing early, or selling during a crash and missing the recovery, cuts off the steepest part of the curve.</li><li><strong>Small rates make big differences.</strong> Over forty years, £10,000 at 5% grows to about £70,000, while at 7% it grows to about £150,000. A percentage point of fees works in exactly the same way, against you.</li></ul>
+<h2>Compounding with contributions</h2>
+<p>Most people do not invest one lump sum; they add money regularly. Early on, contributions drive most of the growth in the balance. Later, investment returns overtake contributions. For someone investing a steady amount at 7%, returns typically exceed contributions in a given year after a couple of decades. That crossover is the moment many investors first feel compounding working.</p>
+<h2>Why it feels slow at first</h2>
+<p>In the first few years, the balance mainly reflects what you put in, and market swings can make progress feel invisible. This is exactly when many people lose patience. The curve is flat at the start by nature; the payoff is back-loaded.</p>
+<h2>The limits</h2>
+<p>Real returns are not smooth. Markets compound unevenly, with bad years and good ones, and the order of returns matters once you start withdrawing. Inflation also compounds, so real growth is what counts. Compounding is powerful, but it is not a guarantee of any particular number.</p>
+<h2>Compounding in your career too</h2>
+<p>The same maths applies beyond money. Skills, knowledge and professional relationships compound: each thing you learn makes the next easier to learn, and each person you know can introduce you to others. Small, consistent effort early in a career, reading annual reports, writing research, building models, adds up to an advantage that is hard for others to catch later. Like financial compounding, the payoff feels invisible at first. The habit of steady contribution, not occasional bursts, is what produces the steep part of the curve.</p>
+<div class="note"><b>Try it</b>Use the compound growth calculator in our Tools section to see how changing the starting age, the monthly amount or the return changes the final figure. The years usually matter most.</div>`},
+{id:'saving-vs-investing',cat:'investing',date:'2026-04-10',
+title:'Saving versus investing: when cash is the right answer',
+dek:'Investing is not always better than saving. The right choice depends on when you need the money and what happens if it is not there.',
+body:`<p>Finance content often treats cash as a failure: money that should be invested but is not. That is too simple. Cash and investments do different jobs, and using the wrong one for a goal is a common and expensive mistake in both directions.</p>
+<h2>What saving is for</h2>
+<p>Savings protect you from the unexpected and fund near-term goals. The defining feature is certainty: £10,000 in a savings account is still £10,000 next month, plus interest. Savings protected by a deposit guarantee scheme carry almost no risk of loss in nominal terms, up to the scheme's limit.</p>
+<h2>What investing is for</h2>
+<p>Investing aims to grow money faster than inflation over long periods by accepting that its value will rise and fall along the way. A global equity portfolio has historically beaten cash over most long periods, but can lose a third or more of its value within a year.</p>
+<h2>The time horizon rule</h2>
+<div class="scroll"><table><thead><tr><th>When you need the money</th><th>Typical home for it</th><th>Why</th></tr></thead><tbody>
+<tr><td>Within 1 year</td><td>Easy-access savings</td><td>No time to recover from a fall</td></tr>
+<tr><td>1 to 3 years</td><td>Fixed-term savings, short-dated bonds</td><td>A higher rate without stock market risk</td></tr>
+<tr><td>3 to 5 years</td><td>A cautious mix, or mostly savings</td><td>A crash could still leave you short</td></tr>
+<tr><td>5 years or more</td><td>Investments, mainly equities if you can stomach swings</td><td>Time to recover from downturns</td></tr></tbody></table></div>
+<p class="cap">General guidance. The cost of missing the goal matters too: a house deposit for a specific date deserves more caution than a vague future fund.</p>
+<h2>Mistakes in both directions</h2>
+<p><strong>Investing money you need soon.</strong> Someone saving for a deposit in two years who puts it in shares can find it 25% smaller when the purchase date arrives. Markets do not care about your timeline.</p>
+<p><strong>Keeping long-term money in cash.</strong> Someone in their twenties holding retirement savings in a savings account for decades will very likely end with far less purchasing power than if they had invested. The safety is an illusion over long periods, because inflation erodes cash steadily.</p>
+<h2>Getting the most from cash</h2>
+<ul><li>Compare interest rates regularly. Big banks often pay loyal customers much less than challenger banks or savings platforms.</li><li>Check that accounts are covered by your country's deposit guarantee scheme and stay within its limits per banking licence.</li><li>Use tax wrappers for savings where available, such as a Cash ISA in the UK, if interest might exceed your tax-free allowance.</li><li>Consider fixed-term accounts for money with a known date, ideally ending just before you need it.</li></ul>
+<h2>The order of priorities</h2>
+<ol><li>An emergency fund in cash.</li><li>Clear expensive debt.</li><li>Take any employer pension match.</li><li>Save for near-term goals in cash.</li><li>Invest for long-term goals.</li></ol>
+<h2>Premium Bonds and other alternatives</h2>
+<p>Some UK savers use NS&amp;I Premium Bonds, which are backed by HM Treasury and pay prizes instead of interest. The prize fund rate is set to give an average return, but most holders receive less than the average, because a few large prizes lift it. For higher-rate taxpayers, tax-free prizes can be attractive; for others, a competitive savings account often pays more reliably. Money market funds and short-dated government bonds are other options for cash-like money, each with slightly different risks, access and tax treatment. Compare them on after-tax return, access and safety.</p>
+<div class="note"><b>One question settles most cases</b>If this money fell 30% the week before you needed it, what would happen? If the answer is "a real problem", it belongs in savings.</div>`},
+{id:'share-buybacks',cat:'stocks',date:'2026-08-20',
+title:'Share buybacks: smart capital allocation or financial engineering?',
+dek:'Companies now return more cash through buybacks than many people realise. Whether they create value depends entirely on the price paid.',
+body:`<p>When a company has spare cash, it can reinvest, pay down debt, make acquisitions, pay dividends or buy back its own shares. Buybacks reduce the number of shares outstanding, so each remaining share owns a slightly larger piece of the business. In the US, buybacks have exceeded dividends in many recent years.</p>
+<h2>How a buyback helps shareholders</h2>
+<p>If a company earning £100m with 100m shares buys back 5% of its shares, earnings per share rise from £1.00 to about £1.05, even if profit is unchanged. Remaining shareholders own more of the company without paying anything.</p>
+<h2>Buybacks versus dividends</h2>
+<div class="scroll"><table><thead><tr><th></th><th>Dividends</th><th>Buybacks</th></tr></thead><tbody>
+<tr><td>Who receives cash</td><td>Every shareholder</td><td>Only those who sell</td></tr>
+<tr><td>Tax</td><td>Usually taxed when paid</td><td>Remaining holders are often taxed only when they sell</td></tr>
+<tr><td>Flexibility</td><td>Cutting is seen as a bad sign</td><td>Easy to pause without stigma</td></tr>
+<tr><td>Signal</td><td>Confidence in steady cash flow</td><td>Can signal the shares look cheap</td></tr></tbody></table></div>
+<h2>When buybacks create value</h2>
+<p>A buyback is an investment in the company's own shares. Like any investment, it creates value only if the price is below what the shares are worth. Warren Buffett has long argued that buybacks make sense only when shares trade below intrinsic value and the company has no better use for the cash.</p>
+<h2>When they destroy value</h2>
+<ul><li><strong>Buying high.</strong> Many companies buy back the most stock near market peaks, when cash is plentiful, and stop in downturns, when shares are cheapest. That is the reverse of good investing.</li><li><strong>Funding with debt.</strong> Borrowing to buy back shares raises risk. It can make sense at low interest rates for stable businesses, but it leaves less room in a crisis.</li><li><strong>Offsetting dilution.</strong> Some companies issue large amounts of stock to employees and buy back shares just to keep the count steady. The buyback headline looks generous, but shareholders gain little. Check the change in share count, not the amount spent.</li><li><strong>Managing EPS targets.</strong> When executive pay is linked to earnings per share, buybacks can flatter the metric without improving the business.</li></ul>
+<h2>How to judge a company's buybacks</h2>
+<ol><li>Compare diluted share count over five to ten years. Is it actually falling?</li><li>Compare buyback spending with free cash flow. Is it funded by cash generation or by debt?</li><li>Look at when the company bought. More in downturns than peaks is a good sign.</li><li>Read management's stated framework. The best capital allocators explain the price at which they consider buybacks attractive.</li></ol>
+<h2>How buybacks happen in practice</h2>
+<p>Most companies buy back shares gradually through open-market purchases, often under a programme approved by shareholders. Others use tender offers, inviting shareholders to sell at a set price, or accelerated share repurchases arranged with a bank. In the UK, companies need shareholder authority to buy back shares, usually renewed each year at the annual meeting. Repurchased shares are either cancelled or held in treasury for later use, such as employee share plans. Reading the annual report tells you which method a company uses and whether it actually cancels the shares.</p>
+<div class="note"><b>The key line</b>A buyback is neither good nor bad. It is a purchase of the company's own stock, and its value depends on the price paid, exactly as for any other investment.</div>`},
+{id:'return-on-invested-capital',cat:'stocks',date:'2026-07-24',
+title:'ROIC: the single best measure of business quality',
+dek:'Profit tells you how much a company earns. Return on invested capital tells you how efficiently it earns it, and whether growth creates value at all.',
+body:`<p>Two companies each earn £100m a year. One needed £500m of factories, inventory and acquisitions to do it; the other needed £2bn. The first is a far better business, because each pound invested produces four times as much profit. <strong>Return on invested capital</strong> (ROIC) captures that difference.</p>
+<h2>The formula</h2>
+<p><strong>ROIC = net operating profit after tax (NOPAT) ÷ invested capital.</strong></p>
+<p>NOPAT is operating profit (EBIT) multiplied by (1 − tax rate). Invested capital is the money tied up in running the business: usually equity plus debt minus excess cash, or equivalently net working capital plus fixed assets, including goodwill from acquisitions. Analysts differ on details, so consistency matters more than any one definition.</p>
+<div class="scroll"><table><thead><tr><th>£m</th><th class="n">Company A</th><th class="n">Company B</th></tr></thead><tbody>
+<tr><td>Operating profit (EBIT)</td><td class="n">133</td><td class="n">133</td></tr>
+<tr><td>Tax at 25%</td><td class="n">33</td><td class="n">33</td></tr>
+<tr><td>NOPAT</td><td class="n">100</td><td class="n">100</td></tr>
+<tr><td>Invested capital</td><td class="n">500</td><td class="n">2,000</td></tr>
+<tr><td>ROIC</td><td class="n">20%</td><td class="n">5%</td></tr></tbody></table></div>
+<p class="cap">Illustrative.</p>
+<h2>Why ROIC matters: the link to value</h2>
+<p>Every company has a cost of capital, the return investors require, often somewhere around 7 to 10% for a typical listed business. When ROIC is above the cost of capital, growth creates value: each pound reinvested earns more than it costs. When ROIC is below, growth destroys value, even if revenue and profit rise. A company growing fast with a 5% ROIC and a 9% cost of capital is getting bigger and poorer at the same time.</p>
+<h2>High ROIC and reinvestment</h2>
+<p>The most valuable businesses combine a high ROIC with plenty of opportunities to reinvest at that rate. A company earning 25% on capital and able to reinvest most of its profits can compound value rapidly. A company with a high ROIC but nowhere to reinvest should return cash to shareholders instead.</p>
+<h2>What drives ROIC</h2>
+<p>ROIC can be split into two parts: <strong>margin</strong> (NOPAT ÷ revenue) and <strong>capital turnover</strong> (revenue ÷ invested capital). A luxury brand earns high margins on modest turnover. A discount retailer earns thin margins but turns its capital over quickly. Both can produce excellent returns by different routes.</p>
+<h2>Things to watch for</h2>
+<ul><li><strong>Acquisitions.</strong> Goodwill inflates invested capital. ROIC including goodwill shows whether acquisitions paid off; excluding it shows the underlying operations.</li><li><strong>Intangible investment.</strong> Companies that invest mainly through expensed R&amp;D or marketing can show very high ROIC because those investments never appear on the balance sheet.</li><li><strong>Cyclicality.</strong> A commodity producer's ROIC at the top of the cycle says little about its long-run quality. Average across a full cycle.</li><li><strong>Trend.</strong> A falling ROIC can be the earliest sign that a moat is eroding.</li></ul>
+<h2>ROIC versus ROE</h2>
+<p>Return on equity (ROE) measures profit relative to shareholders' equity. It is easier to calculate but can be flattered by debt: a company that borrows heavily has less equity, so the same profit produces a higher ROE. Buybacks and accumulated losses also distort equity. ROIC includes both debt and equity in the capital base, so it shows how well the operating business performs regardless of how it is financed. For banks and insurers, where debt is part of the business itself, ROE remains the standard measure; for most other companies, ROIC is the better guide to quality.</p>
+<div class="note"><b>A quick screen</b>Look for companies that have earned a ROIC comfortably above 15% for most of the past decade, with stable or rising margins. It will not find every great business, but it filters out a lot of poor ones.</div>`},
+{id:'reading-earnings-release',cat:'stocks',date:'2026-06-27',
+title:'How to read an earnings release in fifteen minutes',
+dek:'Results days move share prices sharply. A disciplined routine helps you see what actually changed, and ignore what did not.',
+body:`<p>Listed companies report results every quarter or half year. On the day, headlines focus on whether earnings "beat" or "missed" analyst estimates. That is one small part of the story. A structured fifteen-minute read gives you a far better picture than the headline.</p>
+<h2>Minutes 1 to 3: the headline numbers</h2>
+<p>Check revenue, operating profit and earnings per share against the same period last year and against consensus expectations. Note whether growth is organic or boosted by acquisitions and currency moves. Many releases provide "constant currency" or "organic" figures; these are often more informative than the reported totals.</p>
+<h2>Minutes 4 to 6: guidance</h2>
+<p>Forward guidance often moves the share price more than past results. Did management raise, maintain or cut its outlook for the year? A beat on the quarter combined with weaker guidance frequently sends a stock lower.</p>
+<h2>Minutes 7 to 9: segments and key metrics</h2>
+<p>Go to the segment breakdown. Which divisions grew, and which slowed? Then find the company-specific metrics that matter most: same-store sales for a retailer, net revenue retention for a software company, net interest margin for a bank, subscribers for a streaming service. These are usually the real drivers of value.</p>
+<h2>Minutes 10 to 12: margins and cash</h2>
+<p>Look at gross and operating margins against last year. Then find cash flow from operations and capital expenditure. Profit growth without matching cash flow growth deserves a question.</p>
+<h2>Minutes 13 to 15: adjustments and the balance sheet</h2>
+<p>Most companies report "adjusted" or "underlying" profits that exclude certain costs. Compare adjusted and statutory figures. Large, recurring adjustments are a warning sign: restructuring costs that appear every year are not one-off. Finally, check net debt and any change in share count.</p>
+<h2>A results-day checklist</h2>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Question to ask</th></tr></thead><tbody>
+<tr><td>Revenue</td><td>Organic growth rate, and is it accelerating or slowing?</td></tr>
+<tr><td>Guidance</td><td>Raised, held or cut?</td></tr>
+<tr><td>Key metric</td><td>Is the main driver of value improving?</td></tr>
+<tr><td>Margins</td><td>Expanding or contracting, and why?</td></tr>
+<tr><td>Cash flow</td><td>Does it support the profit figure?</td></tr>
+<tr><td>Adjustments</td><td>How big is the gap between adjusted and statutory profit?</td></tr>
+<tr><td>Balance sheet</td><td>Any change in debt or share count?</td></tr></tbody></table></div>
+<h2>After the release: the call</h2>
+<p>The earnings call adds context. The prepared remarks repeat the release; the analyst questions are where the value is. Listen for topics several analysts return to, and for answers that avoid the question. Transcripts are often available on investor relations websites or financial data services.</p>
+<h2>Understanding the share price reaction</h2>
+<p>A share can fall on apparently good results, or rise on bad ones. The reaction reflects results against expectations, not against last year. Expectations include the published consensus and the "whisper number" that investors privately expect. Guidance, management tone on the call and changes in key metrics often matter more than the headline. Large moves on results day can also reflect positioning: if many investors already owned a stock in anticipation of strong numbers, there may be few buyers left even when the numbers arrive. Judge the business on what changed, not on the day's price move.</p>
+<div class="note"><b>Keep a log</b>Write two or three lines after each set of results: what changed, what you expected, and whether your thesis still holds. Over several quarters, this record becomes one of your best research tools.</div>`},
+{id:'economic-moats',cat:'stocks',date:'2026-05-31',
+title:'Economic moats: five sources of lasting competitive advantage',
+dek:'High profits attract competitors. A moat is whatever stops them from taking those profits away.',
+body:`<p>Warren Buffett popularised the idea of an economic moat: a durable advantage that protects a company's profits from competitors, the way a moat protects a castle. In competitive markets, high returns normally fall over time as rivals copy what works. Companies with real moats keep earning high returns for decades.</p>
+<h2>1. Network effects</h2>
+<p>A product becomes more valuable as more people use it. Payment networks, marketplaces, social networks and exchanges are classic examples. Each new user makes the product better for everyone else, which makes it very hard for a newcomer to compete. Visa, Mastercard and stock exchanges benefit from this.</p>
+<h2>2. Switching costs</h2>
+<p>Customers would face cost, effort or risk to change supplier. Enterprise software embedded in daily workflows, bank accounts with direct debits attached and specialised industrial equipment all carry high switching costs. Pricing power follows, because a modest price rise rarely justifies the pain of moving.</p>
+<h2>3. Intangible assets</h2>
+<p>Brands that let a company charge more, patents that block competitors, and licences or regulatory approvals that limit entry. A brand is only a moat if it changes what customers will pay or how loyal they are; many well-known brands do not.</p>
+<h2>4. Cost advantages</h2>
+<p>Some companies can produce more cheaply than anyone else because of scale, unique access to resources, location or superior processes. Discount retailers with huge purchasing power and low-cost commodity producers are examples. Cost advantages matter most in industries where customers mainly buy on price.</p>
+<h2>5. Efficient scale</h2>
+<p>A market is only big enough to support one or a few competitors profitably. A new entrant would push returns down for everyone, so nobody enters. Airports, pipelines, some utilities and niche industrial suppliers often benefit from this.</p>
+<div class="scroll"><table><thead><tr><th>Moat</th><th>Typical industries</th><th>Main threat</th></tr></thead><tbody>
+<tr><td>Network effects</td><td>Payments, marketplaces, exchanges</td><td>Regulation, technology shifts</td></tr>
+<tr><td>Switching costs</td><td>Enterprise software, banking</td><td>A new product so much better it justifies the switch</td></tr>
+<tr><td>Intangibles</td><td>Luxury, pharmaceuticals</td><td>Patent expiry, brand dilution</td></tr>
+<tr><td>Cost advantage</td><td>Retail, commodities</td><td>A rival with a new cheaper process</td></tr>
+<tr><td>Efficient scale</td><td>Infrastructure</td><td>Regulation of prices</td></tr></tbody></table></div>
+<h2>How to test for a moat</h2>
+<ul><li><strong>Returns.</strong> Has the company earned a return on capital well above its cost of capital for many years? Moats show up in the numbers.</li><li><strong>Pricing.</strong> Can it raise prices without losing customers?</li><li><strong>Market share.</strong> Is it stable or growing despite competition?</li><li><strong>The thought experiment.</strong> If a well-funded competitor had £10bn, could it take this company's customers? If the honest answer is yes, the moat is narrow.</li></ul>
+<h2>Moats and valuation</h2>
+<p>A wide moat makes a business more valuable, because profits are likely to last longer. But markets usually recognise great businesses, and price them accordingly. Buying a wide-moat company at a very high multiple can produce poor returns if growth or margins disappoint even slightly. The best opportunities often come when a moat company faces a temporary problem that the market treats as permanent: a weak year, a lawsuit, a product delay. Distinguishing temporary setbacks from real erosion of the moat is one of the most valuable skills in stock research.</p>
+<div class="note"><b>Moats erode</b>Technology changes, regulation and management mistakes can drain a moat. Newspapers had strong local advantages until the internet arrived. Revisit the moat every year, not just when you buy.</div>`},
+{id:'corporate-actions',cat:'stocks',date:'2026-05-04',
+title:'Splits, spin-offs and rights issues: corporate actions explained',
+dek:'Corporate actions change the number or type of shares you hold. Some change nothing about value; others need a decision from you.',
+body:`<p>A corporate action is any event initiated by a company that affects its shares. Most investors meet them by surprise: a notice from the broker, a new holding in the account, or a share price that suddenly halves overnight. Knowing the main types helps you react calmly and, where a choice is needed, correctly.</p>
+<h2>Stock splits</h2>
+<p>In a split, each share becomes several. In a 4-for-1 split, one share at £400 becomes four shares at £100. The value of your holding is unchanged; the company has just cut its cake into more slices. Companies split to make shares look more affordable, especially for employees and retail investors without access to fractional shares. Studies have sometimes found positive price reactions to split announcements, but the split itself creates no value.</p>
+<h2>Reverse splits</h2>
+<p>A reverse split combines shares: in a 1-for-10 reverse split, ten shares at 50p become one share at £5. Companies often do this to keep a share price above an exchange's minimum. A reverse split is frequently a sign of a struggling business, though not always.</p>
+<h2>Spin-offs</h2>
+<p>A company separates a division into a new listed company and gives shares in it to existing shareholders. You end up holding two companies instead of one. Research by academics and investors such as Joel Greenblatt has suggested spin-offs can be attractive, partly because some holders sell the new shares automatically without analysing them, and because management of the new company often has sharper incentives.</p>
+<h2>Rights issues</h2>
+<p>A company raises money by offering existing shareholders new shares, usually at a discount, in proportion to their holdings. You have a choice:</p>
+<div class="scroll"><table><thead><tr><th>Option</th><th>Result</th></tr></thead><tbody>
+<tr><td>Take up the rights</td><td>Pay for the new shares and keep your percentage ownership</td></tr>
+<tr><td>Sell the rights (nil-paid)</td><td>Receive cash for the rights, but your percentage falls</td></tr>
+<tr><td>Do nothing</td><td>Often the company sells unclaimed rights and pays you any surplus, but check the terms</td></tr></tbody></table></div>
+<p>Rights issues are often launched by companies that need capital, so the reasons deserve scrutiny. Because the new shares are discounted, the share price usually adjusts down to a theoretical ex-rights price.</p>
+<h2>Mergers and takeovers</h2>
+<p>When a company is acquired, shareholders may receive cash, shares in the acquirer, or a mix. In a tender offer, the buyer invites shareholders to sell at a set price, often above the market price. Shareholders usually vote on major deals, and some takeovers allow a choice of consideration.</p>
+<h2>Scrip dividends and bonus issues</h2>
+<p>Some companies offer shares instead of cash dividends (a scrip dividend). A bonus issue gives existing shareholders extra shares for free, which, like a split, does not change the value of the holding.</p>
+<h2>What to do when a notice arrives</h2>
+<ol><li>Check whether the action requires a decision and by what date. Broker deadlines are often earlier than the company's.</li><li>Understand whether value is changing or only the number of shares.</li><li>Update your records, including the cost basis for tax, which is often split between old and new holdings.</li><li>For rights issues and takeovers, read why the company is doing it.</li></ol>
+<h2>Share consolidations and capital reductions</h2>
+<p>UK companies sometimes carry out share consolidations alongside special dividends, so that the share price stays comparable before and after the cash is paid. Shareholders receive fewer new shares in proportion to their holding, plus the special dividend. Capital reductions, which convert share premium into distributable reserves, are another technical action that allows a company to pay dividends or buy back shares. They rarely change the value of your holding but often appear in annual meeting resolutions. When in doubt, the circular sent to shareholders explains the purpose and effect in plain terms.</p>
+<div class="note"><b>Cost basis matters</b>After a spin-off, your original purchase cost is usually divided between the two companies in a set ratio. Keep the company's notice: you will need it when calculating gains on a future sale.</div>`},
+{id:'short-selling-explained',cat:'stocks',date:'2026-04-07',
+title:'How short selling works, and why it matters for markets',
+dek:'Short sellers profit when prices fall. They are often unpopular, but they play a real role in keeping markets honest.',
+body:`<p>Most investors buy shares hoping they rise. A short seller does the reverse: they bet that a share price will fall. The mechanics are counterintuitive, the risks are unusual, and the practice is controversial. It is still worth understanding, even if you never short a stock yourself.</p>
+<h2>The mechanics</h2>
+<ol><li>The short seller borrows shares, usually through their broker, from an investor who owns them.</li><li>They sell the borrowed shares at today's price.</li><li>Later, they buy the same number of shares back, hopefully at a lower price.</li><li>They return the shares to the lender and keep the difference, minus costs.</li></ol>
+<div class="scroll"><table><thead><tr><th>Step</th><th class="n">Price</th><th class="n">Cash flow</th></tr></thead><tbody>
+<tr><td>Borrow and sell 100 shares</td><td class="n">£50</td><td class="n">+£5,000</td></tr>
+<tr><td>Buy back 100 shares</td><td class="n">£40</td><td class="n">−£4,000</td></tr>
+<tr><td>Gross profit before fees</td><td class="n"></td><td class="n">£1,000</td></tr></tbody></table></div>
+<p class="cap">Illustrative. If the price had risen to £70, the loss would have been £2,000 before fees.</p>
+<h2>Costs and risks</h2>
+<ul><li><strong>Borrowing fees.</strong> The lender charges a fee, which can be high for heavily shorted stocks.</li><li><strong>Dividends.</strong> The short seller must pay the lender any dividends paid while the position is open.</li><li><strong>Unlimited losses.</strong> A share can only fall to zero, so a buyer's loss is capped. A share can rise without limit, so a short seller's loss is theoretically unlimited.</li><li><strong>Recalls and margin calls.</strong> Lenders can recall shares, and brokers demand more collateral if the price rises, which can force a short seller out at the worst moment.</li></ul>
+<h2>Short squeezes</h2>
+<p>When a heavily shorted stock rises, short sellers rush to buy shares to close their positions, pushing the price higher still. The GameStop episode in early 2021, driven partly by retail investors coordinating online, is the best-known recent example. Shares rose many times over in days, inflicting heavy losses on some hedge funds.</p>
+<h2>Why short sellers matter</h2>
+<ul><li><strong>Price discovery.</strong> Short sellers bring negative information into prices, which helps markets avoid bubbles.</li><li><strong>Fraud detection.</strong> Activist short sellers have exposed accounting frauds, and short sellers raised concerns about Wirecard years before its collapse in 2020.</li><li><strong>Liquidity.</strong> Short selling adds trading activity and helps market makers and hedging strategies function.</li></ul>
+<h2>Criticisms and rules</h2>
+<p>Critics argue short selling can drive prices down in a panic and that activist campaigns can be self-serving. Regulators have occasionally banned short selling temporarily, for example for financial stocks in 2008. In the UK and EU, significant short positions must be reported to regulators, and the largest are published.</p>
+<h2>Using short interest as an investor</h2>
+<p>Even if you never short, short interest, the share of available stock sold short, is useful information. Very high short interest in a stock you own means many professional investors expect it to fall. That does not make them right, but it is a reason to understand their argument.</p>
+<h2>Short selling in funds and ETFs</h2>
+<p>Many investors are indirectly involved in short selling without realising it. Index funds and ETFs often lend out the shares they own to short sellers, earning a fee that helps reduce the fund's costs. Securities lending is usually collateralised and closely managed, and fund documents disclose how much is lent and how revenue is shared. Long/short equity funds and some hedge fund strategies combine long positions with short positions to reduce market exposure. Contracts for difference and spread bets, popular in the UK, also allow short positions, but carry leverage and high risk of loss.</p>
+<div class="note"><b>For most individual investors</b>Shorting is a specialist activity with asymmetric risk. Reading short sellers' published research, however, is one of the cheapest ways to stress test your own investment ideas.</div>`},
+{id:'microsoft-research-note',cat:'research',date:'2026-08-17',
+title:'Research note: Microsoft and the business of being everywhere',
+dek:'From spreadsheets to cloud servers to AI, Microsoft sits inside the daily operations of most large organisations. The question now is the return on its AI spending.',
+body:`<p>Few companies are as deeply embedded in the global economy as Microsoft. Its software runs on most office computers, its cloud platform hosts a large share of corporate computing, and its partnership with OpenAI placed it at the centre of the generative AI wave. It is also one of the largest companies in the world by market value.</p>
+<h2>How the business is organised</h2>
+<p>Microsoft reports three segments:</p>
+<ul><li><strong>Productivity and Business Processes:</strong> Microsoft 365 (Office), Teams, LinkedIn and Dynamics business software. Mostly subscriptions with very high switching costs.</li><li><strong>Intelligent Cloud:</strong> Azure cloud computing, server products and enterprise services. Azure is the main growth engine.</li><li><strong>More Personal Computing:</strong> Windows, devices, search advertising through Bing, and gaming, including Activision Blizzard, acquired in 2023.</li></ul>
+<h2>Why the moat is so wide</h2>
+<ul><li><strong>Switching costs.</strong> Organisations build workflows, files, permissions and training around Microsoft 365. Moving thousands of employees elsewhere is expensive and risky.</li><li><strong>Bundling.</strong> Microsoft can add new products, such as Teams or AI assistants, to existing enterprise agreements, giving it instant distribution.</li><li><strong>Scale in cloud.</strong> Azure is one of only three hyperscale cloud platforms, alongside Amazon Web Services and Google Cloud. The capital and expertise needed to compete at this level limit new entrants.</li><li><strong>Recurring revenue.</strong> The shift from one-off licences to subscriptions made revenue more predictable and raised lifetime customer value.</li></ul>
+<h2>The AI question</h2>
+<p>Microsoft is spending heavily on data centres and chips to support AI services. Capital expenditure has risen sharply, and much of it goes into assets that depreciate over a few years. The bull case is that AI features in Microsoft 365, GitHub and Azure will generate large new revenue streams on top of an already dominant platform. The bear case is that spending runs ahead of demand, returns on that capital fall, and competition from other cloud providers and AI developers compresses prices.</p>
+<h2>Risks</h2>
+<ul><li><strong>Capital intensity.</strong> Microsoft is becoming more capital heavy than its history as a software company, which could lower its return on capital.</li><li><strong>Dependence on partners.</strong> The relationship with OpenAI is valuable but complex, and its terms have evolved over time.</li><li><strong>Regulation.</strong> Competition authorities in the US, UK and EU have scrutinised bundling, cloud licensing and acquisitions.</li><li><strong>Valuation.</strong> As with many dominant companies, the share price already assumes continued strong growth.</li></ul>
+<h2>What to watch</h2>
+<div class="scroll"><table><thead><tr><th>Metric</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Azure growth rate</td><td>The main growth engine and a read on AI demand</td></tr>
+<tr><td>Capital expenditure</td><td>The scale of AI investment</td></tr>
+<tr><td>Microsoft 365 commercial seats and revenue per user</td><td>Pricing power and AI upsell</td></tr>
+<tr><td>Operating margin</td><td>Whether heavy investment is diluting profitability</td></tr>
+<tr><td>Free cash flow</td><td>Cash left after the investment wave</td></tr></tbody></table></div>
+<div class="note"><b>The core debate</b>Nobody doubts Microsoft's position. The debate is whether the AI investment cycle earns returns as high as its software business historically did.</div>
+<h2>How the business model changed</h2>
+<p>Microsoft once sold software as perpetual licences: a business bought Office or Windows Server once and upgraded every few years. Over the 2010s, under chief executive Satya Nadella, it shifted to subscriptions and cloud services. The transition temporarily depressed reported revenue, because subscription income arrives over time rather than upfront, but it made revenue more predictable and customer relationships deeper. Investors now value Microsoft largely on its cloud and subscription growth. The shift is a useful case study in how a mature company can reinvent its model without losing its customer base.</p>
+<p>This note is for education only and is not a recommendation to buy or sell any security.</p>`},
+{id:'novo-nordisk-research-note',cat:'research',date:'2026-07-21',
+title:'Research note: Novo Nordisk and the GLP-1 race',
+dek:'Novo Nordisk turned a diabetes drug into one of the biggest pharmaceutical stories of the decade. Then competition arrived.',
+body:`<p>Novo Nordisk, the Danish pharmaceutical company, has specialised in diabetes care for a century, starting with insulin. Its GLP-1 medicines, based on the molecule semaglutide and sold as Ozempic for type 2 diabetes and Wegovy for weight management, transformed the company and briefly made it the most valuable listed company in Europe.</p>
+<h2>What GLP-1 drugs do</h2>
+<p>GLP-1 receptor agonists mimic a gut hormone that regulates blood sugar and appetite. Clinical trials showed substantial weight loss in people with obesity, and later studies examined benefits for heart, kidney and other conditions. Demand rose so quickly that supply could not keep up for a period.</p>
+<h2>Why the opportunity is so large</h2>
+<ul><li><strong>Huge addressable market.</strong> Obesity and type 2 diabetes affect hundreds of millions of people worldwide.</li><li><strong>Chronic treatment.</strong> Patients often take the medicines long term, creating recurring revenue.</li><li><strong>Expanding uses.</strong> Each new approved indication can widen insurance coverage and demand.</li><li><strong>Manufacturing scale.</strong> Producing injectable drugs at this scale requires large, specialised facilities, which act as a barrier to entry.</li></ul>
+<h2>The competition</h2>
+<p>Eli Lilly's tirzepatide, sold as Mounjaro and Zepbound, works on two hormone pathways and showed greater average weight loss than semaglutide in head-to-head comparisons. Lilly has gained significant share in the US. Meanwhile, during the shortage, compounded copies of semaglutide were sold in the US, and many other companies are developing next-generation obesity drugs, including oral pills.</p>
+<h2>Risks</h2>
+<ul><li><strong>Competitive pressure</strong> from Lilly and new entrants, which could reduce market share and pricing.</li><li><strong>Pricing and reimbursement.</strong> US drug pricing is politically contentious, and insurers and governments push back on the cost of long-term treatment.</li><li><strong>Patent expiries.</strong> Semaglutide patents begin to expire in several countries from 2026, opening the door to generic versions in those markets.</li><li><strong>Pipeline execution.</strong> Results from next-generation drugs have at times disappointed investors.</li><li><strong>Governance.</strong> The Novo Nordisk Foundation, through Novo Holdings, controls the company. That brings long-term stability, but limits outside shareholders' influence.</li></ul>
+<h2>What the episode teaches</h2>
+<p>Novo's share price rose dramatically as GLP-1 demand surged and then fell sharply as growth expectations met competition and slower-than-hoped sales in some areas. The business remained highly profitable throughout. The lesson is a familiar one: a great product and a great investment are not the same thing, because the price already reflects expectations.</p>
+<h2>What to watch</h2>
+<div class="scroll"><table><thead><tr><th>Indicator</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>US prescription trends for Wegovy and Ozempic versus Lilly</td><td>Market share in the largest market</td></tr>
+<tr><td>Net pricing</td><td>The effect of discounts and reimbursement deals</td></tr>
+<tr><td>Pipeline trial results</td><td>The strength of the next generation</td></tr>
+<tr><td>International launches</td><td>Growth beyond the US</td></tr>
+<tr><td>Operating margin</td><td>Profitability under competition</td></tr></tbody></table></div>
+<div class="note"><b>A note on healthcare investing</b>Drug companies combine scientific, regulatory and political risk. Diversifying across several companies, or holding a healthcare fund, reduces the impact of any single trial result.</div>
+<h2>How pharmaceutical economics work</h2>
+<p>Drug companies spend heavily on research for years before a product reaches the market, and most candidates fail in clinical trials. Successful drugs earn high margins while protected by patents, then face sharp price falls when generic or biosimilar competitors arrive. Valuing a pharmaceutical company therefore involves estimating the remaining patent life of current products, the probability of success for pipeline candidates and the pricing environment. For Novo Nordisk, the size and duration of GLP-1 demand, and its share of that demand, are the central inputs.</p>
+<p>This note is for education only and is not a recommendation to buy or sell any security.</p>`},
+{id:'lvmh-research-note',cat:'research',date:'2026-06-24',
+title:'Research note: LVMH and the economics of desire',
+dek:'The world’s largest luxury group owns dozens of brands, from Louis Vuitton to Tiffany. Its model is built on pricing power and patience.',
+body:`<p>LVMH Moët Hennessy Louis Vuitton is the largest luxury goods company in the world. It owns around 75 brands, which it calls maisons, spanning fashion, leather goods, wines and spirits, cosmetics, jewellery and retail. The Arnault family controls the group, and Bernard Arnault built it through decades of acquisitions.</p>
+<h2>The business segments</h2>
+<div class="scroll"><table><thead><tr><th>Segment</th><th>Key brands</th></tr></thead><tbody>
+<tr><td>Fashion and Leather Goods</td><td>Louis Vuitton, Christian Dior, Fendi, Celine, Loewe</td></tr>
+<tr><td>Wines and Spirits</td><td>Moët &amp; Chandon, Dom Pérignon, Hennessy</td></tr>
+<tr><td>Perfumes and Cosmetics</td><td>Dior beauty, Guerlain</td></tr>
+<tr><td>Watches and Jewellery</td><td>Tiffany &amp; Co., Bulgari, TAG Heuer</td></tr>
+<tr><td>Selective Retailing</td><td>Sephora, DFS</td></tr></tbody></table></div>
+<p>Fashion and Leather Goods is the largest and most profitable segment, with Louis Vuitton and Dior at its centre.</p>
+<h2>How luxury makes money</h2>
+<ul><li><strong>Pricing power.</strong> Leading luxury brands can raise prices regularly. Higher prices can even reinforce desirability.</li><li><strong>Control of distribution.</strong> Selling mainly through owned stores protects brand image and captures the full retail margin.</li><li><strong>Heritage.</strong> Brands built over a century or more are almost impossible to recreate, which protects them from new competitors.</li><li><strong>Portfolio diversification.</strong> Owning many brands across categories smooths the effect of any one brand cooling.</li></ul>
+<h2>Risks</h2>
+<ul><li><strong>China and Asia.</strong> Chinese consumers became the most important source of luxury growth. A slowdown in Chinese spending weighed on the whole sector in 2024 and 2025.</li><li><strong>Aspirational customers.</strong> Luxury depends partly on less wealthy buyers stretching for an occasional purchase. They cut back first when economies weaken or prices rise too far.</li><li><strong>Brand fatigue.</strong> Fashion is cyclical. A brand that loses creative momentum can lose share quickly.</li><li><strong>Succession.</strong> Leadership succession at the top of a family-controlled group is a long-term question for shareholders.</li><li><strong>Tariffs and travel.</strong> Trade disputes and disruptions to tourism affect a business that relies on global shoppers.</li></ul>
+<h2>What to watch</h2>
+<ul><li>Organic revenue growth in Fashion and Leather Goods, the core of profit.</li><li>Regional trends, especially Asia excluding Japan, Japan, the US and Europe.</li><li>Operating margin, which shows whether pricing power is holding.</li><li>Commentary on aspirational customers and price increases.</li></ul>
+<div class="note"><b>Luxury as a sector</b>Luxury companies have often earned high returns on capital and grown faster than the global economy over long periods. They are also more cyclical than their brand stories suggest, which creates opportunities when sentiment turns sour.</div>
+<h2>Luxury through the cycle</h2>
+<p>Luxury is often described as defensive because the wealthiest consumers keep spending in downturns. The reality is more mixed. Luxury sales fell sharply in the 2008 financial crisis and during the pandemic, then rebounded strongly. Different categories behave differently: top-end jewellery and leather goods from the strongest brands tend to hold up best, while cosmetics, wines and spirits and aspirational fashion are more cyclical. Watching the gap between the strongest brands and the rest of the sector says a lot about where the cycle is. LVMH's breadth means it captures both the resilient and the cyclical parts.</p>
+<h2>Family control</h2>
+<p>The Arnault family's controlling stake gives LVMH a long-term outlook and the ability to make bold acquisitions, such as Tiffany. It also means outside shareholders have limited influence on strategy and succession. Investors in family-controlled companies are effectively betting on the family's judgement as well as the businesses.</p>
+<p>This note is for education only and is not a recommendation to buy or sell any security.</p>`},
+{id:'berkshire-research-note',cat:'research',date:'2026-05-28',
+title:'Research note: Berkshire Hathaway, a conglomerate built on float',
+dek:'Berkshire Hathaway turned a failing textile mill into one of the largest companies in the world. Insurance float is the engine most people overlook.',
+body:`<p>Berkshire Hathaway is unusual among large companies. It owns dozens of wholly owned businesses across insurance, railways, energy, manufacturing and retail, plus a large portfolio of listed shares. It pays no dividend. And for six decades it was run by Warren Buffett, whose annual letters became required reading for investors. Greg Abel succeeded Buffett as chief executive at the start of 2026, with Buffett remaining chairman.</p>
+<h2>The main parts</h2>
+<div class="scroll"><table><thead><tr><th>Business</th><th>Examples</th></tr></thead><tbody>
+<tr><td>Insurance</td><td>GEICO, General Re, Berkshire Hathaway Reinsurance Group</td></tr>
+<tr><td>Railway</td><td>BNSF, one of the largest freight railways in North America</td></tr>
+<tr><td>Energy</td><td>Berkshire Hathaway Energy: utilities, pipelines, renewables</td></tr>
+<tr><td>Manufacturing, services and retail</td><td>Precision Castparts, Lubrizol, Dairy Queen, See's Candies and many others</td></tr>
+<tr><td>Listed equities</td><td>Large stakes in companies such as Apple, American Express and Coca-Cola</td></tr></tbody></table></div>
+<h2>Float: the engine</h2>
+<p>Insurers collect premiums upfront and pay claims later. The money held in between is called <strong>float</strong>. If an insurer prices policies carefully enough to make an underwriting profit, the float costs nothing; the insurer is effectively paid to hold other people's money. Berkshire has invested its float, which has grown to well over a hundred billion dollars, in businesses and shares. Disciplined underwriting is what makes this work; an insurer that loses money on underwriting turns float into expensive borrowing.</p>
+<h2>How capital is allocated</h2>
+<ul><li><strong>Decentralised management.</strong> Subsidiary managers run their businesses with little interference from headquarters, which employs very few people.</li><li><strong>Cash moves to the best use.</strong> Excess cash from subsidiaries is sent to Omaha and reinvested wherever returns look best.</li><li><strong>Buybacks only below value.</strong> Berkshire repurchases shares when management believes they trade below intrinsic value, and has been explicit about that test.</li><li><strong>A large cash reserve.</strong> Berkshire holds a large cash and Treasury bill position, giving it the ability to act in a crisis when others cannot.</li></ul>
+<h2>Risks</h2>
+<ul><li><strong>Succession.</strong> Much of Berkshire's culture and investment record is tied to Buffett. The new leadership must show it can allocate capital as well.</li><li><strong>Size.</strong> Berkshire is so large that only very big acquisitions move the needle, which narrows the opportunity set.</li><li><strong>Catastrophe exposure.</strong> Reinsurance can produce large losses after major disasters.</li><li><strong>Concentration in listed holdings.</strong> A few large positions make up much of the equity portfolio.</li></ul>
+<h2>How investors value it</h2>
+<p>Because Berkshire is a mix of operating businesses and investments, analysts often value it using a sum of the parts or by looking at price to book value. Buffett suggested in later letters that book value had become less useful as a measure, as the business shifted towards wholly owned companies held at historical cost.</p>
+<h2>Two share classes</h2>
+<p>Berkshire has Class A shares, which have never been split and trade at a very high price, and Class B shares, which carry a fraction of the economic interest and voting rights and are accessible to ordinary investors.</p>
+<div class="note"><b>The lesson beyond Berkshire</b>Read the annual letters. Even for investors who never own the stock, they are one of the clearest free resources on capital allocation, insurance economics and business quality.</div>
+<h2>Reading Berkshire's results</h2>
+<p>Berkshire's reported net income swings widely because accounting rules require unrealised gains and losses on its equity portfolio to pass through the income statement. Buffett repeatedly told shareholders to ignore this figure. The more useful number is <strong>operating earnings</strong>, which excludes investment gains and losses and shows how the underlying businesses performed. Insurance underwriting profit, float size, railway and energy earnings, and the size of the cash pile are the other key figures to track in each quarterly report.</p>
+<p>This note is for education only and is not a recommendation to buy or sell any security.</p>`},
+{id:'spotify-research-note',cat:'research',date:'2026-05-01',
+title:'Research note: Spotify and the long road to profit',
+dek:'Spotify built the world’s largest music streaming service while paying most of its revenue to rights holders. Its story is about margins as much as growth.',
+body:`<p>Spotify launched in Sweden in 2008 and became the largest music streaming service in the world, with hundreds of millions of users across free and paid tiers. It listed on the New York Stock Exchange in 2018 through a direct listing rather than a traditional IPO. For most of its history, investors debated one question: could a business that pays most of its revenue to record labels and publishers ever be consistently profitable?</p>
+<h2>How the model works</h2>
+<ul><li><strong>Freemium.</strong> A free, ad-supported tier attracts users. A share of them convert to paid Premium subscriptions.</li><li><strong>Premium subscriptions</strong> provide the large majority of revenue, through individual, family, student and duo plans.</li><li><strong>Advertising</strong> monetises free users, with podcasts adding new ad inventory.</li><li><strong>Royalties.</strong> A large share of revenue goes to rights holders, which is why gross margins are far lower than for most software companies.</li></ul>
+<h2>The path to profitability</h2>
+<p>For years Spotify reported operating losses or thin profits. It then raised prices across many markets, cut costs including staff reductions, and focused on improving gross margin through podcasts, audiobooks and promotional tools sold to artists and labels. Spotify reported its first full year of operating profit in 2024. The shift showed that its scale had brought pricing power: subscribers largely stayed despite higher prices.</p>
+<h2>Strengths</h2>
+<ul><li><strong>Scale and data.</strong> Its user base and listening data power personalised recommendations that competitors struggle to match.</li><li><strong>Habit.</strong> Playlists, saved libraries and listening history create switching costs for users.</li><li><strong>Platform neutrality.</strong> Spotify works across almost every device, unlike some rivals tied to their own hardware.</li><li><strong>Pricing headroom.</strong> Music streaming remains cheap compared with many other entertainment subscriptions.</li></ul>
+<h2>Risks</h2>
+<ul><li><strong>Label power.</strong> A small number of major record labels control much of the music catalogue and negotiate hard on royalties.</li><li><strong>Competition.</strong> Apple Music, YouTube Music and Amazon Music are backed by companies that can treat music as part of a wider ecosystem.</li><li><strong>App store rules.</strong> Spotify has long disputed app store fees and restrictions, which affect how it acquires and charges subscribers.</li><li><strong>Content costs.</strong> Expanding into podcasts and audiobooks requires spending that must earn its return.</li></ul>
+<h2>What to watch</h2>
+<div class="scroll"><table><thead><tr><th>Metric</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Premium subscribers and net additions</td><td>The core of revenue</td></tr>
+<tr><td>Average revenue per user</td><td>Effect of price increases and plan mix</td></tr>
+<tr><td>Gross margin</td><td>Progress against royalty costs</td></tr>
+<tr><td>Operating margin and free cash flow</td><td>Whether profitability is durable</td></tr>
+<tr><td>Monthly active users</td><td>The funnel for future subscribers</td></tr></tbody></table></div>
+<div class="note"><b>The general lesson</b>A business with a weak-looking gross margin can still become very profitable if it has pricing power and low incremental costs. Watch the direction of margins, not just their level.</div>
+<h2>Why streaming changed the music industry</h2>
+<p>Recorded music revenue fell for over a decade as CD sales collapsed and piracy spread. Streaming reversed that decline. Global recorded music revenue has grown for years since the mid-2010s, driven mainly by paid subscriptions. That recovery strengthened the major labels' negotiating position, because Spotify needs their catalogues. The relationship is mutually dependent: labels need Spotify's audience and Spotify needs labels' music. How the economics are shared between them is the central long-term question for Spotify's margins.</p>
+<p>This note is for education only and is not a recommendation to buy or sell any security.</p>`},
+{id:'read-annual-report',cat:'research',date:'2026-04-04',
+title:'How to read an annual report: where the useful parts hide',
+dek:'Annual reports can run to hundreds of pages. Knowing where to look turns them from a chore into the best free research source there is.',
+body:`<p>An annual report is the most complete document a listed company publishes about itself. It contains the audited financial statements, management's account of the year and a great deal of detail you will not find in news coverage. It is also long, repetitive in places and written partly for regulators. Reading it efficiently is a skill.</p>
+<h2>The structure</h2>
+<p>UK annual reports and US 10-K filings are organised differently, but contain similar parts:</p>
+<div class="scroll"><table><thead><tr><th>Section</th><th>UK annual report</th><th>US 10-K</th></tr></thead><tbody>
+<tr><td>Business overview</td><td>Strategic report</td><td>Item 1: Business</td></tr>
+<tr><td>Risks</td><td>Principal risks and uncertainties</td><td>Item 1A: Risk factors</td></tr>
+<tr><td>Management's discussion</td><td>Financial review, chief executive's review</td><td>Item 7: MD&amp;A</td></tr>
+<tr><td>Governance and pay</td><td>Corporate governance, remuneration report</td><td>Proxy statement, filed separately</td></tr>
+<tr><td>Financial statements</td><td>Financial statements and notes</td><td>Item 8</td></tr></tbody></table></div>
+<h2>A reading order that works</h2>
+<ol><li><strong>Business description.</strong> What the company does, its segments, customers and competitors, in its own words.</li><li><strong>The financial statements.</strong> Income statement, balance sheet and cash flow statement, comparing this year with last.</li><li><strong>Segment note.</strong> Revenue and profit by division and geography, often more revealing than the totals.</li><li><strong>Management's discussion.</strong> Why the numbers changed, according to management.</li><li><strong>Risk factors.</strong> Skim for anything specific rather than boilerplate. New risks added this year are especially worth noting.</li><li><strong>Notes to the accounts.</strong> Debt maturities, leases, pensions, share-based pay, acquisitions and accounting policies.</li><li><strong>Remuneration report.</strong> How executives are paid, and what targets they must hit.</li></ol>
+<h2>Notes worth reading closely</h2>
+<ul><li><strong>Revenue recognition.</strong> When the company books revenue, especially for long contracts.</li><li><strong>Debt.</strong> Interest rates, maturities and covenants.</li><li><strong>Contingent liabilities.</strong> Legal cases and guarantees that could become costs.</li><li><strong>Related party transactions.</strong> Dealings with directors or major shareholders.</li><li><strong>Auditor's report.</strong> Look for key audit matters and anything unusual. A qualified opinion is a serious warning.</li></ul>
+<h2>Signals of a well-run company</h2>
+<p>Clear writing that explains bad news as plainly as good news. Consistent metrics from year to year. Executive pay tied to returns on capital and long-term performance rather than revenue growth alone. A chief executive's letter that acknowledges mistakes. Warren Buffett's letters to Berkshire Hathaway shareholders are a famous example of the standard.</p>
+<h2>Warning signs</h2>
+<ul><li>Key performance indicators that change definition every year.</li><li>Growing gaps between adjusted and statutory profit.</li><li>Frequent changes of auditor or finance director.</li><li>Complex structures that make it hard to see where profit is earned.</li></ul>
+<h2>Free sources for annual reports</h2>
+<p>Every listed company publishes its annual report on its investor relations website, usually alongside results presentations, transcripts and older reports. UK filings are also available from Companies House, and US filings from the SEC's EDGAR database, both free. For European companies, national regulators and stock exchanges host filings. Many investor relations sites also offer email alerts for new results. Building a habit of downloading and reading the latest report for every company you own or research is one of the cheapest edges available to an individual investor.</p>
+<p>Set aside an hour for your first full read of any company. After that, comparing a new report with the previous one usually takes far less time, because you only need to find what changed.</p>
+<div class="note"><b>Compare across years</b>Read the same section in three consecutive annual reports. What management emphasises, and what quietly disappears, often tells you more than any single year.</div>`},
+{id:'thematic-etfs',cat:'etfs',date:'2026-08-14',
+title:'Thematic ETFs: why exciting funds often disappoint',
+dek:'Robotics, clean energy, cybersecurity, AI. Thematic funds sell a story about the future. The returns have often been less inspiring than the pitch.',
+body:`<p>Thematic ETFs focus on a trend rather than a region or a whole market: artificial intelligence, robotics, cloud computing, clean energy, ageing populations, cannabis, space. They are easy to understand and fun to own. They are also among the funds most likely to disappoint the people who buy them.</p>
+<h2>The problem of timing</h2>
+<p>New thematic funds are usually launched after a theme has become popular, which means after the stocks in it have already risen. Research by Morningstar on thematic funds sold in Europe and elsewhere found that many were closed or merged within a few years, and a large share underperformed a global equity fund over longer periods. Money tends to flow in near the peak of enthusiasm and out after the fall.</p>
+<h2>A good story is not a good price</h2>
+<p>A theme can be right and the investment can still fail. Clean energy is a real and growing industry, yet clean energy stocks fell sharply after the boom of 2020 as valuations collapsed and interest rates rose. Investors who bought near the top lost heavily despite the trend continuing. The market had priced in the growth already.</p>
+<h2>Other common issues</h2>
+<ul><li><strong>Higher fees.</strong> Thematic ETFs typically charge more than broad index funds.</li><li><strong>Concentration.</strong> Many hold a few dozen stocks, often overlapping heavily with the largest technology companies you already own.</li><li><strong>Loose definitions.</strong> A "metaverse" or "AI" fund may hold companies whose link to the theme is small.</li><li><strong>Winners outside the fund.</strong> The biggest beneficiaries of a trend are often not the obvious "pure plays". Railways benefited enormously from the car-era economy without being in the car industry.</li></ul>
+<h2>Check the overlap</h2>
+<p>Before buying a thematic fund, compare its top ten holdings with your existing funds. If you already own a global or US index fund, you may already hold many of the same companies, so the thematic fund simply increases concentration.</p>
+<h2>If you still want one</h2>
+<ul><li>Keep it small, a modest slice of the equity portfolio.</li><li>Buy themes you believe in for a decade, not this year's headline.</li><li>Prefer funds with clear index rules, reasonable fees and substantial assets.</li><li>Avoid buying after a big run-up; enthusiasm is usually already priced in.</li><li>Decide in advance how long you will hold it, and what would make you sell.</li></ul>
+<h2>How themes come and go</h2>
+<p>Past thematic waves include internet funds around 2000, emerging markets and commodities in the late 2000s, cannabis and blockchain funds in 2018, and clean energy, genomics and disruptive innovation funds in 2020 and 2021. Each wave attracted large inflows near the peak and saw heavy outflows after prices fell. Some underlying trends continued strongly even as the funds disappointed. The lesson is not that themes are wrong, but that excitement is usually priced in by the time a fund launches and money pours in.</p>
+<div class="note"><b>The core and satellite approach again</b>A global index fund already owns the future winners of most themes, in proportion to their size. Thematic funds work best, if at all, as a small satellite rather than a replacement for the core.</div>`},
+{id:'equal-weight-vs-market-cap',cat:'etfs',date:'2026-07-18',
+title:'Equal weight versus market-cap weight: what is the difference?',
+dek:'Most index funds give the biggest companies the biggest weights. Equal-weight funds treat every company the same. Each has costs and benefits.',
+body:`<p>In a market-cap weighted index, each company's weight is proportional to its stock market value. In the S&amp;P 500, the largest companies make up a large share of the index, and a handful of technology giants can account for a third or more of it. In an equal-weight version of the same index, each of the 500 companies gets the same weight, about 0.2% each, reset at regular intervals.</p>
+<h2>The case for market-cap weighting</h2>
+<ul><li><strong>It is the market.</strong> A cap-weighted fund owns each company in proportion to its value, so it matches the average return of all investors before costs.</li><li><strong>Low turnover.</strong> As prices move, weights adjust automatically, so the fund rarely needs to trade. That keeps costs and taxes low.</li><li><strong>Capacity.</strong> It can absorb enormous amounts of money without distorting prices.</li><li><strong>Winners run.</strong> The fund lets successful companies grow to large weights rather than trimming them.</li></ul>
+<h2>The case for equal weighting</h2>
+<ul><li><strong>Less concentration.</strong> No single company or sector dominates. When a few giants dominate an index, equal weighting spreads risk more widely.</li><li><strong>Built-in rebalancing.</strong> Regular rebalancing trims winners and adds to losers, a form of buying low and selling high.</li><li><strong>Tilts to smaller companies and value.</strong> Equal weighting gives more weight to smaller companies within the index, which has historically sometimes added returns.</li></ul>
+<h2>The trade-offs</h2>
+<div class="scroll"><table><thead><tr><th></th><th>Market-cap weight</th><th>Equal weight</th></tr></thead><tbody>
+<tr><td>Fees</td><td>Usually very low</td><td>Somewhat higher</td></tr>
+<tr><td>Turnover</td><td>Low</td><td>Higher, from regular rebalancing</td></tr>
+<tr><td>Concentration</td><td>Can be high in the largest companies</td><td>Spread evenly</td></tr>
+<tr><td>Style tilt</td><td>Neutral by definition</td><td>Towards smaller and cheaper companies</td></tr>
+<tr><td>When it does better</td><td>When the largest companies lead</td><td>When the broader market catches up</td></tr></tbody></table></div>
+<h2>Recent experience</h2>
+<p>In periods when a small number of very large technology companies drove most of the market's gains, cap-weighted indices beat their equal-weight versions by a wide margin. In periods when leadership broadened, equal weight did better. Over long histories, results have varied by period and market, and there is no permanent winner.</p>
+<h2>How to use this</h2>
+<p>For most investors, a cap-weighted global fund remains a sensible core, because it is cheap, diversified across countries and represents the market. Investors worried about concentration in a few mega-caps can add an equal-weight fund as a partial complement, accepting slightly higher costs and the risk of lagging when the giants keep winning.</p>
+<h2>Other weighting schemes</h2>
+<p>Equal and market-cap weighting are not the only choices. Fundamental indices weight companies by measures such as sales, earnings or dividends, tilting towards value. Minimum volatility indices weight to reduce overall price swings. Capped indices limit any single company to a maximum weight, often used in sector or country funds where one giant dominates. Each scheme produces a different portfolio from the same list of companies. Understanding the weighting method is as important as understanding which index a fund tracks, because it determines what you actually own.</p>
+<h2>A quick check</h2>
+<p>Compare the top ten holdings and sector weights of a cap-weighted fund and its equal-weight version. The difference will show you exactly which bets each approach is making.</p>
+<div class="note"><b>Check your concentration</b>Look at the top ten holdings of your main fund and add up their weights. If you are uncomfortable with that figure, that discomfort is the real question to answer, whichever weighting you choose.</div>`},
+{id:'emerging-markets-etfs',cat:'etfs',date:'2026-06-21',
+title:'Emerging markets ETFs: what you actually own',
+dek:'Emerging markets are home to most of the world’s people and a growing share of its economy. The ETFs that track them hold a more particular mix than the label suggests.',
+body:`<p>Emerging markets funds track companies listed in developing economies, usually through indices such as the MSCI Emerging Markets or FTSE Emerging. They offer exposure to faster-growing economies and to companies most investors do not otherwise own. They also bring risks that developed-market funds do not.</p>
+<h2>Where the money goes</h2>
+<p>An emerging markets index is far from evenly spread. A few countries dominate, typically China, India, Taiwan and South Korea, with smaller weights in Brazil, Saudi Arabia, South Africa, Mexico and others. Taiwan's weight is driven largely by TSMC, the world's leading contract chipmaker, which is often the single largest holding. India's weight has grown in recent years as its market expanded.</p>
+<p>Classification differs between index providers. South Korea, for example, is treated as an emerging market by MSCI but as developed by FTSE. Two funds with "emerging markets" in the name can therefore hold different things.</p>
+<h2>What drives returns</h2>
+<ul><li><strong>Economic growth does not equal stock returns.</strong> Studies have found little reliable link between a country's GDP growth and its stock market returns. Valuations, governance and how much profit reaches minority shareholders matter more.</li><li><strong>Currencies.</strong> Returns for a UK or eurozone investor depend heavily on emerging market currencies against sterling or the euro.</li><li><strong>Commodities.</strong> Several emerging markets are heavy in energy, mining and materials, so commodity cycles move them.</li><li><strong>Global interest rates.</strong> A strong US dollar and rising US rates have often weighed on emerging markets.</li></ul>
+<h2>Risks particular to emerging markets</h2>
+<ul><li><strong>Governance.</strong> State-owned enterprises and controlling families can put other priorities ahead of minority shareholders.</li><li><strong>Political and regulatory risk.</strong> Sudden policy changes, such as China's crackdown on education and technology companies in 2021, can hit whole sectors.</li><li><strong>Capital controls and sanctions.</strong> Russian stocks were removed from major indices in 2022 after sanctions made them untradeable for foreign investors, and funds wrote them down to near zero.</li><li><strong>Liquidity.</strong> Some markets trade thinly, which raises costs.</li></ul>
+<h2>Choosing a fund</h2>
+<div class="scroll"><table><thead><tr><th>Option</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Broad emerging markets ETF</td><td>All major emerging countries, weighted by market value</td></tr>
+<tr><td>Emerging markets excluding China</td><td>Removes China for investors wanting less exposure to it</td></tr>
+<tr><td>Single-country ETFs</td><td>A concentrated bet on one market, such as India</td></tr>
+<tr><td>Global all-cap fund</td><td>Includes emerging markets at their global weight automatically</td></tr></tbody></table></div>
+<h2>How much to hold</h2>
+<p>Emerging markets make up roughly a tenth of global stock market value. A global all-world fund already includes them at about that weight, so many investors need no separate fund. Those who want more can add a dedicated emerging markets fund, accepting higher volatility and periods, sometimes a decade long, when emerging markets lag developed ones.</p>
+<h2>Active or passive in emerging markets?</h2>
+<p>Some argue that emerging markets are less efficient than developed ones, giving active managers more opportunity to add value through research and avoiding poorly governed companies. The evidence is mixed: SPIVA and similar studies have found that most active emerging markets funds still trailed their benchmarks over long periods after fees, though the share is sometimes lower than in developed markets. A low-cost index fund remains a sensible default, with active funds worth considering only where the manager has a long, consistent record and reasonable fees.</p>
+<div class="note"><b>Look under the label</b>Check the country weights and top holdings of any emerging markets fund before buying. You may find your "diversified" fund is heavily dependent on a few countries and a handful of very large companies.</div>`},
+{id:'how-etfs-work',cat:'etfs',date:'2026-05-25',
+title:'How ETFs work: creation, redemption and why the price tracks the value',
+dek:'An ETF trades like a share but holds a basket of assets. A clever mechanism behind the scenes keeps the two in line.',
+body:`<p>An exchange-traded fund is a fund whose shares trade on a stock exchange throughout the day. Unlike a traditional fund, which you buy or sell once a day at its net asset value (NAV), an ETF has a market price that changes every second. So what stops that price drifting far away from the value of the assets the ETF holds?</p>
+<h2>Authorised participants</h2>
+<p>The answer is a group of large financial firms called <strong>authorised participants</strong> (APs). They have a special agreement with the ETF provider that lets them create and redeem ETF shares in large blocks, often tens of thousands of shares at a time.</p>
+<h2>Creation</h2>
+<p>When an ETF trades above the value of its holdings, at a premium, an AP can buy the underlying shares in the market, deliver them to the ETF provider and receive newly created ETF shares in return. It then sells those ETF shares on the exchange at the higher price, pocketing the difference. That extra selling pushes the ETF price back down towards its NAV.</p>
+<h2>Redemption</h2>
+<p>When an ETF trades below its NAV, at a discount, the AP does the reverse. It buys ETF shares cheaply on the exchange, hands them back to the provider and receives the underlying shares, which it sells at their full value. The buying pressure lifts the ETF price back up.</p>
+<div class="scroll"><table><thead><tr><th>Situation</th><th>AP action</th><th>Effect on ETF price</th></tr></thead><tbody>
+<tr><td>ETF price above NAV</td><td>Create new ETF shares and sell them</td><td>Pushed down</td></tr>
+<tr><td>ETF price below NAV</td><td>Buy ETF shares and redeem them</td><td>Pushed up</td></tr></tbody></table></div>
+<h2>Why this matters to you</h2>
+<ul><li><strong>Tight tracking.</strong> For large ETFs holding liquid assets, this arbitrage keeps the price very close to NAV most of the time.</li><li><strong>Liquidity beyond trading volume.</strong> An ETF that trades little can still be easy to buy and sell, because APs can create shares on demand. The liquidity of the underlying assets matters more than the ETF's own volume.</li><li><strong>Tax efficiency.</strong> In some jurisdictions, notably the US, redemptions in kind let ETFs pass out low-cost shares and avoid realising capital gains inside the fund.</li></ul>
+<h2>When gaps appear</h2>
+<p>In stressed markets, or for ETFs holding assets that trade less freely, such as some corporate bonds or emerging markets, premiums and discounts can widen. In March 2020, several bond ETFs traded at notable discounts to their stated NAV, partly because the NAV itself was based on stale bond prices. The ETF price was arguably the more accurate reflection of what the bonds could be sold for.</p>
+<h2>Practical tips when trading ETFs</h2>
+<ol><li>Use limit orders rather than market orders, especially for less traded ETFs.</li><li>Avoid trading in the first and last few minutes of the session, when spreads can be wider.</li><li>Trade when the underlying market is open. A US equity ETF listed in London tracks most closely when US markets are also trading.</li><li>Check the bid-ask spread, which is a real cost on each trade.</li></ol>
+<h2>ETFs versus traditional index funds</h2>
+<p>Both can track the same index at similar cost. ETFs trade throughout the day at market prices, which suits investors who want to trade at a specific time or use limit orders. Traditional open-ended index funds, often called OEICs or unit trusts in the UK, trade once a day at the fund's price, which can be simpler for regular monthly investing and avoids bid-ask spreads. Some platforms charge differently for each, so the cheapest choice depends on how often you trade and where you hold the investment.</p>
+<div class="note"><b>The short version</b>An ETF is a fund that trades like a share, kept honest by professional traders who profit from correcting any gap between its price and the value of what it holds.</div>`},
+{id:'leveraged-inverse-etfs',cat:'etfs',date:'2026-04-28',
+title:'Leveraged and inverse ETFs: why they decay over time',
+dek:'A fund that promises twice the daily return of an index sounds like twice the long-run return. It is not, and the difference can be painful.',
+body:`<p>Leveraged ETFs aim to deliver a multiple, such as two or three times, of an index's daily return. Inverse ETFs aim to deliver the opposite of the daily return. Leveraged inverse funds combine both. The key word in every case is <strong>daily</strong>. These products reset their exposure each day, and that has large consequences for anyone holding them longer.</p>
+<h2>Volatility decay in one example</h2>
+<div class="scroll"><table><thead><tr><th>Day</th><th class="n">Index move</th><th class="n">Index value</th><th class="n">2x fund move</th><th class="n">2x fund value</th></tr></thead><tbody>
+<tr><td>Start</td><td class="n"></td><td class="n">100.00</td><td class="n"></td><td class="n">100.00</td></tr>
+<tr><td>1</td><td class="n">+10%</td><td class="n">110.00</td><td class="n">+20%</td><td class="n">120.00</td></tr>
+<tr><td>2</td><td class="n">−9.09%</td><td class="n">100.00</td><td class="n">−18.18%</td><td class="n">98.18</td></tr></tbody></table></div>
+<p class="cap">Illustrative, before fees and financing costs.</p>
+<p>The index ends where it started. The 2x fund ends almost 2% lower. Repeat that pattern for weeks of choppy markets and the losses compound. This is called volatility decay, or beta slippage. The more volatile the index, and the higher the leverage, the stronger the effect.</p>
+<h2>When leveraged funds do better than expected</h2>
+<p>In a steady trend with low volatility, daily compounding can work in your favour, and a 2x fund can return more than twice the index over the period. The problem is that nobody knows in advance whether the coming months will be smooth or choppy.</p>
+<h2>Inverse funds are not a simple hedge</h2>
+<p>An inverse fund held for months will usually not return the opposite of the index over that period. In a volatile, sideways market, both the index and its inverse fund can lose money at the same time. Investors who buy an inverse ETF as a long-term "crash protection" often find it has bled value long before any crash arrives.</p>
+<h2>Additional costs</h2>
+<ul><li>Higher ongoing charges than ordinary index funds.</li><li>Financing and swap costs embedded in the fund.</li><li>Frequent rebalancing inside the fund.</li></ul>
+<h2>Who uses them</h2>
+<p>These products were designed for professional traders making short-term bets or hedges, often within a single day, who monitor positions constantly. Regulators in several countries have issued warnings that they are unsuitable for most retail investors to hold for long periods. Product documents usually say the same thing in their small print.</p>
+<h2>Leveraged ETPs in Europe</h2>
+<p>In the UK and Europe, many leveraged and inverse products are structured as exchange-traded products or notes rather than UCITS funds. These can carry issuer credit risk and different protections, which makes reading the product document even more important.</p>
+<h2>How the daily reset works</h2>
+<p>To keep exactly twice the index exposure each day, a 2x fund must rebalance after every move. After a rise, the fund's assets have grown, so it must add exposure to keep the ratio at 2x. After a fall, it must cut exposure. That means the fund systematically buys after gains and sells after losses, the opposite of rebalancing towards a target. In trending markets this helps; in choppy markets it repeatedly buys high and sells low, which is the mechanical source of decay. The fund is working exactly as designed, just not as many buyers expect.</p>
+<div class="note"><b>If you are tempted</b>Ask whether you would be comfortable checking the position every day. If not, a leveraged daily-reset product is probably the wrong tool, however strong your view on the market.</div>`},
+{id:'reits-explained',cat:'dividends',date:'2026-08-11',
+title:'REITs: earning rental income through the stock market',
+dek:'Real estate investment trusts let you own a slice of offices, warehouses and flats without buying property. Their rules make them natural income investments.',
+body:`<p>A real estate investment trust (REIT) is a listed company that owns and usually operates income-producing property. In exchange for favourable tax treatment, REITs must distribute most of their profits to shareholders. In the US, a REIT must pay out at least 90% of its taxable income. UK REITs must distribute at least 90% of the profits from their property rental business. That makes them a common holding for income investors.</p>
+<h2>Why REITs exist</h2>
+<p>Property has traditionally required large sums, borrowing and active management. REITs make it possible to own diversified property portfolios through a share purchase, with daily liquidity, professional management and the ability to invest small amounts.</p>
+<h2>Types of REIT</h2>
+<div class="scroll"><table><thead><tr><th>Type</th><th>What they own</th><th>Key driver</th></tr></thead><tbody>
+<tr><td>Logistics and industrial</td><td>Warehouses and distribution centres</td><td>E-commerce and supply chains</td></tr>
+<tr><td>Residential</td><td>Rental flats, student housing</td><td>Housing demand and rent regulation</td></tr>
+<tr><td>Offices</td><td>Office buildings</td><td>Working patterns and employment</td></tr>
+<tr><td>Retail</td><td>Shopping centres, retail parks</td><td>Consumer spending and online competition</td></tr>
+<tr><td>Healthcare</td><td>Care homes, medical facilities</td><td>Ageing populations, operator health</td></tr>
+<tr><td>Specialist</td><td>Data centres, mobile towers, self-storage</td><td>Technology and niche demand</td></tr></tbody></table></div>
+<h2>Measuring REITs</h2>
+<p>Standard earnings figures can mislead for property companies, because depreciation and property revaluations distort profit. Analysts use other measures:</p>
+<ul><li><strong>Funds from operations (FFO)</strong> or EPRA earnings: profit adjusted to strip out property revaluations and similar items.</li><li><strong>Net asset value (NAV) per share:</strong> the estimated value of the property minus debt, per share. REITs often trade at premiums or discounts to NAV.</li><li><strong>Loan to value (LTV):</strong> debt as a share of property value. Higher LTV means more risk.</li><li><strong>Occupancy and rent growth:</strong> how full the buildings are and how fast rents are rising.</li></ul>
+<h2>Interest rate sensitivity</h2>
+<p>REITs often fall when interest rates rise sharply, as in 2022. Higher rates increase borrowing costs, make the dividend yield relatively less attractive compared with bonds, and push down property valuations. When rates fall, the reverse can happen.</p>
+<h2>Tax treatment</h2>
+<p>In the UK, REIT dividends paid from the tax-exempt property business are paid as property income distributions (PIDs), generally with basic rate tax withheld, and are taxed as property income rather than as ordinary dividends. Holding REITs inside an ISA or pension avoids this complication. Other countries have their own rules.</p>
+<h2>REITs versus owning property directly</h2>
+<p>Owning a buy-to-let property gives you control, leverage through a mortgage and direct rental income, but it also brings concentration in a single property, tenant issues, maintenance, transaction costs and illiquidity. REITs offer diversification across many properties and tenants, professional management and the ability to sell in seconds. On the other hand, REIT prices move with the stock market and can diverge sharply from underlying property values in the short term. Many investors use REITs to gain property exposure without the work of being a landlord.</p>
+<p>A useful first step is to compare a REIT’s dividend with its funds from operations per share. A payout comfortably below FFO leaves room for repairs, debt reduction and future growth; a payout above it is a warning sign.</p>
+<div class="note"><b>Diversify within property</b>Different property types have behaved very differently, as offices struggled after the shift to hybrid working while logistics boomed. A broad REIT fund spreads that risk.</div>`},
+{id:'dividend-aristocrats',cat:'dividends',date:'2026-07-15',
+title:'Dividend aristocrats and kings: what the lists really tell you',
+dek:'Companies that raise their dividends for decades attract a loyal following. A long streak is a useful signal, but not a guarantee.',
+body:`<p>The S&amp;P 500 Dividend Aristocrats index includes companies in the S&amp;P 500 that have increased their dividend every year for at least 25 consecutive years, subject to size and liquidity rules. "Dividend Kings" is an informal label for companies with at least 50 consecutive years of increases. Similar indices exist in other markets, sometimes with shorter required streaks.</p>
+<h2>What a long streak signals</h2>
+<ul><li><strong>Durable businesses.</strong> Raising a dividend through several recessions requires stable cash flows, often from consumer staples, industrial, healthcare and utility companies.</li><li><strong>Management discipline.</strong> A long streak becomes part of a company's identity, and boards are reluctant to break it, which encourages conservative financial management.</li><li><strong>Shareholder focus.</strong> These companies have consistently returned cash rather than spending it all on growth or acquisitions.</li></ul>
+<h2>What it does not tell you</h2>
+<ul><li><strong>Valuation.</strong> Popular dividend growers can trade at high prices, which lowers future returns.</li><li><strong>Growth rate.</strong> Some companies keep the streak alive with token increases of a fraction of a percent.</li><li><strong>Future safety.</strong> A streak is backward-looking. Companies with long records have cut dividends, especially in financial crises, when banks and some property companies with long histories suspended payouts.</li><li><strong>Total return.</strong> Over some periods, aristocrat indices have lagged the broader market, especially when technology stocks that pay little or no dividend led.</li></ul>
+<h2>Survivorship in the list</h2>
+<p>When a company cuts its dividend, it drops off the list. That means the current list contains only survivors. Looking at today's members and their past records makes the strategy look safer than it was in real time, because the companies that fell out are no longer visible.</p>
+<h2>Using the lists well</h2>
+<ol><li>Treat the list as a starting point for research, not a buy list.</li><li>Check payout ratio and free cash flow cover for each company.</li><li>Compare recent dividend growth with the long-run average. Slowing increases can signal strain.</li><li>Look at debt: a company borrowing to maintain its streak is at risk.</li><li>Consider valuation relative to its own history.</li></ol>
+<div class="scroll"><table><thead><tr><th>Check</th><th>Healthy sign</th><th>Warning sign</th></tr></thead><tbody>
+<tr><td>Payout ratio</td><td>Stable or falling</td><td>Rising towards or above 100%</td></tr>
+<tr><td>Recent increases</td><td>In line with earnings growth</td><td>Token increases</td></tr>
+<tr><td>Debt</td><td>Stable relative to earnings</td><td>Rising to fund the payout</td></tr>
+<tr><td>Earnings trend</td><td>Growing</td><td>Flat or falling</td></tr></tbody></table></div>
+<h2>Funds versus individual stocks</h2>
+<p>Several ETFs track dividend aristocrat indices, offering diversified exposure. They tend to tilt towards value, quality and lower volatility, so expect them to behave differently from the broad market, sometimes better, sometimes worse.</p>
+<h2>Where aristocrats are found</h2>
+<p>Long dividend growth streaks cluster in certain sectors. Consumer staples companies selling everyday products, industrial companies with niche market positions, healthcare companies and some utilities and insurers are well represented. Technology companies are rarer, partly because many are younger and partly because they historically preferred reinvestment and buybacks. This sector concentration means an aristocrat portfolio behaves differently from the broad market: often more defensive in downturns and slower in strong technology-led rallies. Knowing that in advance helps you hold the strategy through periods when it lags.</p>
+<div class="note"><b>Streaks and incentives</b>The desire to protect a famous streak can push a board to keep raising a dividend it should cut. Watch whether the cash flow supports the increase, not just whether the increase happened.</div>`},
+{id:'special-scrip-dividend-cuts',cat:'dividends',date:'2026-06-18',
+title:'Special dividends, scrip dividends and dividend cuts',
+dek:'Not every dividend is a regular cash payment. Understanding the variations helps you read what a company is really telling you.',
+body:`<p>Most dividends arrive as regular cash payments, quarterly in the US and often twice a year in the UK and Europe. Companies also use other forms, and the choice says something about their finances and priorities.</p>
+<h2>Special dividends</h2>
+<p>A special dividend is a one-off payment on top of the regular dividend. Companies use them to return excess cash after an unusually strong year, an asset sale or a build-up of cash on the balance sheet, without committing to a higher regular payout. Some companies, particularly cyclical ones such as miners and housebuilders, pay variable or special dividends as a deliberate policy, so that payouts flex with profits.</p>
+<p>A special dividend is a positive sign of cash generation but should not be counted in the ongoing yield. Many data screens include it, which inflates the apparent yield.</p>
+<h2>Scrip dividends</h2>
+<p>A scrip dividend gives shareholders the option of receiving new shares instead of cash. It works like an automatic reinvestment plan, often without dealing charges. For the company, it conserves cash. The catch is dilution: new shares are created, so the share count rises. If many shareholders take the scrip, the company's per-share figures are diluted, and some companies buy back shares to offset it. Scrip shares are generally taxed as income in the same way as cash dividends.</p>
+<h2>Interim, final and quarterly dividends</h2>
+<p>UK companies typically pay an interim dividend after the half-year results and a final dividend after the full-year results, approved by shareholders at the annual meeting. US companies usually pay four equal quarterly dividends. When calculating yield, add up all regular payments over twelve months.</p>
+<h2>Dividend cuts</h2>
+<p>A cut is one of the strongest negative signals a company can send, which is why boards avoid it until they have little choice. Common causes include:</p>
+<ul><li>A sustained fall in profits or cash flow.</li><li>Rising debt or pressure from lenders.</li><li>A need to fund investment or a turnaround.</li><li>Regulatory intervention, as when UK regulators asked banks to suspend dividends in 2020.</li><li>A deliberate reset to a more sustainable policy, sometimes by new management.</li></ul>
+<h2>Is a cut always bad news?</h2>
+<p>Not necessarily for long-term holders. Share prices usually fall when cuts are announced, but often the market has already anticipated the cut, and a lower, sustainable dividend can strengthen a company. A cut that funds high-return investment or repairs a stretched balance sheet can be the right decision. What matters is whether the business behind it is recovering or deteriorating.</p>
+<div class="scroll"><table><thead><tr><th>Type</th><th>What it signals</th><th>Treat as</th></tr></thead><tbody>
+<tr><td>Regular dividend increase</td><td>Confidence in steady cash flows</td><td>Part of ongoing yield</td></tr>
+<tr><td>Special dividend</td><td>Excess cash, one-off</td><td>A bonus, not ongoing yield</td></tr>
+<tr><td>Scrip option</td><td>Desire to conserve cash</td><td>Reinvestment with dilution</td></tr>
+<tr><td>Dividend cut</td><td>Financial strain or strategy reset</td><td>A reason to re-examine the thesis</td></tr></tbody></table></div>
+<h2>Dividend reinvestment plans</h2>
+<p>Separate from scrip dividends, many brokers and some companies offer dividend reinvestment plans (DRIPs). Here, the cash dividend is paid and then used to buy existing shares in the market, so no new shares are created and there is no dilution. DRIPs often have low or no dealing charges. For tax purposes in most countries, the dividend is still treated as income when paid. Keeping records of each reinvestment matters, because each purchase adds to your cost base for calculating future capital gains.</p>
+<div class="note"><b>Read the reasoning</b>When a company changes its dividend in any direction, the results statement usually explains why. That explanation, and whether it is convincing, matters more than the number itself.</div>`},
+{id:'monthly-dividend-portfolio',cat:'dividends',date:'2026-05-22',
+title:'Building a portfolio that pays you every month',
+dek:'Most companies pay dividends quarterly or twice a year. With some planning, a portfolio can produce income every month. Whether that matters is another question.',
+body:`<p>For people living on investment income, a regular monthly payment feels like a salary and makes budgeting easier. Because most companies pay on different schedules, a portfolio can be built to produce dividends throughout the year.</p>
+<h2>How payment schedules work</h2>
+<ul><li><strong>US companies</strong> usually pay quarterly, often in one of three cycles: January, April, July and October; February, May, August and November; or March, June, September and December.</li><li><strong>UK companies</strong> usually pay an interim and a final dividend each year, though some large companies pay quarterly.</li><li><strong>European companies</strong> often pay once a year, many in the spring.</li><li><strong>Some funds and REITs</strong> pay monthly.</li></ul>
+<h2>Two ways to build monthly income</h2>
+<p><strong>Stagger individual holdings.</strong> Choose companies across the three quarterly cycles so that something pays every month. Combined with UK and European payers, the monthly total can be smoothed.</p>
+<p><strong>Use income funds.</strong> Many equity income funds, bond funds and some ETFs distribute monthly or quarterly. Holding a few with different payment dates achieves the same result with more diversification.</p>
+<div class="scroll"><table><thead><tr><th>Month</th><th>Example source</th></tr></thead><tbody>
+<tr><td>Jan, Apr, Jul, Oct</td><td>US quarterly payers on the first cycle</td></tr>
+<tr><td>Feb, May, Aug, Nov</td><td>US quarterly payers on the second cycle</td></tr>
+<tr><td>Mar, Jun, Sep, Dec</td><td>US quarterly payers on the third cycle</td></tr>
+<tr><td>Spring and autumn</td><td>UK interim and final dividends</td></tr>
+<tr><td>Every month</td><td>Monthly-paying funds or REITs</td></tr></tbody></table></div>
+<p class="cap">Illustrative structure. Payment dates vary by company and can change.</p>
+<h2>The trade-off</h2>
+<p>Building a portfolio around payment dates can lead to poor choices: owning a weaker company because it pays in March. Payment timing should be the last consideration, after quality, valuation and diversification. A simpler alternative is to hold a diversified portfolio, collect dividends into a cash account, and pay yourself a fixed monthly amount from that account. The smoothing then happens in your own cash buffer rather than in the portfolio.</p>
+<h2>Total return thinking</h2>
+<p>Many investors living off their portfolio now use a total return approach: they hold a diversified portfolio regardless of yield and sell a small portion of investments when dividends do not cover spending. This keeps the portfolio diversified rather than tilted towards high-yield sectors. Selling some shares to fund spending is not inherently worse than receiving a dividend, since a dividend also reduces the company's value by the amount paid.</p>
+<h2>Practical steps</h2>
+<ol><li>Estimate the annual income you need.</li><li>Build a diversified portfolio that produces part or all of it.</li><li>Keep one to two years of spending in cash to smooth payments and avoid forced sales.</li><li>Pay yourself monthly from the cash account.</li><li>Top up the cash account from dividends and, when needed, from selling investments that are overweight.</li></ol>
+<h2>Sustainable withdrawal rates</h2>
+<p>How much income can a portfolio safely provide? Research based on US historical returns, including the well-known Trinity study, suggested that withdrawing about 4% of the starting value each year, adjusted for inflation, survived most historical 30-year periods for a balanced portfolio. Later research has debated whether lower rates are prudent given different valuations, longer retirements and non-US markets. Whatever the rate, flexibility helps: cutting spending a little after bad years significantly improves the odds that a portfolio lasts.</p>
+<div class="note"><b>Check the tax</b>Income taxes on dividends, and foreign withholding taxes, reduce what you actually receive. Holding income investments in tax-sheltered accounts where possible makes a large difference over time.</div>`},
+{id:'uk-dividend-investing',cat:'dividends',date:'2026-04-25',
+title:'UK dividend investing: the FTSE as an income market',
+dek:'The UK market has long been one of the highest-yielding in the developed world. That reflects what the UK market is made of.',
+body:`<p>The FTSE 100 has historically offered a higher dividend yield than the S&amp;P 500, often by a wide margin. For income investors, that makes UK shares a natural place to look. Understanding why the UK yields more explains both its appeal and its limits.</p>
+<h2>Why UK shares yield more</h2>
+<ul><li><strong>Sector mix.</strong> The FTSE 100 is heavy in banks, oil and gas, mining, tobacco, pharmaceuticals and consumer staples, which tend to pay out a large share of profits. It has relatively little technology, a sector that often pays low or no dividends.</li><li><strong>Culture.</strong> UK companies have traditionally favoured dividends over buybacks as the main way to return cash.</li><li><strong>Valuations.</strong> UK shares have traded on lower valuations than US shares for much of the past decade, and a lower price means a higher yield for the same dividend.</li></ul>
+<h2>Concentration</h2>
+<p>A significant share of the FTSE 100's total dividend payments typically comes from a small number of large companies. That concentration matters: when a few big payers cut, as oil companies did in 2020, total UK dividends fall sharply. Diversifying across sectors and into mid-sized companies reduces this risk.</p>
+<h2>Tax on UK dividends</h2>
+<p>The UK does not withhold tax on dividends paid to shareholders. UK taxpayers have a dividend allowance, £500 since April 2024, and pay dividend tax on income above it at rates that depend on their income tax band. Dividends received inside a Stocks and Shares ISA or a pension are free of UK tax and do not use the allowance. Rates and allowances change, so check current HMRC figures.</p>
+<p>For non-UK investors, the absence of withholding tax makes UK dividends attractive compared with markets that withhold at source.</p>
+<h2>Stamp duty</h2>
+<p>Buying shares in UK companies normally incurs stamp duty of 0.5% on the purchase. ETFs are generally exempt, which is one reason some investors hold UK shares through funds.</p>
+<h2>Ways to invest</h2>
+<div class="scroll"><table><thead><tr><th>Approach</th><th>Pros</th><th>Cons</th></tr></thead><tbody>
+<tr><td>FTSE 100 or All-Share tracker</td><td>Cheap, diversified, no stamp duty on ETFs</td><td>Inherits the index's sector concentration</td></tr>
+<tr><td>UK equity income fund</td><td>Focused on income, professionally managed</td><td>Higher fees</td></tr>
+<tr><td>Investment trusts</td><td>Can hold back income in reserves to smooth dividends</td><td>Can trade at premiums or discounts to NAV</td></tr>
+<tr><td>Individual shares</td><td>Full control, no ongoing fees</td><td>Research burden, stamp duty, concentration risk</td></tr></tbody></table></div>
+<h2>Investment trusts and dividend heroes</h2>
+<p>UK investment trusts can retain up to 15% of their income each year in revenue reserves and use them to keep paying dividends in lean years. The Association of Investment Companies publishes a list of "dividend heroes": trusts that have raised dividends for twenty or more consecutive years, some for over fifty.</p>
+<h2>Dividend cover in the UK market</h2>
+<p>Analysts often look at dividend cover, earnings divided by dividends, for UK companies. Cover of around two is generally considered comfortable, while cover below one means the company is paying out more than it earns. Historically, the UK market as a whole has sometimes run with low cover, making aggregate dividends more vulnerable in downturns. Checking cover for each holding, along with free cash flow, helps distinguish dependable payers from those at risk. Several UK data services and investment trust factsheets publish cover figures alongside yields.</p>
+<div class="note"><b>Balance income and growth</b>A portfolio built only from high-yield UK shares concentrates risk in a few sectors and misses much of global growth. Many investors pair UK income holdings with a global fund for balance.</div>`},
+{id:'getting-into-venture-capital',cat:'vc',date:'2026-08-08',
+title:'How people get into venture capital',
+dek:'Venture capital hires few people and rarely runs graduate schemes. Most routes in are indirect, and they reward having something distinctive to offer.',
+body:`<p>Venture capital is one of the most sought-after careers in finance and one of the hardest to enter. Firms are small, many employ only a handful of investment professionals, and there is no standard recruiting calendar. Understanding how people actually get in makes the path less mysterious.</p>
+<h2>What junior VCs do</h2>
+<ul><li><strong>Sourcing:</strong> finding promising startups through networks, events, databases and cold outreach.</li><li><strong>Screening:</strong> first calls with founders, short memos on whether to go further.</li><li><strong>Diligence:</strong> market research, customer calls, financial analysis and competitor maps.</li><li><strong>Portfolio support:</strong> helping companies with hiring, introductions and fundraising.</li><li><strong>Content and community:</strong> many firms build their brand through writing, events and social media, and juniors often help.</li></ul>
+<h2>Common routes in</h2>
+<div class="scroll"><table><thead><tr><th>Route</th><th>What it offers firms</th></tr></thead><tbody>
+<tr><td>Operator experience at a startup</td><td>Understanding of how companies are actually built</td></tr>
+<tr><td>Investment banking or consulting</td><td>Analytical rigour, especially for later-stage funds</td></tr>
+<tr><td>Founding a company</td><td>Empathy with founders and a network of builders</td></tr>
+<tr><td>Deep technical or sector expertise</td><td>Ability to judge technology or regulated markets</td></tr>
+<tr><td>Analyst or associate programmes</td><td>A small number of larger firms hire graduates directly</td></tr>
+<tr><td>Scout programmes and fellowships</td><td>A way to show judgement by referring startups</td></tr></tbody></table></div>
+<h2>Building a track record before you are hired</h2>
+<ul><li><strong>Write publicly.</strong> Market maps, theses on emerging sectors and analysis of startups show how you think.</li><li><strong>Source deals.</strong> Introducing promising founders to investors is the clearest proof of value.</li><li><strong>Run or join university venture societies</strong>, student funds or accelerators.</li><li><strong>Work at a startup</strong>, ideally one backed by respected investors, which also builds relationships with those funds.</li><li><strong>Angel invest small amounts</strong> if you can afford to, or join a syndicate to learn the process.</li></ul>
+<h2>The interview process</h2>
+<p>Expect conversations rather than technical tests. Common requests include: pitch a startup you would invest in; critique one of the firm's portfolio companies; describe a market you find interesting and the companies in it. Some firms set a take-home case, such as a memo on a real company. Preparation means knowing the firm's portfolio, thesis and partners well.</p>
+<h2>Realistic expectations</h2>
+<p>Junior VC roles can be less secure than banking, with fewer promotion paths and many associates moving on after two or three years. Partnership typically depends on generating returns over long periods, which takes years to show. Many successful investors spent a decade building companies before investing.</p>
+<h2>Venture capital in the UK and Europe</h2>
+<p>London is Europe's largest venture capital hub, with many local firms and international funds with European offices. Other active centres include Berlin, Paris, Stockholm and Amsterdam. European firms often hire analysts and associates in small numbers through networks, often with a strong preference for operating experience or technical depth. Government-backed programmes such as the British Business Bank support the UK ecosystem as fund investors. For students, university venture societies, startup internships and VC fellowship programmes are common first steps.</p>
+<div class="note"><b>The most useful question</b>What would make a venture partner want to hear your opinion on a startup? Build that, whether it is technical expertise, a network of founders or a public record of good calls.</div>`},
+{id:'reading-a-cap-table',cat:'vc',date:'2026-07-12',
+title:'Reading a cap table: who owns what, and how it changes',
+dek:'A capitalisation table records every shareholder in a company. Learning to read one explains dilution, option pools and what founders really own.',
+body:`<p>A capitalisation table, or cap table, lists every owner of a company's shares and other equity instruments: founders, investors, employees with options, and holders of convertible notes or SAFEs. It shows ownership today and how it would change after future events such as a funding round or exit.</p>
+<h2>The key columns</h2>
+<ul><li><strong>Shareholder:</strong> who holds the security.</li><li><strong>Security type:</strong> ordinary shares, preferred shares by round, options, warrants, convertibles.</li><li><strong>Number of shares or options.</strong></li><li><strong>Percentage ownership:</strong> often shown both as issued shares and fully diluted.</li></ul>
+<p><strong>Fully diluted</strong> ownership counts all options, warrants and convertibles as if they had become shares. It is the figure that matters most, because those instruments will usually convert.</p>
+<h2>A cap table through two rounds</h2>
+<div class="scroll"><table><thead><tr><th>Holder</th><th class="n">At founding</th><th class="n">After seed</th><th class="n">After Series A</th></tr></thead><tbody>
+<tr><td>Founder 1</td><td class="n">50.0%</td><td class="n">36.0%</td><td class="n">26.6%</td></tr>
+<tr><td>Founder 2</td><td class="n">50.0%</td><td class="n">36.0%</td><td class="n">26.6%</td></tr>
+<tr><td>Option pool</td><td class="n">0.0%</td><td class="n">8.0%</td><td class="n">12.0%</td></tr>
+<tr><td>Seed investors</td><td class="n"></td><td class="n">20.0%</td><td class="n">14.8%</td></tr>
+<tr><td>Series A investors</td><td class="n"></td><td class="n"></td><td class="n">20.0%</td></tr>
+<tr><td>Total</td><td class="n">100%</td><td class="n">100%</td><td class="n">100%</td></tr></tbody></table></div>
+<p class="cap">Illustrative fully diluted ownership. The seed round sells 20% and creates an 8% pool. The Series A sells 20% and tops the pool up to 12% after the round.</p>
+<h2>How dilution works</h2>
+<p>When new shares are issued, every existing holder's percentage falls, even though their number of shares stays the same. Dilution is acceptable when the new money increases the company's value by more than the percentage given up. Owning 26.6% of a company worth £50m is better than 50% of one worth £2m.</p>
+<h2>The option pool shuffle</h2>
+<p>Investors often require the option pool to be created or enlarged before their investment, so that it is counted in the pre-money valuation. The effect is that existing shareholders, not the new investors, bear the full dilution of the new pool. Founders should model the pool size against a realistic hiring plan rather than accepting a large pool by default.</p>
+<h2>Preferences sit beside the table</h2>
+<p>Percentages do not tell the whole story. Preferred shares often carry liquidation preferences, meaning investors receive their money back before ordinary shareholders in a sale. In a modest exit, founders can receive much less than their ownership percentage suggests. A waterfall model, which runs exit values through the preference stack, shows what each holder actually gets.</p>
+<h2>Keeping it clean</h2>
+<ul><li>Use cap table software or a carefully maintained spreadsheet from day one.</li><li>Record every SAFE, note and option grant immediately, with terms.</li><li>Avoid many small, informal shareholders early on, which complicates later rounds.</li><li>Reconcile the cap table with legal documents before each fundraise.</li></ul>
+<h2>A simple waterfall example</h2>
+<p>Suppose investors put £10m into a company for 40% with a 1x non-participating liquidation preference, and the company sells for £15m. The investors can take their £10m back or convert to 40% of £15m, which is £6m. They take the £10m preference, leaving £5m for everyone else, who together own 60%. If the company sold for £50m instead, the investors would convert, taking 40% or £20m, and the others would share £30m. The same cap table produces very different outcomes depending on the exit price, which is why founders and employees should model several scenarios.</p>
+<div class="note"><b>A question to ask founders</b>"What is your fully diluted ownership after this round, and what does your waterfall look like at a modest exit?" Founders who can answer clearly usually understand their business well.</div>`},
+{id:'accelerators-explained',cat:'vc',date:'2026-06-15',
+title:'Accelerators and incubators: how Y Combinator and others work',
+dek:'Accelerators trade a small investment and an intense programme for a slice of the company. For the right founders, the network is worth far more than the cash.',
+body:`<p>An accelerator is a fixed-length programme, usually around three months, that invests a small amount in a group of early-stage startups, provides mentoring and ends with a Demo Day where founders pitch to investors. Y Combinator, founded in 2005, popularised the model. Techstars, Entrepreneur First, Seedcamp and many corporate and university programmes followed.</p>
+<h2>The typical deal</h2>
+<p>Accelerators usually invest a set amount in exchange for a fixed equity stake, often in the mid-single digits of percentage ownership, sometimes combined with an additional investment on separate terms. Y Combinator's standard deal, for example, has combined a fixed investment for a set percentage with a larger SAFE that converts at the company's next priced round. Terms change over time and vary widely between programmes, so read them carefully.</p>
+<h2>What founders get</h2>
+<ul><li><strong>Network.</strong> Access to alumni founders, mentors and investors. For top programmes, this is the main benefit.</li><li><strong>Signal.</strong> Acceptance into a selective programme helps with fundraising and hiring.</li><li><strong>Focus.</strong> A short, intense programme with weekly goals pushes teams to ship and sell quickly.</li><li><strong>Demo Day.</strong> A concentrated chance to pitch to many investors at once.</li><li><strong>Perks.</strong> Credits for cloud services and software, legal templates and office space in some cases.</li></ul>
+<h2>Different models</h2>
+<div class="scroll"><table><thead><tr><th>Programme type</th><th>Stage</th><th>What makes it different</th></tr></thead><tbody>
+<tr><td>Classic accelerator</td><td>Idea to early revenue</td><td>Cohort-based, fixed deal, Demo Day</td></tr>
+<tr><td>Talent investor</td><td>Before a team or idea exists</td><td>Helps individuals find co-founders, as at Entrepreneur First</td></tr>
+<tr><td>Incubator</td><td>Very early</td><td>Longer, less structured, often provides office space</td></tr>
+<tr><td>Corporate accelerator</td><td>Varies</td><td>Run by large companies seeking partnerships or acquisitions</td></tr>
+<tr><td>University programme</td><td>Student and alumni founders</td><td>Often grants or non-dilutive support</td></tr></tbody></table></div>
+<h2>Is it worth the equity?</h2>
+<p>For first-time founders without a strong network, a top accelerator often pays for itself through better fundraising terms, faster learning and connections. For experienced founders who already have investor relationships, the trade can be less attractive. The quality of the programme matters enormously: a weak accelerator can take equity without adding much.</p>
+<h2>Questions to ask before joining</h2>
+<ol><li>What percentage of alumni raised a follow-on round, and from whom?</li><li>Which mentors will actually work with us, and how often?</li><li>What exactly are the terms, including any pro-rata rights or later obligations?</li><li>Can we speak to founders from recent cohorts, including ones that struggled?</li></ol>
+<h2>Applying</h2>
+<p>Applications usually ask for a short description of the company, the founders' backgrounds, progress so far and a short video. Clarity and evidence of progress matter most. Programmes look for founders who move fast: a working prototype or early users carry more weight than a polished plan.</p>
+<h2>What Demo Day is really like</h2>
+<p>Demo Day is a single session in which each company in the cohort gives a short pitch, often only a few minutes long, to an audience of investors. The pitch focuses on traction, market size and momentum. Much of the real work happens before and after: investors often meet promising companies ahead of the event, and follow-up meetings in the weeks afterwards determine who raises. Founders who prepare a clear fundraising plan, with target amount, terms and a list of priority investors, tend to get far more out of the day.</p>
+<div class="note"><b>Remember the cost</b>Equity given away at the very earliest stage is the most expensive equity a founder ever sells. Be confident the programme is worth it before signing.</div>`},
+{id:'early-stage-valuation',cat:'vc',date:'2026-05-19',
+title:'How early-stage startups are valued',
+dek:'A company with no revenue cannot be valued with a DCF. Early-stage valuation relies on market norms, negotiation and a little maths working backwards from the exit.',
+body:`<p>Valuing a mature company starts with its cash flows. A pre-seed or seed startup usually has none. Its value depends on what it might become, which is highly uncertain. In practice, early-stage valuations are set by a mix of market conventions, comparable deals, investor return targets and negotiation.</p>
+<h2>Market norms</h2>
+<p>At pre-seed and seed, valuations cluster in ranges that shift with the funding climate, geography and sector. Investors aim to own a meaningful stake, often somewhere between 10% and 25% per round, and founders raise enough to reach the next milestone. Those two numbers largely determine the valuation: if a company needs £1m and investors want 20%, the post-money valuation is about £5m.</p>
+<h2>The VC method</h2>
+<p>Investors often work backwards from a possible exit:</p>
+<ol><li>Estimate a plausible exit value if things go well, such as £200m in seven years.</li><li>Choose a target return multiple for this stage, reflecting the high failure rate, such as 20 times.</li><li>Divide: £200m ÷ 20 = £10m. That is the most the stake could be worth today, measured at exit ownership.</li><li>Adjust for future dilution. If later rounds will dilute the investor by about half, today's post-money valuation should be around £5m.</li></ol>
+<div class="scroll"><table><thead><tr><th>Input</th><th class="n">Example</th></tr></thead><tbody>
+<tr><td>Possible exit value</td><td class="n">£200m</td></tr>
+<tr><td>Target multiple</td><td class="n">20x</td></tr>
+<tr><td>Implied value today before dilution</td><td class="n">£10m</td></tr>
+<tr><td>Expected future dilution</td><td class="n">50%</td></tr>
+<tr><td>Implied post-money valuation</td><td class="n">£5m</td></tr></tbody></table></div>
+<p class="cap">Illustrative. Real investors adjust for the probability of reaching the exit at all.</p>
+<h2>Other methods</h2>
+<ul><li><strong>Comparable rounds:</strong> what similar companies at similar stages raised at recently.</li><li><strong>Scorecard method:</strong> start from an average valuation for the region and stage, then adjust up or down for team, market, product and traction.</li><li><strong>Revenue multiples:</strong> once a company has meaningful recurring revenue, usually from Series A onward, investors compare valuation to annual recurring revenue and growth rate.</li></ul>
+<h2>What moves the number</h2>
+<ul><li>Founders with previous successes.</li><li>Strong traction: revenue growth, retention, engagement.</li><li>A hot sector, which can push valuations far above fundamentals.</li><li>Competition between investors for the round.</li><li>The overall funding climate, which changed sharply between 2021 and 2023.</li></ul>
+<h2>Why a high valuation is not always good</h2>
+<p>A valuation set too high creates a bar the next round must clear. If the company cannot grow into it, the next raise may be a down round, which damages morale and can trigger anti-dilution protections. Many experienced founders prefer a fair valuation with strong investors to the highest number on offer.</p>
+<h2>Pre-money and post-money SAFEs</h2>
+<p>Many early rounds use SAFEs with a valuation cap rather than a priced round. Since 2018, Y Combinator's standard SAFE has used a post-money valuation cap, which makes it easy for founders and investors to calculate exactly what percentage each SAFE will convert into. With older pre-money SAFEs, each new SAFE diluted the others in ways that were hard to track. When raising on SAFEs, founders should keep a running calculation of total dilution, because several SAFEs at different caps can add up to more ownership sold than expected.</p>
+<div class="note"><b>For founders</b>Focus on the amount needed to hit the next milestone and on the dilution it implies. A clean round at a sensible price is a far better foundation than a headline valuation.</div>`},
+{id:'down-rounds-and-bridges',cat:'vc',date:'2026-04-22',
+title:'Down rounds, bridge rounds and what happens when startups struggle',
+dek:'Not every round is a step up. When growth disappoints or markets turn, startups face harder choices about how to keep going.',
+body:`<p>Startup coverage focuses on big raises at higher valuations. Behind the headlines, many companies raise at flat or lower valuations, take bridge financing or restructure. After the funding boom of 2021, these situations became much more common as valuations reset.</p>
+<h2>Down rounds</h2>
+<p>A down round is a financing at a lower valuation than the previous round. Existing shareholders are diluted more than they would be in an up round, and the lower price often triggers protections for earlier investors.</p>
+<ul><li><strong>Anti-dilution clauses</strong> adjust earlier investors' conversion prices, giving them more shares. Broad-based weighted average adjustments are common and moderate; full ratchets are harsh on founders.</li><li><strong>Morale.</strong> Employees' options may be worth less, or nothing, at the new price. Companies sometimes reprice options or issue new grants to retain staff.</li><li><strong>Signalling.</strong> A down round tells the market growth has disappointed, though in a broad reset many good companies took one.</li></ul>
+<h2>Flat rounds and structured terms</h2>
+<p>Some companies avoid a lower headline valuation by accepting harsher terms instead: higher liquidation preferences, participation rights or guaranteed returns for new investors. These "structured" rounds protect the headline number but can leave founders and employees with much less in a modest exit. A clean down round is sometimes the better outcome.</p>
+<h2>Bridge rounds</h2>
+<p>A bridge is short-term financing, usually from existing investors through convertible notes or SAFEs, to extend runway until the next proper round or a milestone. Bridges are useful when the company is close to a clear inflection point. They are risky when they simply delay a deeper problem.</p>
+<div class="scroll"><table><thead><tr><th>Option</th><th>When it fits</th><th>Main cost</th></tr></thead><tbody>
+<tr><td>Cut costs to extend runway</td><td>The business can grow more slowly but sustainably</td><td>Slower growth, layoffs</td></tr>
+<tr><td>Bridge from insiders</td><td>A milestone is close and visible</td><td>Dilution, investor fatigue</td></tr>
+<tr><td>Down round</td><td>The company is sound but was overvalued</td><td>Dilution, anti-dilution adjustments</td></tr>
+<tr><td>Sale of the company</td><td>Another owner can create more value</td><td>Possibly a low return for founders</td></tr>
+<tr><td>Wind down</td><td>No viable path remains</td><td>Loss of the company</td></tr></tbody></table></div>
+<h2>Pay-to-play</h2>
+<p>In some difficult rounds, investors who do not participate lose rights, for example having their preferred shares converted to ordinary shares. Pay-to-play provisions encourage existing investors to support the company rather than leave others to carry the cost.</p>
+<h2>Lessons for founders</h2>
+<ul><li>Raise enough runway to survive a funding downturn, typically 18 to 24 months or more.</li><li>Do not chase the highest possible valuation if it sets an unrealistic bar.</li><li>Keep investors informed with honest updates, so that support is available if needed.</li><li>Track burn closely and plan cost cuts before they become urgent.</li></ul>
+<h2>Signs a startup may need a difficult round</h2>
+<ul><li>Runway below twelve months with no clear path to the next milestone.</li><li>Growth slowing while burn stays high, pushing the burn multiple up.</li><li>Existing investors reluctant to commit to the next round.</li><li>Valuation from the last round far above public market comparables.</li><li>Key hires leaving or offers being declined.</li></ul>
+<p>Acting early, by cutting burn, focusing on the most efficient revenue and opening conversations with investors well before cash runs low, gives a company far more options than waiting.</p>
+<div class="note"><b>For employees with options</b>Ask about the company's runway, last valuation and liquidation preferences. These determine what your options might actually be worth.</div>`},
+{id:'product-market-fit',cat:'startups',date:'2026-08-05',
+title:'Finding product-market fit: the signals that matter',
+dek:'Product-market fit is the moment a startup stops pushing and starts being pulled. It is easier to feel than to measure, but there are reliable signs.',
+body:`<p>Product-market fit describes being in a good market with a product that satisfies it. Marc Andreessen popularised the term in a 2007 essay, arguing it is the only thing that matters for an early startup. Before fit, everything is hard: sales are slow, users drift away, growth needs constant pushing. After fit, demand starts arriving faster than the team can handle.</p>
+<h2>Signals of fit</h2>
+<ul><li><strong>Retention curves flatten.</strong> Plot the share of users from each signup cohort still active over time. Without fit, the curve falls towards zero. With fit, it falls at first and then flattens, meaning a core group keeps using the product.</li><li><strong>Organic growth.</strong> New users arrive through word of mouth and referrals, not just paid marketing.</li><li><strong>Customers complain when it breaks.</strong> Outages and missing features generate urgent messages, which shows the product matters.</li><li><strong>Sales cycles shorten.</strong> Prospects already know about you and arrive ready to buy.</li><li><strong>Usage grows within accounts.</strong> Customers use more, add more seats or upgrade without being asked.</li></ul>
+<h2>The 40% test</h2>
+<p>Growth marketer Sean Ellis proposed a simple survey: ask users how they would feel if they could no longer use the product. If at least 40% say "very disappointed", the product likely has fit with that group. The test is simple and imperfect, but it focuses attention on the users who care most.</p>
+<h2>Metrics by business type</h2>
+<div class="scroll"><table><thead><tr><th>Business</th><th>Key fit metric</th></tr></thead><tbody>
+<tr><td>Consumer app</td><td>Daily or weekly retention by cohort</td></tr>
+<tr><td>B2B software</td><td>Net revenue retention and logo retention</td></tr>
+<tr><td>Marketplace</td><td>Repeat purchase rate and liquidity on both sides</td></tr>
+<tr><td>E-commerce</td><td>Repeat purchase rate and organic traffic share</td></tr></tbody></table></div>
+<h2>Fit is with a segment, not everyone</h2>
+<p>Fit usually appears first with a specific group: a type of company, a profession, an age range. Trying to serve everyone early dilutes the product. The better approach is to find the segment where retention and enthusiasm are strongest, build for them, and expand from there.</p>
+<h2>How to search for it</h2>
+<ol><li>Talk to users constantly, especially the most engaged and those who left.</li><li>Ship small changes quickly and measure their effect on retention.</li><li>Narrow the target segment until the signals strengthen.</li><li>Charge money early. Payment is the strongest evidence of value.</li><li>Be willing to change direction if signals stay weak after real effort.</li></ol>
+<h2>Common mistakes</h2>
+<ul><li>Scaling marketing before retention is proven, which fills a leaky bucket.</li><li>Mistaking early adopter enthusiasm for broad demand.</li><li>Building features requested by a few loud users rather than solving the core problem better.</li></ul>
+<h2>Before and after fit</h2>
+<p>Before fit, the team's main job is learning: interviews, experiments, rapid iteration, and being willing to change the product or the target customer. Spending heavily on marketing or hiring a large sales team at this stage usually wastes money. After fit, the job changes to scaling: building systems, hiring, improving reliability and expanding to adjacent segments. Many startup failures come from confusing the two phases, either scaling too early or continuing to experiment when the market is clearly pulling. Being honest about which phase you are in is one of the most important founder judgements.</p>
+<div class="note"><b>One sentence to remember</b>If you have to ask whether you have product-market fit, you probably do not have it yet. When it arrives, the market usually makes it obvious.</div>`},
+{id:'startup-pricing',cat:'startups',date:'2026-07-09',
+title:'Pricing your product: value-based pricing for startups',
+dek:'Most startups underprice. Pricing based on the value you create, not the cost of building it, is one of the fastest ways to improve a business.',
+body:`<p>Pricing is often decided in an afternoon, based on what competitors charge or a guess at what feels fair. Yet price is one of the most powerful levers in any business. A small increase in price, with no change in volume, flows almost entirely to profit.</p>
+<h2>Three approaches</h2>
+<div class="scroll"><table><thead><tr><th>Approach</th><th>How it works</th><th>Weakness</th></tr></thead><tbody>
+<tr><td>Cost-plus</td><td>Cost of delivery plus a margin</td><td>Ignores what customers would pay</td></tr>
+<tr><td>Competitor-based</td><td>Match or undercut rivals</td><td>Assumes rivals priced correctly</td></tr>
+<tr><td>Value-based</td><td>A share of the value the customer receives</td><td>Requires understanding customer economics</td></tr></tbody></table></div>
+<p>Value-based pricing usually leads to the best results. If software saves a business £50,000 a year in staff time, charging £5,000 still leaves the customer far better off, even if the software costs very little to provide.</p>
+<h2>Finding the value</h2>
+<ul><li>Ask customers what problem the product solves and what they did before.</li><li>Quantify: hours saved, revenue gained, risk reduced, costs avoided.</li><li>Identify who pays and who benefits. They are not always the same person.</li><li>Test willingness to pay directly: ask at what price the product would feel expensive, too expensive and a bargain.</li></ul>
+<h2>Structuring prices</h2>
+<ul><li><strong>Tiers.</strong> Good, better, best plans let customers self-select. Many choose the middle option, so design it as the one you want most people to buy.</li><li><strong>Value metric.</strong> Charge per unit that grows with the value customers get: per seat, per transaction, per project or per usage. Revenue then grows as customers succeed.</li><li><strong>Annual plans.</strong> Discounts for paying annually improve cash flow and reduce churn.</li><li><strong>Free tiers and trials.</strong> Useful for reaching users, but they need a clear path to paying.</li></ul>
+<h2>Why startups underprice</h2>
+<p>Founders often fear losing customers, compare themselves to large competitors with economies of scale, or price for the most price-sensitive prospects they meet. Low prices attract customers who are expensive to serve and quick to leave, and they make it hard to afford sales and support.</p>
+<h2>Raising prices</h2>
+<p>Raising prices is less risky than it feels. Common approaches include raising prices for new customers first, grandfathering existing customers for a period, bundling new features with the increase and explaining the change clearly. If almost nobody objects to a price, it is probably too low.</p>
+<h2>Experiment carefully</h2>
+<p>Test prices on new segments or regions, change one variable at a time, and measure conversion, churn and revenue per customer together. A lower conversion rate at a much higher price can still mean more revenue and better customers.</p>
+<h2>Psychology in pricing</h2>
+<p>Customers judge prices relative to reference points. Showing an annual price as a monthly equivalent, anchoring with a premium tier, and presenting a recommended middle plan all influence choice. Prices ending in 9 or 99 are common in consumer products, while round numbers often signal quality in premium and business products. These effects are real but secondary. The foundation is still a price that reflects the value delivered; psychology only helps customers see that value more clearly.</p>
+<div class="note"><b>A simple test</b>If you have never had a prospect walk away because of price, your price is too low. Some resistance means you are near the value you create.</div>`},
+{id:'saas-metrics',cat:'startups',date:'2026-06-12',
+title:'SaaS metrics: ARR, net revenue retention and the burn multiple',
+dek:'Software investors judge companies on a handful of numbers. Knowing what they mean, and what good looks like, helps founders and analysts alike.',
+body:`<p>Software-as-a-service companies sell subscriptions, which makes their revenue more predictable than one-off sales. Investors have developed a common vocabulary of metrics to compare them. These are the ones that come up most often.</p>
+<h2>Annual recurring revenue (ARR)</h2>
+<p>ARR is the annualised value of current subscriptions: monthly recurring revenue multiplied by twelve. It excludes one-off fees such as setup or consulting. ARR growth is usually the headline number in a SaaS pitch, and early-stage valuations are often quoted as a multiple of ARR.</p>
+<h2>Net revenue retention (NRR)</h2>
+<p>NRR measures how revenue from a group of customers changes over a year, including upgrades, downgrades and cancellations, but excluding new customers. An NRR above 100% means existing customers spend more each year even after churn. That is powerful: the company grows even before winning anyone new.</p>
+<div class="scroll"><table><thead><tr><th>Cohort revenue</th><th class="n">£</th></tr></thead><tbody>
+<tr><td>Starting ARR from last year's customers</td><td class="n">1,000,000</td></tr>
+<tr><td>Upgrades and expansion</td><td class="n">+250,000</td></tr>
+<tr><td>Downgrades</td><td class="n">−50,000</td></tr>
+<tr><td>Cancelled customers</td><td class="n">−80,000</td></tr>
+<tr><td>Ending ARR from the same customers</td><td class="n">1,120,000</td></tr>
+<tr><td>Net revenue retention</td><td class="n">112%</td></tr></tbody></table></div>
+<p class="cap">Illustrative. Gross revenue retention, which excludes upgrades, would be 87% here.</p>
+<h2>Gross margin</h2>
+<p>Revenue minus the cost of delivering the service: hosting, support and third-party software. Mature software companies often reach gross margins of 70 to 80% or more. Low gross margins can mean the business is more of a service than software, or that infrastructure costs, such as AI compute, are high.</p>
+<h2>Burn multiple</h2>
+<p>Popularised by investor David Sacks, the burn multiple is net cash burn divided by net new ARR in the same period. A company that burns £2m to add £1m of ARR has a burn multiple of 2. Lower is better: below 1 is excellent, while above 2 to 3 suggests growth is expensive.</p>
+<h2>The rule of 40</h2>
+<p>For more mature software companies, the rule of 40 says revenue growth rate plus profit margin (often free cash flow margin) should be at least 40%. A company growing 30% with a 10% margin passes; one growing 10% with a 5% margin does not. It captures the trade-off between growth and profitability in one number.</p>
+<h2>Other common metrics</h2>
+<ul><li><strong>CAC payback:</strong> months of gross profit needed to recover the cost of acquiring a customer.</li><li><strong>Logo churn:</strong> the share of customers who cancel, regardless of size.</li><li><strong>Magic number:</strong> new ARR in a quarter, annualised, divided by sales and marketing spend in the previous quarter. Above roughly 0.75 is often considered efficient.</li><li><strong>Average contract value:</strong> revenue per customer, which shapes the right sales approach.</li></ul>
+<h2>Cohort analysis</h2>
+<p>Averages can hide trends. Grouping customers by the quarter they joined and tracking their revenue over time shows whether newer customers behave better or worse than older ones. Improving cohorts, where each new group retains or expands more, are a strong sign of a strengthening product and go-to-market. Declining cohorts can warn of problems long before headline ARR growth slows. Investors in later-stage rounds almost always ask for cohort data, so tracking it from the start is good practice.</p>
+<div class="note"><b>Benchmarks shift</b>What counts as good varies by stage, customer size and the funding climate. Use benchmarks as a guide, and focus on whether your own metrics are improving quarter by quarter.</div>`},
+{id:'validate-startup-idea',cat:'startups',date:'2026-05-16',
+title:'Validating a startup idea before you write any code',
+dek:'Most startups fail because they build something nobody wants. A few weeks of validation can save months of building in the wrong direction.',
+body:`<p>Studies of failed startups, including CB Insights' widely cited analysis of post-mortems, have repeatedly found that lack of market need is among the top reasons for failure. The fix is cheap: test demand before building. Validation is not about proving your idea is good. It is about finding out quickly if it is not.</p>
+<h2>Step 1: define the problem precisely</h2>
+<p>Write one sentence: who has the problem, what it is, and what it costs them today. "Small accounting firms spend hours each month chasing clients for documents" is testable. "People need better productivity tools" is not.</p>
+<h2>Step 2: talk to potential customers</h2>
+<p>Aim for twenty to thirty conversations with people who match your target. Ask about their past behaviour, not your idea. Rob Fitzpatrick's book <em>The Mom Test</em> gives the key rule: ask questions that even someone who wants to be kind cannot answer with flattery.</p>
+<ul><li>Good: "When did this last happen? What did you do? What did that cost?"</li><li>Bad: "Would you use an app that solved this?"</li></ul>
+<h2>Step 3: look for existing spending</h2>
+<p>The strongest signal is that people already spend money or time on the problem: paying for a clumsy tool, hiring a freelancer, building spreadsheets. If nobody is doing anything about the problem today, it may not hurt enough.</p>
+<h2>Step 4: test with a smoke test</h2>
+<ul><li><strong>Landing page:</strong> describe the product and ask visitors to join a waiting list or pre-order. Drive targeted traffic and measure sign-up rates.</li><li><strong>Concierge test:</strong> deliver the service manually to a few customers before automating anything.</li><li><strong>Pre-sales:</strong> ask for payment or a signed letter of intent before building. Commitment is far more reliable than enthusiasm.</li></ul>
+<h2>Step 5: decide with evidence</h2>
+<div class="scroll"><table><thead><tr><th>Evidence</th><th>Strength</th></tr></thead><tbody>
+<tr><td>"Great idea!"</td><td>Very weak</td></tr>
+<tr><td>Joined a waiting list</td><td>Weak to moderate</td></tr>
+<tr><td>Agreed to a follow-up call or trial</td><td>Moderate</td></tr>
+<tr><td>Introduced you to colleagues</td><td>Strong</td></tr>
+<tr><td>Paid or pre-paid</td><td>Very strong</td></tr></tbody></table></div>
+<h2>Common validation mistakes</h2>
+<ul><li>Talking only to friends and family.</li><li>Pitching instead of listening.</li><li>Counting compliments as demand.</li><li>Ignoring the people who say no, who often explain the real objections.</li><li>Building a full product as the "test".</li></ul>
+<h2>When to build</h2>
+<p>Build when several independent customers describe the same painful problem, show they already spend on it, and commit something real: money, time or reputation. Then build the smallest version that solves the core problem for them, and keep talking to them as you go.</p>
+<h2>Tools for cheap validation</h2>
+<ul><li><strong>No-code website builders</strong> to create landing pages in hours.</li><li><strong>Form and survey tools</strong> to collect sign-ups and responses.</li><li><strong>Small, targeted ad budgets</strong> to test whether a message attracts the right audience.</li><li><strong>Online communities</strong> where your target customers already gather, used respectfully to recruit interviewees.</li><li><strong>Payment links</strong> to test real willingness to pay before building.</li></ul>
+<p>The goal is to spend days and a small amount of money, not months and savings, to learn whether an idea deserves full commitment.</p>
+<div class="note"><b>Speed matters</b>Validation should take weeks, not months. The goal is a clear yes or no, quickly, so that your time goes into an idea with real demand.</div>`},
+{id:'product-led-vs-sales-led',cat:'startups',date:'2026-04-19',
+title:'Go-to-market: product-led versus sales-led growth',
+dek:'Some companies let the product sell itself. Others rely on sales teams and long contracts. The right choice depends on price, buyer and complexity.',
+body:`<p>Go-to-market is how a company reaches and converts customers. For software companies, the two main models are product-led growth, where users discover, try and buy the product themselves, and sales-led growth, where a sales team finds and closes deals. Many companies end up combining both.</p>
+<h2>Product-led growth</h2>
+<p>Users sign up for free or a trial, get value quickly and upgrade when they need more. Slack, Dropbox, Notion, Canva and Figma grew largely this way. The product itself handles much of the marketing, onboarding and selling.</p>
+<ul><li><strong>Strengths:</strong> low acquisition cost, fast adoption, viral spread inside organisations.</li><li><strong>Requirements:</strong> a product that delivers value within minutes, simple setup, and a low enough price that individuals or small teams can pay with a card.</li><li><strong>Risks:</strong> many free users who never pay, high infrastructure costs, and difficulty selling to large enterprises without a sales team.</li></ul>
+<h2>Sales-led growth</h2>
+<p>Sales development representatives find prospects, account executives run demos and negotiate, and customer success teams manage renewals. Salesforce, Oracle and most enterprise software vendors built their businesses this way.</p>
+<ul><li><strong>Strengths:</strong> large contract values, deep relationships, ability to sell complex products.</li><li><strong>Requirements:</strong> deal sizes large enough to cover sales costs, often thousands to hundreds of thousands per year.</li><li><strong>Risks:</strong> high acquisition costs, long sales cycles and dependence on hiring good salespeople.</li></ul>
+<div class="scroll"><table><thead><tr><th>Factor</th><th>Product-led fits</th><th>Sales-led fits</th></tr></thead><tbody>
+<tr><td>Annual price</td><td>Low to mid</td><td>High</td></tr>
+<tr><td>Buyer</td><td>Individual user or team</td><td>Executive or procurement department</td></tr>
+<tr><td>Time to value</td><td>Minutes</td><td>Weeks or months</td></tr>
+<tr><td>Product complexity</td><td>Simple to start</td><td>Requires integration or customisation</td></tr>
+<tr><td>Sales cycle</td><td>Days</td><td>Months</td></tr></tbody></table></div>
+<h2>The hybrid model</h2>
+<p>Many companies start product-led and add sales once usage spreads inside large organisations. The product generates leads, such as a company with fifty active free users, and the sales team converts those accounts into enterprise contracts with security features, administration controls and support. This is sometimes called product-led sales.</p>
+<h2>Metrics for each model</h2>
+<ul><li><strong>Product-led:</strong> sign-up to activation rate, time to value, free to paid conversion, expansion revenue.</li><li><strong>Sales-led:</strong> pipeline value, win rate, sales cycle length, average contract value, quota attainment.</li></ul>
+<h2>Choosing as a founder</h2>
+<p>Start from the customer. If the buyer is an individual who can try the product alone and pay with a card, product-led growth is usually the most efficient path. If the buyer is a large organisation with complex needs, a sales-led motion is often unavoidable. Forcing the wrong model is one of the most common reasons startups stall after early traction.</p>
+<h2>Community-led growth</h2>
+<p>A third motion has become common: community-led growth. Companies build communities of users who share templates, answer each other's questions and create content. Notion, Figma and many developer tools grew partly this way. Community creates organic discovery, lowers support costs and deepens loyalty. It works best when users can visibly create and share things with the product, and when the company invests consistently in the community rather than treating it as a marketing channel alone.</p>
+<div class="note"><b>For solo founders</b>Product-led models suit small teams, because they rely on the product rather than headcount. They also demand exceptional onboarding: the first five minutes decide whether a user stays.</div>`},
+{id:'uk-limited-company-founders',cat:'startups',date:'2026-04-01',
+title:'Setting up a UK limited company as a founder',
+dek:'Incorporating a company in the UK is quick and cheap. Running it properly takes a little more knowledge.',
+body:`<p>The UK is one of the easiest places in the world to start a company. A private limited company can be registered online with Companies House in a day or so for a small fee. That simplicity hides several ongoing duties that founders need to understand from the start.</p>
+<h2>Why use a limited company</h2>
+<ul><li><strong>Limited liability.</strong> The company is a separate legal person. Shareholders' losses are generally limited to what they invested, though directors can be personally liable for wrongful conduct.</li><li><strong>Investment.</strong> Investors need shares to buy, and UK tax reliefs such as SEIS and EIS require a company.</li><li><strong>Credibility</strong> with customers, suppliers and banks.</li><li><strong>Tax planning</strong>, through the mix of salary and dividends.</li></ul>
+<h2>What you need to register</h2>
+<ol><li>A company name that is not already taken or too similar to an existing one.</li><li>A registered office address in the UK, which becomes public.</li><li>At least one director, who must meet identity verification requirements.</li><li>At least one shareholder, and details of the shares issued.</li><li>Articles of association. Most startups use the standard model articles at first.</li><li>Details of people with significant control, usually anyone with more than 25% of shares or votes.</li></ol>
+<h2>Ongoing obligations</h2>
+<div class="scroll"><table><thead><tr><th>Obligation</th><th>What it involves</th></tr></thead><tbody>
+<tr><td>Confirmation statement</td><td>An annual filing confirming company details are up to date</td></tr>
+<tr><td>Annual accounts</td><td>Filed with Companies House, with simplified versions for small companies</td></tr>
+<tr><td>Corporation tax</td><td>Register with HMRC, file a company tax return each year and pay tax on profits</td></tr>
+<tr><td>VAT</td><td>Register once taxable turnover passes the threshold, £90,000 since April 2024</td></tr>
+<tr><td>PAYE</td><td>Register as an employer before paying any salary, including to directors</td></tr>
+<tr><td>Records</td><td>Keep accounting records and statutory registers</td></tr></tbody></table></div>
+<h2>Corporation tax basics</h2>
+<p>Since April 2023, the main rate of corporation tax is 25% for profits over £250,000, with a small profits rate of 19% for profits up to £50,000 and marginal relief between the two. Check current rates each year, as they can change.</p>
+<h2>Paying yourself</h2>
+<p>Founders often combine a modest salary with dividends from profits. Dividends can only be paid from accumulated profits, not from investment money or loans. Taking money out of the company in other ways can create a director's loan, which has its own tax rules. An accountant can model the most efficient mix for your situation.</p>
+<h2>Co-founders and shares</h2>
+<ul><li>Agree ownership splits in writing early.</li><li>Use a shareholders' agreement covering decision making, leaver provisions and what happens if someone leaves.</li><li>Consider vesting for founders, so that someone who leaves early does not keep a large stake.</li></ul>
+<h2>Banking and separation</h2>
+<p>Open a separate business bank account and never mix personal and company money. Clean separation makes accounting easier, protects limited liability and looks professional to investors.</p>
+<h2>Sole trader or limited company?</h2>
+<p>Many people start as sole traders, which involves registering for self-assessment and keeping simple records. It is cheaper and simpler, but there is no separation between personal and business liabilities, and raising investment is harder. A limited company adds administration but offers limited liability, potential tax advantages at higher profits and a structure investors expect. Founders planning to raise money, hire or take significant risks usually incorporate early; those testing a side project often start as sole traders and incorporate once revenue grows.</p>
+<div class="note"><b>Get advice early</b>A few hours with an accountant and a startup lawyer at the beginning costs far less than unpicking mistakes later, especially around share structure and tax reliefs.</div>`},
+{id:'uk-credit-scores',cat:'personal-finance',date:'2026-08-02',
+title:'Credit scores in the UK, explained',
+dek:'There is no single credit score. Lenders use credit reports from several agencies and their own rules. Here is what actually matters.',
+body:`<p>When you apply for a credit card, phone contract, loan or mortgage, the lender checks your credit history to estimate how likely you are to repay. In the UK, three main credit reference agencies hold this information: Experian, Equifax and TransUnion. Each gives you a score, but lenders do not see those scores. They see your report and apply their own scoring models.</p>
+<h2>What is on your credit report</h2>
+<ul><li>Credit accounts: cards, loans, mortgages, phone contracts and some utility accounts, with balances and limits.</li><li>Payment history, including late or missed payments.</li><li>Defaults, county court judgments and insolvencies.</li><li>Whether you are on the electoral register at your address.</li><li>Searches made by lenders when you applied for credit.</li><li>Financial links to people you share credit with, such as a joint account.</li></ul>
+<h2>What helps</h2>
+<ul><li><strong>Registering on the electoral roll</strong>, which helps lenders confirm your identity and address.</li><li><strong>Paying on time, every time.</strong> Payment history is one of the most important factors.</li><li><strong>Keeping credit use low.</strong> Using a small share of your available limits is generally viewed better than running cards close to their limits.</li><li><strong>A long, stable history.</strong> Older accounts in good standing help.</li><li><strong>Building history if you have none.</strong> A credit-builder card used for small purchases and paid off in full each month is a common route for young people.</li></ul>
+<h2>What hurts</h2>
+<div class="scroll"><table><thead><tr><th>Factor</th><th>Effect</th></tr></thead><tbody>
+<tr><td>Missed payments</td><td>Recorded for six years</td></tr>
+<tr><td>Defaults and CCJs</td><td>Serious negative markers, usually for six years</td></tr>
+<tr><td>Many applications in a short time</td><td>Can suggest financial difficulty</td></tr>
+<tr><td>High utilisation</td><td>Using most of available credit</td></tr>
+<tr><td>Errors or fraud</td><td>Incorrect data that needs disputing</td></tr></tbody></table></div>
+<h2>Hard and soft searches</h2>
+<p>A hard search happens when you apply for credit and is visible to other lenders. A soft search, such as an eligibility checker or checking your own report, is not. Use eligibility checkers before applying, to avoid unnecessary hard searches and rejections.</p>
+<h2>Checking your report</h2>
+<p>You have a legal right to see your credit report. Each agency offers free access, directly or through partner services. Check all three, because lenders may use different ones, and dispute any errors with the agency concerned.</p>
+<h2>Students and credit</h2>
+<p>UK student loans from the Student Loans Company do not normally appear on credit reports, although mortgage lenders may consider repayments when assessing affordability. Overdrafts, credit cards and phone contracts taken out as a student do appear.</p>
+<h2>Building credit from scratch</h2>
+<p>Young adults and people new to the UK often have "thin" credit files with little history. Practical steps include registering on the electoral roll, opening a current account and using it responsibly, taking a credit-builder card with a low limit and clearing it in full every month, and putting a utility or phone contract in your name. Some services allow rent payments to be reported to credit agencies. Building history takes time, so starting a year or more before a major application such as a mortgage makes a real difference.</p>
+<div class="note"><b>Credit is a tool</b>A good credit history matters most when you need a mortgage. Building it slowly through small, well-managed accounts is far better than borrowing to "improve" a score.</div>`},
+{id:'first-salary-checklist',cat:'personal-finance',date:'2026-07-06',
+title:'Your first salary: a money checklist for your first graduate job',
+dek:'The first payslip is a good moment to set up habits that last. Here is what to check, and what to switch on, in your first few months.',
+body:`<p>Starting a first full-time job brings a big jump in income and a set of new deductions most people have never looked at closely. Getting the basics right in the first few months sets the pattern for years.</p>
+<h2>Read your payslip</h2>
+<p>A UK payslip typically shows:</p>
+<ul><li><strong>Gross pay:</strong> your salary before deductions.</li><li><strong>Income tax</strong> under PAYE, based on your tax code. The most common code, 1257L, reflects the standard personal allowance of £12,570.</li><li><strong>National Insurance</strong>, which counts towards your state pension.</li><li><strong>Pension contributions</strong> to your workplace scheme.</li><li><strong>Student loan repayments</strong>, taken at 9% of income above your plan's threshold.</li><li><strong>Net pay:</strong> what reaches your account.</li></ul>
+<p>Check your tax code in the first few months. An emergency code, sometimes shown as 1257L W1 or M1, can mean too much or too little tax is taken until HMRC updates it. You can check and correct this through your personal tax account on the government website.</p>
+<h2>Set up the system on day one</h2>
+<ol><li><strong>Budget from net pay</strong>, not gross salary. Your take-home is what you have to work with.</li><li><strong>Automate on payday:</strong> fixed transfers to bills, an emergency fund and investments, before spending.</li><li><strong>Build an emergency fund</strong> of at least one month's essentials first, then three.</li><li><strong>Take the full employer pension match.</strong> If your employer matches extra contributions, not taking it means turning down part of your pay.</li></ol>
+<h2>Avoid lifestyle creep</h2>
+<p>A new salary makes it tempting to upgrade everything at once: a more expensive flat, a car on finance, regular takeaways. Each feels small; together they absorb the whole pay rise. A useful rule is to save at least half of every future pay rise, so that your lifestyle grows more slowly than your income.</p>
+<h2>Understand your student loan</h2>
+<p>UK student loan repayments work more like a graduate tax than ordinary debt. You repay a percentage of income above a threshold, and the balance is written off after a set number of years. Depending on your plan and expected earnings, overpaying voluntarily can be poor value, because you might never repay the full balance anyway. Check the rules for your plan before overpaying.</p>
+<h2>Benefits worth checking</h2>
+<div class="scroll"><table><thead><tr><th>Benefit</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>Pension matching</td><td>Free money from your employer</td></tr>
+<tr><td>Salary sacrifice</td><td>Can reduce tax and National Insurance on pension contributions</td></tr>
+<tr><td>Share schemes</td><td>Some employers offer discounted or matched shares</td></tr>
+<tr><td>Season ticket loans</td><td>Interest-free travel loans</td></tr>
+<tr><td>Life cover and income protection</td><td>Insurance you might otherwise pay for</td></tr></tbody></table></div>
+<h2>Open the right accounts</h2>
+<ul><li>A high-interest easy-access savings account for your emergency fund.</li><li>A Stocks and Shares ISA for long-term investing.</li><li>A Lifetime ISA if you are saving for a first home and are eligible.</li></ul>
+<h2>Plan your first year</h2>
+<ol><li>Month one: check your payslip, tax code and pension enrolment.</li><li>Months one to three: set up automated transfers and a first month of emergency savings.</li><li>Months three to six: open an ISA and start regular investing.</li><li>Month six: review your budget against real spending.</li><li>Month twelve: check your pension contributions and raise them if you can, especially if you received a pay rise.</li></ol>
+<p>A simple timeline turns good intentions into habits that run automatically.</p>
+<div class="note"><b>The best time to start</b>The habits you set with your first salary are the easiest to keep, because you never get used to spending money that goes straight to savings.</div>`},
+{id:'renting-vs-buying',cat:'personal-finance',date:'2026-06-09',
+title:'Renting versus buying a home: the real comparison',
+dek:'"Rent is dead money" is one of the most repeated phrases in personal finance. The full comparison is more balanced than the slogan.',
+body:`<p>Buying a home is often presented as the obvious financial choice and renting as throwing money away. In reality, owning has its own unrecoverable costs, and the better choice depends on prices, interest rates, how long you will stay and what you would do with the money otherwise.</p>
+<h2>Unrecoverable costs on both sides</h2>
+<p>Rent is a cost you never get back. But owners also have costs they never get back:</p>
+<ul><li><strong>Mortgage interest</strong>, which in the early years makes up much of each repayment.</li><li><strong>Maintenance and repairs</strong>, often estimated at around 1% of the property's value a year over time.</li><li><strong>Buying and selling costs:</strong> stamp duty where it applies, legal fees, surveys and estate agent fees.</li><li><strong>Opportunity cost:</strong> the deposit could have been invested elsewhere.</li><li><strong>Service charges and ground rent</strong> for many flats.</li></ul>
+<p>Comparing rent with the full mortgage payment is misleading, because part of the mortgage payment repays the loan and builds equity. The fair comparison is rent versus the unrecoverable costs of owning.</p>
+<h2>A simplified annual comparison</h2>
+<div class="scroll"><table><thead><tr><th>£ per year, £300,000 home</th><th class="n">Buy</th><th class="n">Rent</th></tr></thead><tbody>
+<tr><td>Rent</td><td class="n"></td><td class="n">15,000</td></tr>
+<tr><td>Mortgage interest at 4.5% on £255,000</td><td class="n">11,475</td><td class="n"></td></tr>
+<tr><td>Maintenance at 1%</td><td class="n">3,000</td><td class="n"></td></tr>
+<tr><td>Opportunity cost of £45,000 deposit at 5%</td><td class="n">2,250</td><td class="n"></td></tr>
+<tr><td>Approximate unrecoverable cost</td><td class="n">16,725</td><td class="n">15,000</td></tr></tbody></table></div>
+<p class="cap">Illustrative first-year figures, excluding transaction costs, insurance, house price changes and rent increases. Change the inputs and the answer changes.</p>
+<h2>Factors that favour buying</h2>
+<ul><li>Staying put for many years, so transaction costs are spread out.</li><li>Rents rising faster than the costs of owning.</li><li>A fixed-rate mortgage that protects against rising rents over time.</li><li>Security and freedom to adapt the home.</li><li>Forced saving: mortgage repayments build equity automatically.</li></ul>
+<h2>Factors that favour renting</h2>
+<ul><li>Uncertainty about where you will live in a few years.</li><li>High house prices relative to rents in your area.</li><li>High interest rates.</li><li>Flexibility to move for work, which matters early in a career.</li><li>Discipline to invest the money you would otherwise put into a deposit.</li></ul>
+<h2>The behavioural point</h2>
+<p>Renting only wins financially if the renter invests the difference consistently. Many people do not, which is one reason homeowners often end up wealthier: the mortgage forces saving that renters would need to do voluntarily.</p>
+<h2>The house price question</h2>
+<p>Many comparisons assume house prices will rise. Over long periods in the UK they have, but not steadily: prices fell in real terms for years after the early 1990s and after 2007. Gains also vary greatly by region. Buying because you expect prices to rise is a form of leveraged speculation on one asset. Buying because you want stability, plan to stay many years and the monthly costs compare reasonably with renting is a sounder basis for the decision.</p>
+<p>Finally, remember the non-financial side. Security of tenure, freedom to decorate, a garden or a school catchment area can reasonably outweigh a small financial difference either way. The numbers inform the decision; they do not have to make it on their own.</p>
+<div class="note"><b>Make your own comparison</b>Use real numbers for your area: rent for a similar home, a realistic mortgage rate and the costs of buying. The answer often differs by city and changes as interest rates move.</div>`},
+{id:'paying-off-debt',cat:'personal-finance',date:'2026-05-13',
+title:'Good debt, bad debt and how to pay it off',
+dek:'Not all debt is equal. Some can build your future; some quietly destroys it. Two well-known methods help clear the bad kind.',
+body:`<p>Debt is a tool. Borrowing to buy an asset that grows in value or raises your income can make sense. Borrowing at high interest for things that lose value usually does not. The first step is knowing which kind you have.</p>
+<h2>Sorting your debt</h2>
+<div class="scroll"><table><thead><tr><th>Type</th><th>Typical cost</th><th>Usually</th></tr></thead><tbody>
+<tr><td>Payday loans</td><td>Extremely high</td><td>Clear as an emergency</td></tr>
+<tr><td>Credit card balances carried month to month</td><td>High</td><td>Priority to clear</td></tr>
+<tr><td>Overdrafts beyond any interest-free limit</td><td>High</td><td>Priority to clear</td></tr>
+<tr><td>Car finance and personal loans</td><td>Moderate to high</td><td>Clear steadily</td></tr>
+<tr><td>Mortgage</td><td>Lower</td><td>Long-term, often fine to hold</td></tr>
+<tr><td>UK student loan</td><td>Income-linked repayments</td><td>Treat differently; often not worth overpaying</td></tr></tbody></table></div>
+<h2>The avalanche method</h2>
+<p>Pay the minimum on every debt, then put every spare pound towards the debt with the highest interest rate. When it is cleared, move to the next highest. Mathematically, this minimises the total interest you pay and clears debt fastest.</p>
+<h2>The snowball method</h2>
+<p>Pay the minimum on every debt, then put every spare pound towards the smallest balance, regardless of rate. When it is cleared, roll its payment into the next smallest. Popularised by personal finance author Dave Ramsey, the snowball costs a little more in interest, but early wins provide motivation that helps many people keep going.</p>
+<div class="scroll"><table><thead><tr><th>Debt</th><th class="n">Balance</th><th class="n">Rate</th><th>Avalanche order</th><th>Snowball order</th></tr></thead><tbody>
+<tr><td>Credit card</td><td class="n">£3,000</td><td class="n">24%</td><td>1st</td><td>2nd</td></tr>
+<tr><td>Store card</td><td class="n">£600</td><td class="n">19%</td><td>2nd</td><td>1st</td></tr>
+<tr><td>Car loan</td><td class="n">£7,000</td><td class="n">8%</td><td>3rd</td><td>3rd</td></tr></tbody></table></div>
+<p class="cap">Illustrative.</p>
+<h2>Ways to cut the interest</h2>
+<ul><li><strong>0% balance transfer cards</strong> move expensive card debt to an interest-free period, usually for a fee. They work only if you clear the balance before the offer ends.</li><li><strong>Consolidation loans</strong> can replace several high-rate debts with one lower rate, but beware of extending the term so far that total interest rises.</li><li><strong>Negotiating</strong> with lenders if you are struggling. Many have hardship arrangements.</li></ul>
+<h2>Stop adding to it</h2>
+<p>Clearing debt only works if new debt stops. Keep a small emergency fund while repaying, so that the next unexpected cost does not go back on a card. Remove saved cards from shopping sites and avoid buy-now-pay-later for non-essentials.</p>
+<h2>When to get help</h2>
+<p>If debts feel unmanageable, free and impartial help is available in the UK from organisations such as StepChange, Citizens Advice and the government-backed MoneyHelper service. Avoid companies that charge fees for debt advice you can get for free.</p>
+<h2>Tracking progress</h2>
+<p>List every debt with its balance, interest rate, minimum payment and end date in a simple spreadsheet. Update it monthly. Seeing balances fall is motivating, and the list makes it obvious where extra money should go. Many people also set a target date for being free of consumer debt and work backwards to a monthly repayment amount. Celebrate milestones cheaply, without adding new debt.</p>
+<p>Once the expensive debts are gone, redirect the same monthly amount into savings and investments. You are already used to living without that money, which makes the switch painless.</p>
+<div class="note"><b>Investing versus repaying</b>Paying off a 24% credit card is a guaranteed 24% return, far better than any investment can reliably offer. Clear expensive debt before investing beyond any employer pension match.</div>`},
+{id:'budgeting-methods',cat:'personal-finance',date:'2026-04-16',
+title:'Budgeting methods compared: 50/30/20, zero-based and envelopes',
+dek:'The best budget is the one you actually follow. Different methods suit different personalities and incomes.',
+body:`<p>A budget is simply a plan for where your money goes before it goes there. People abandon budgets because they pick a method that does not suit how they think. Here are the most common methods and who they suit.</p>
+<h2>The 50/30/20 rule</h2>
+<p>Popularised by US senator Elizabeth Warren and her daughter Amelia Warren Tyagi, this splits take-home pay into three parts: 50% for needs, 30% for wants, 20% for saving and debt repayment.</p>
+<ul><li><strong>Strengths:</strong> simple, flexible, easy to remember.</li><li><strong>Weaknesses:</strong> in expensive cities, needs alone can exceed 50%, especially rent. The categories are loose.</li><li><strong>Suits:</strong> people who want a rough guide rather than detailed tracking.</li></ul>
+<h2>Zero-based budgeting</h2>
+<p>Every pound of income is assigned a job before the month begins, so that income minus planned spending, saving and debt repayment equals zero. Apps such as YNAB are built around this approach.</p>
+<ul><li><strong>Strengths:</strong> complete control and awareness, good for tight budgets and paying off debt.</li><li><strong>Weaknesses:</strong> time-consuming, and requires regular updating.</li><li><strong>Suits:</strong> detail-oriented people, or anyone who needs to find savings quickly.</li></ul>
+<h2>The envelope method</h2>
+<p>Originally, cash was divided into physical envelopes for each category, and when an envelope was empty, spending in that category stopped. Today, many banking apps offer "pots" or "spaces" that work the same way digitally.</p>
+<ul><li><strong>Strengths:</strong> very visual, makes overspending obvious.</li><li><strong>Weaknesses:</strong> less flexible when costs vary month to month.</li><li><strong>Suits:</strong> people who overspend on specific categories like food or going out.</li></ul>
+<h2>Pay yourself first</h2>
+<p>Instead of tracking spending, you set a fixed saving and investing amount to leave your account on payday, then spend the rest freely. It is sometimes called an anti-budget.</p>
+<ul><li><strong>Strengths:</strong> minimal effort, guarantees saving.</li><li><strong>Weaknesses:</strong> no visibility into where the rest goes.</li><li><strong>Suits:</strong> people who earn comfortably above their spending and dislike tracking.</li></ul>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Effort</th><th>Control</th><th>Best for</th></tr></thead><tbody>
+<tr><td>50/30/20</td><td>Low</td><td>Medium</td><td>Getting started</td></tr>
+<tr><td>Zero-based</td><td>High</td><td>High</td><td>Tight budgets, debt repayment</td></tr>
+<tr><td>Envelopes</td><td>Medium</td><td>High in chosen categories</td><td>Problem spending areas</td></tr>
+<tr><td>Pay yourself first</td><td>Very low</td><td>Low</td><td>Comfortable incomes, busy people</td></tr></tbody></table></div>
+<h2>Making any budget stick</h2>
+<ol><li>Start from real numbers: three months of bank statements show where money actually goes.</li><li>Automate the most important transfers.</li><li>Include a small amount of guilt-free spending money.</li><li>Review monthly, briefly, and adjust rather than abandon.</li></ol>
+<h2>Irregular costs</h2>
+<p>Budgets often fail because of costs that do not arrive monthly: annual insurance, birthdays, car servicing, holidays, Christmas. Add up these costs for a year, divide by twelve and transfer that amount each month into a separate pot. When the bill arrives, the money is waiting. This single habit, sometimes called sinking funds, prevents many budgets from collapsing in the months when large bills land.</p>
+<p>Whichever method you choose, give it three months before judging it. The first month is always messy as you discover forgotten subscriptions and unrealistic estimates; by the third, the numbers usually settle into something you can live with.</p>
+<div class="note"><b>Combine methods</b>Many people pay themselves first for savings, then use envelopes for the one or two categories they tend to overspend on. The aim is the least effort for the most control where it matters.</div>`},
+{id:'saving-for-house-deposit',cat:'personal-finance',date:'2026-03-29',
+title:'Saving for a house deposit: Lifetime ISAs, savings and timelines',
+dek:'For most first-time buyers, the deposit is the biggest hurdle. Choosing the right accounts can add thousands to it.',
+body:`<p>Lenders usually require a deposit of at least 5 to 10% of the property price, and larger deposits unlock better mortgage rates. On a £300,000 home, a 10% deposit is £30,000, before legal fees, surveys and moving costs. Planning how and where to save makes a big difference.</p>
+<h2>The Lifetime ISA</h2>
+<p>For eligible UK first-time buyers, the Lifetime ISA (LISA) is one of the most generous savings products available:</p>
+<ul><li>Open between ages 18 and 39, and contribute until 50.</li><li>Save up to £4,000 a year, and the government adds a 25% bonus, up to £1,000 a year.</li><li>Use it towards a first home costing up to £450,000, or keep it for retirement from age 60.</li><li>The account must be open for at least twelve months before using it for a purchase.</li><li>Withdrawals for other reasons carry a 25% charge, which means losing slightly more than the bonus.</li></ul>
+<p>The LISA counts towards your overall ISA allowance. It can hold cash or investments, depending on the provider. Rules can change, so check the latest government guidance.</p>
+<div class="scroll"><table><thead><tr><th>Saving £4,000 a year</th><th class="n">Your money</th><th class="n">Government bonus</th><th class="n">Total before interest</th></tr></thead><tbody>
+<tr><td>After 1 year</td><td class="n">£4,000</td><td class="n">£1,000</td><td class="n">£5,000</td></tr>
+<tr><td>After 3 years</td><td class="n">£12,000</td><td class="n">£3,000</td><td class="n">£15,000</td></tr>
+<tr><td>After 5 years</td><td class="n">£20,000</td><td class="n">£5,000</td><td class="n">£25,000</td></tr></tbody></table></div>
+<h2>Cash or investments?</h2>
+<p>The time horizon decides. Money needed within about three to five years should usually stay in cash, because a fall in markets just before you buy could delay the purchase. A longer timeline gives more room to invest part of the deposit, accepting that its value will fluctuate.</p>
+<h2>Other places to save</h2>
+<ul><li>High-interest easy-access or regular saver accounts.</li><li>Cash ISAs, to keep interest tax-free.</li><li>Fixed-term accounts timed to mature before the planned purchase.</li></ul>
+<h2>Costs beyond the deposit</h2>
+<ul><li>Stamp duty, where it applies. First-time buyers in England and Northern Ireland get relief on cheaper homes; Scotland and Wales have their own taxes.</li><li>Legal fees and searches.</li><li>Surveys and mortgage arrangement fees.</li><li>Moving costs and initial furnishing.</li></ul>
+<h2>Building a timeline</h2>
+<ol><li>Decide the target area and realistic price range.</li><li>Calculate the deposit and extra costs.</li><li>Work out monthly saving needed for your target date.</li><li>Open a LISA early, even with a small amount, to start the twelve-month clock.</li><li>Check your credit report a year before applying for a mortgage.</li></ol>
+<h2>Other schemes and support</h2>
+<p>Several schemes have helped first-time buyers over the years, including shared ownership, where you buy a share of a home and pay rent on the rest, and various deposit support schemes. Availability changes with government policy and varies across England, Scotland, Wales and Northern Ireland. Some mortgage lenders also offer products for buyers with smaller deposits, often at higher rates. Checking current government and lender options before setting your target can change how much you need to save.</p>
+<p>Finally, keep your deposit savings separate from your emergency fund. Using the deposit for an unexpected repair is tempting, but it quietly pushes your purchase date further away.</p>
+<div class="note"><b>Two can save twice</b>Couples buying together can each open a Lifetime ISA, doubling the potential bonus, provided both are first-time buyers.</div>`},
+{id:'finance-cv',cat:'careers',date:'2026-07-30',
+title:'Writing a finance CV that gets past the first screen',
+dek:'Recruiters at banks and funds spend seconds on each CV. A clear, one-page format with evidence, not adjectives, is what gets you to interview.',
+body:`<p>Finance recruiting attracts enormous numbers of applicants. Screeners often scan a CV in well under a minute before deciding whether to read on. The finance CV has a fairly standard format, and following it makes your strengths easier to find.</p>
+<h2>The format</h2>
+<ul><li><strong>One page</strong> for students and graduates. No exceptions.</li><li><strong>Clean layout:</strong> a simple font, consistent dates aligned to the right, no photos, graphics or colour.</li><li><strong>Reverse chronological order</strong> within each section.</li><li><strong>A PDF file</strong> named sensibly, such as Firstname-Lastname-CV.pdf.</li></ul>
+<h2>The sections</h2>
+<ol><li><strong>Education:</strong> university, degree, expected grade, relevant modules, notable results and scholarships. School grades are often included for undergraduates in the UK.</li><li><strong>Experience:</strong> internships, part-time jobs and relevant roles, with two to four bullet points each.</li><li><strong>Leadership and activities:</strong> societies, student funds, competitions, volunteering, sport at a serious level.</li><li><strong>Skills and interests:</strong> languages with level, technical skills such as Excel, Python or financial modelling, and two or three specific interests.</li></ol>
+<h2>Writing strong bullet points</h2>
+<p>Each bullet should show an action and a result, ideally with a number. Start with a strong verb and cut filler words.</p>
+<div class="scroll"><table><thead><tr><th>Weak</th><th>Strong</th></tr></thead><tbody>
+<tr><td>Responsible for researching stocks</td><td>Researched and pitched 3 mid-cap industrials to a student fund; 2 added to the portfolio</td></tr>
+<tr><td>Helped with social media</td><td>Grew society newsletter from 200 to 1,100 subscribers in one academic year</td></tr>
+<tr><td>Worked in a team on a project</td><td>Built a DCF model for a consulting case, presented valuation range to client director</td></tr>
+<tr><td>Good communication skills</td><td>Led weekly market briefings for 40 members of the investment society</td></tr></tbody></table></div>
+<p class="cap">Illustrative examples. Use only real achievements and real numbers.</p>
+<h2>What screeners look for</h2>
+<ul><li>Academic strength.</li><li>Evidence of genuine interest in finance: student investment clubs, competitions, relevant reading, personal investing.</li><li>Relevant experience, even small, such as a week at a local firm.</li><li>Leadership and initiative: starting or running something.</li><li>Attention to detail. A typo in a finance CV is a red flag because the job demands precision.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Personal statements or objective paragraphs that say nothing specific.</li><li>Listing duties instead of achievements.</li><li>Two pages, tiny fonts or cramped margins.</li><li>Vague skills like "proficient in Microsoft Office".</li><li>Interests that cannot be discussed in depth. Interviewers ask about them.</li></ul>
+<h2>Tailor for each firm</h2>
+<p>Keep a master CV and adjust the emphasis for each application: deal work for banking, research and markets for asset management, startups and sourcing for venture capital. Make sure every line is something you can talk about confidently for two minutes.</p>
+<h2>A cover letter, if asked</h2>
+<p>Many finance applications now use motivation questions instead of cover letters, but some firms still request one. Keep it to three short paragraphs: why this firm and division, with specific reasons; what you bring, with two pieces of evidence from your CV; and a brief close. Avoid repeating your CV line by line. Address it to a named person where possible, and check the firm's name is correct in every copy.</p>
+<div class="note"><b>The final check</b>Ask two people to read your CV for ten seconds, then tell you what they remember. If it is not your three strongest points, reorder the page until it is.</div>`},
+{id:'networking-in-finance',cat:'careers',date:'2026-07-03',
+title:'Networking in finance without being awkward',
+dek:'Many finance roles, especially at smaller firms, are filled through relationships. Good networking is simply being curious, prepared and useful.',
+body:`<p>Networking has a bad reputation: forced small talk and transactional requests. Done well, it is closer to research. You learn how different roles really work, which firms suit you and what interviewers look for, and you meet people who may later recommend you.</p>
+<h2>Where to meet people</h2>
+<ul><li><strong>Alumni</strong> from your university or school. Shared background makes the first message easier, and many alumni enjoy helping students.</li><li><strong>University events</strong>, society talks and firm presentations.</li><li><strong>LinkedIn</strong>, with a short, specific message.</li><li><strong>Industry events</strong>, investment conferences and competitions.</li><li><strong>Friends and family networks</strong>, which are often more extensive than people assume.</li></ul>
+<h2>The first message</h2>
+<p>Keep it short, specific and easy to say yes to:</p>
+<ol><li>Who you are, in one line.</li><li>Why you are contacting them specifically: their role, firm or a shared connection.</li><li>A small request: a fifteen-minute call to learn about their path.</li></ol>
+<p>Ask for advice, not a job. People are far more willing to share experience than to make referrals for strangers.</p>
+<h2>The conversation</h2>
+<p>Prepare three or four good questions:</p>
+<ul><li>What does a typical week look like in your role?</li><li>What surprised you most when you started?</li><li>What separates the strongest junior people on your team?</li><li>What would you do differently if you were applying now?</li></ul>
+<p>Listen more than you talk. Respect the time agreed. End by thanking them and asking if there is anyone else they would suggest speaking to.</p>
+<h2>After the call</h2>
+<ul><li>Send a short thank-you message the same day, mentioning something specific you learned.</li><li>Follow up later with an update if you act on their advice, such as applying to the programme they mentioned.</li><li>Keep a simple tracker of who you spoke to, when, and what you discussed.</li></ul>
+<div class="scroll"><table><thead><tr><th>Do</th><th>Avoid</th></tr></thead><tbody>
+<tr><td>Research their background first</td><td>Asking questions answered on the firm's website</td></tr>
+<tr><td>Ask about their experience</td><td>Asking for a job in the first message</td></tr>
+<tr><td>Keep to the agreed time</td><td>Overrunning without asking</td></tr>
+<tr><td>Follow up with an update</td><td>Disappearing until you need a favour</td></tr></tbody></table></div>
+<h2>Building relationships over time</h2>
+<p>The most valuable networks are built before you need them. Share an article a contact might find useful, congratulate them on a deal or promotion, and update them on your progress. Small, genuine contact over months builds trust that a single call cannot.</p>
+<h2>Networking at events</h2>
+<p>At firm presentations and careers fairs, aim for quality over quantity. Prepare a short introduction, research the speakers in advance and ask questions that show genuine interest. Note names and one detail from each conversation, then follow up within a day. Two or three good conversations are worth more than collecting dozens of business cards. Finally, be kind to other students: today's classmates are tomorrow's colleagues and clients.</p>
+<p>If someone does not reply, a single polite follow-up after a week or two is fine. After that, move on without taking it personally. Busy professionals miss messages, and many will reply months later when their schedule allows.</p>
+<div class="note"><b>Give something back</b>Even as a student you can help: introductions to other students, insights from your research, or simply being a thoughtful person to talk to. Networking works best when it is mutual.</div>`},
+{id:'superdays-assessment-centres',cat:'careers',date:'2026-06-06',
+title:'Superdays and assessment centres: what to expect',
+dek:'The final round of finance recruiting packs several interviews and exercises into one day. Preparation and stamina both matter.',
+body:`<p>After online applications, tests and video interviews, many banks, asset managers and consultancies invite candidates to a final round. In banking it is often called a superday; elsewhere, an assessment centre. It can be held in person or online, and usually lasts half a day to a full day.</p>
+<h2>Typical components</h2>
+<div class="scroll"><table><thead><tr><th>Component</th><th>What it tests</th></tr></thead><tbody>
+<tr><td>Competency interviews</td><td>Motivation, teamwork, resilience, leadership</td></tr>
+<tr><td>Technical interviews</td><td>Accounting, valuation, markets, deal knowledge</td></tr>
+<tr><td>Case study or written exercise</td><td>Analysis under time pressure, clear writing</td></tr>
+<tr><td>Group exercise</td><td>Collaboration and influence, not dominance</td></tr>
+<tr><td>Presentation</td><td>Structure and communication</td></tr>
+<tr><td>Informal lunch or coffee</td><td>Cultural fit. Still part of the assessment</td></tr></tbody></table></div>
+<h2>Competency questions</h2>
+<p>Expect questions such as "Tell me about a time you worked under pressure" or "Describe a time you disagreed with a teammate". Use the STAR structure: Situation, Task, Action, Result. Prepare six to eight strong stories that can be adapted to different questions, each with a clear outcome and what you learned.</p>
+<h2>Motivation questions</h2>
+<ul><li>Why this division?</li><li>Why this firm rather than its competitors?</li><li>Walk me through your CV.</li><li>What recent deal or market event interested you, and why?</li></ul>
+<p>Generic answers stand out badly at this stage. Mention specific deals, people you have spoken to at the firm and how its business matches your interests.</p>
+<h2>Group exercises</h2>
+<p>Assessors watch how you work with others. Helpful behaviours include proposing a structure, keeping time, bringing quieter members in, building on others' ideas and summarising progress. Talking the most is not the same as performing well.</p>
+<h2>Case studies</h2>
+<p>A case might ask you to analyse a company, recommend whether to pursue an acquisition or summarise a set of documents into a short memo. Read the brief carefully, plan before writing, state a clear recommendation and support it with the most important numbers. Unfinished but well-structured work usually beats rushed work that tries to cover everything.</p>
+<h2>On the day</h2>
+<ol><li>Arrive early, or test your technology well in advance for virtual days.</li><li>Treat everyone, including receptionists and other candidates, with courtesy.</li><li>Reset between interviews. A weak interview does not decide the day.</li><li>Prepare two thoughtful questions for each interviewer.</li><li>Send short thank-you notes afterwards where appropriate.</li></ol>
+<h2>Preparing in the final week</h2>
+<ul><li>Re-read your application and CV; interviewers will.</li><li>Review the firm's recent deals, results and news.</li><li>Practise technical questions out loud with a friend.</li><li>Rehearse your stories using the STAR structure.</li><li>Prepare a short view on one market topic.</li><li>Plan logistics: travel, clothes, technology, and a good night's sleep.</li></ul>
+<p>If you do not receive an offer, ask politely for feedback. Not every firm provides it, but when they do, it is the most useful preparation for your next application. Many successful analysts received rejections from several firms before an offer, and recruiters often remember candidates who handled a no gracefully and applied again the following year.</p>
+<p>Between sessions, drink water, eat something light and jot down any questions you struggled with. A short reset helps you arrive at the next interview focused rather than replaying the last one.</p>
+<div class="note"><b>Consistency wins</b>Decisions are usually made by comparing scores across all interviewers. Solid performance in every session often beats brilliance in one and a poor showing in another.</div>`},
+{id:'finance-qualifications',cat:'careers',date:'2026-05-10',
+title:'Finance qualifications compared: CFA, ACCA, ACA and more',
+dek:'Professional qualifications can strengthen a finance career, but they are long and demanding. Choosing the right one depends on where you want to work.',
+body:`<p>Degrees open doors; professional qualifications often help you progress once inside. They signal technical depth and commitment. They also require hundreds of hours of study, often alongside a full-time job, so it pays to choose deliberately.</p>
+<h2>The main options</h2>
+<div class="scroll"><table><thead><tr><th>Qualification</th><th>Best for</th><th>Structure</th></tr></thead><tbody>
+<tr><td>CFA (Chartered Financial Analyst)</td><td>Asset management, equity research, investment roles</td><td>Three levels of exams, plus work experience requirements</td></tr>
+<tr><td>ACA (ICAEW Chartered Accountant)</td><td>Audit, transaction services, corporate finance, finance leadership</td><td>Exams combined with practical training, usually through an employer</td></tr>
+<tr><td>ACCA</td><td>Accounting and finance roles globally, flexible study</td><td>A series of exams plus experience and ethics requirements</td></tr>
+<tr><td>CIMA</td><td>Management accounting and business finance roles</td><td>Exams across operational, management and strategic levels</td></tr>
+<tr><td>CAIA</td><td>Alternative investments: hedge funds, private equity, real assets</td><td>Two levels of exams</td></tr>
+<tr><td>FRM</td><td>Risk management in banks and funds</td><td>Two parts</td></tr>
+<tr><td>IMC (CFA UK)</td><td>Entry-level UK investment roles</td><td>Two units, often a first step before the CFA</td></tr></tbody></table></div>
+<h2>The CFA in more detail</h2>
+<p>The CFA programme covers ethics, accounting, economics, quantitative methods, equity, fixed income, derivatives, alternative investments and portfolio management. CFA Institute recommends at least 300 hours of study per level, and pass rates have often been below half. Candidates can sit Level I while still at university, near the end of their degree. Becoming a charterholder also requires relevant work experience.</p>
+<h2>Accounting qualifications</h2>
+<p>The ACA is highly regarded in the UK and is usually completed during a three-year training contract at an accountancy firm, which pays for tuition. Many investment bankers, private equity professionals and finance directors began as chartered accountants, because the training builds deep knowledge of financial statements.</p>
+<h2>How to choose</h2>
+<ul><li><strong>Investing career:</strong> CFA, possibly starting with the IMC in the UK.</li><li><strong>Transactions and corporate finance:</strong> ACA through a large firm, or CFA alongside banking.</li><li><strong>Alternatives:</strong> CAIA, often in addition to the CFA.</li><li><strong>Risk:</strong> FRM.</li><li><strong>Flexible accounting path:</strong> ACCA or CIMA.</li></ul>
+<h2>Before you start</h2>
+<ol><li>Check whether your employer, or future employer, sponsors study and exam fees.</li><li>Plan study time realistically. A level of the CFA can take several months of evenings and weekends.</li><li>Look for exemptions from your degree, especially for accounting qualifications.</li><li>Remember that experience and results matter more than letters after your name.</li></ol>
+<h2>Balancing study with work or university</h2>
+<p>Most candidates study for professional exams alongside demanding schedules. Successful candidates usually plan a weekly routine months in advance, use practice questions heavily, and protect study time during busy periods at work. Employers that sponsor qualifications often provide study leave before exams. Starting early in a career, before family and senior responsibilities increase, makes the commitment easier for many people.</p>
+<p>It is also worth asking people already in the role you want which qualifications they value. In some teams the CFA is close to expected; in others, experience and deal record matter far more than any exam.</p>
+<p>Costs differ too. Exam and registration fees for the CFA, ACCA and others add up to thousands of pounds over the full programme, plus study materials, so employer sponsorship can be worth a great deal.</p>
+<div class="note"><b>Not a substitute for experience</b>Qualifications rarely get you hired alone. Combined with relevant work, a strong CV and good interviews, they help you stand out and progress faster.</div>`},
+{id:'equity-research-career',cat:'careers',date:'2026-04-13',
+title:'Equity research as a career: the job, the skills and the routes in',
+dek:'Equity research analysts study companies and publish views on their shares. It is one of the most direct ways to build deep investing skills.',
+body:`<p>Equity research analysts cover a group of listed companies, usually within one sector, and publish research with ratings and price targets. Their work informs investment decisions by fund managers and other clients. The role is a classic training ground for investors.</p>
+<h2>Sell-side and buy-side</h2>
+<div class="scroll"><table><thead><tr><th></th><th>Sell-side research</th><th>Buy-side research</th></tr></thead><tbody>
+<tr><td>Employer</td><td>Investment banks and brokers</td><td>Asset managers, hedge funds, pension funds</td></tr>
+<tr><td>Audience</td><td>Many external clients</td><td>The firm's own portfolio managers</td></tr>
+<tr><td>Output</td><td>Published reports, ratings, price targets</td><td>Internal recommendations</td></tr>
+<tr><td>Coverage</td><td>Deep on a set of companies in one sector</td><td>Often broader, focused on investable ideas</td></tr>
+<tr><td>Success measure</td><td>Client votes, rankings, insight</td><td>Contribution to portfolio returns</td></tr></tbody></table></div>
+<h2>A typical week</h2>
+<ul><li>Updating financial models after company results and news.</li><li>Writing research notes and longer industry reports.</li><li>Listening to earnings calls and asking management questions.</li><li>Meeting company executives and arranging investor meetings.</li><li>Talking to clients about ideas and answering their questions.</li><li>Reporting season brings long hours, with several companies reporting in the same weeks.</li></ul>
+<h2>Skills that matter</h2>
+<ul><li><strong>Financial modelling</strong> and accounting, built from company filings.</li><li><strong>Industry knowledge:</strong> understanding the drivers, competitors and regulation in a sector.</li><li><strong>Writing:</strong> clear, concise arguments that busy fund managers will read.</li><li><strong>Judgement:</strong> forming differentiated views and changing your mind when facts change.</li><li><strong>Communication:</strong> pitching ideas in calls and meetings.</li></ul>
+<h2>Routes in</h2>
+<ol><li>Graduate programmes at banks that include research rotations.</li><li>Junior associate roles supporting a senior analyst, often after an internship.</li><li>Moving from accounting, consulting or industry roles with sector expertise.</li><li>Smaller brokers and independent research firms, which may hire on demand.</li></ol>
+<h2>How to prepare</h2>
+<ul><li>Write your own research: pick a company, build a model from its annual report and write a short note with a recommendation.</li><li>Follow one sector closely, reading results and industry news.</li><li>Join or lead a student investment fund or society.</li><li>Practise stock pitches out loud.</li><li>Consider starting the CFA programme.</li></ul>
+<h2>Where it leads</h2>
+<p>Research analysts often move to the buy side as analysts and later portfolio managers, or into corporate development and investor relations. The skills, understanding businesses, valuing them and arguing a view, are useful across finance.</p>
+<h2>How research is changing</h2>
+<p>European regulation known as MiFID II, introduced in 2018, required many asset managers to pay for research separately from trading commissions. Research budgets fell, sell-side teams shrank and coverage of smaller companies declined. Rules have since been relaxed in the UK and EU to allow more flexibility. Meanwhile, data tools and automation have taken over routine tasks, raising the value of analysts who generate original insight. The role remains attractive, but rewards those with genuine sector depth and clear thinking.</p>
+<p>Compensation in research is typically lower than in investment banking at the junior level but the hours are often more predictable outside reporting season. Senior analysts with highly rated research and strong client relationships can earn well, and the skills carry directly into fund management roles.</p>
+<div class="note"><b>Show, do not tell</b>A well-written research note on a real company, shared with your application or brought to an interview, proves the core skills of the job better than any line on a CV.</div>`}
 ];

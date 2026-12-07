@@ -56,6 +56,7 @@ button,input,select{font:inherit;color:inherit}
     <nav class="mlinks">
       <a class="pill hide" href="#tools">Tools</a>
       <a class="pill hide" href="#about">About</a>
+      <a class="pill hide" href="#contact">Contact</a>
       <button class="pill" id="openFind" aria-label="Search articles"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Search <span class="kbd">/</span></button>
     </nav>
   </div>
@@ -64,7 +65,7 @@ button,input,select{font:inherit;color:inherit}
 </header>
 <style>
 .tape{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;font-size:13px;height:36px;display:flex;align-items:center}
-.tape .run{display:inline-flex;gap:36px;padding-left:36px;animation:tape 70s linear infinite}
+.tape .run{display:inline-flex;gap:36px;padding-left:36px;animation:tape 90s linear infinite}
 .tape:hover .run{animation-play-state:paused}
 .tape a{flex:none;text-decoration:none;display:inline-flex;gap:10px;align-items:center}
 .tape a b{font-weight:700;color:var(--red);font-variant-numeric:tabular-nums}
@@ -116,7 +117,7 @@ button,input,select{font:inherit;color:inherit}
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
       <div><h4>Markets</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#research">Research</a></div>
       <div><h4>Private markets</h4><a href="#vc">Venture capital</a><a href="#startups">Startups</a><a href="#personal-finance">Personal finance</a><a href="#careers">Careers</a></div>
-      <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#newsletter">Newsletter</a><a href="#about">About</a></div>
+      <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
     <div class="fine"><span>© <span id="yr"></span> Veleta Finance. Content is for education only and is not investment advice.</span><span>Past performance does not guarantee future results.</span></div>
   </div>
@@ -244,6 +245,10 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:760px){.calc{grid-template-columns:1fr}}
 .about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(36px,5vw,64px)}
 .about .prose{margin:0}
+.cform{display:grid;gap:4px;align-content:start}
+.cform textarea{border:0;background:transparent;font-size:16px;padding:11px 0;width:100%;outline:none;resize:vertical;font-family:inherit}
+.cform .pill{justify-self:start;margin-top:6px}
+.cnote{font-weight:600;color:var(--red);min-height:1.6em}
 .facts{background:var(--pale);border-radius:20px;padding:24px;align-self:start}
 .facts div{padding:12px 0;border-top:1px solid var(--rule)}.facts div:first-child{border:0;padding-top:0}
 .facts b{display:block;font:600 19px/1.3 "Source Serif 4",Georgia,serif}
@@ -251,6 +256,7 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:820px){.about{grid-template-columns:1fr}}
 </style>
 
+<script src="articles.js"></script>
 <script>
 {
 const C=[
@@ -264,228 +270,8 @@ const C=[
  {id:'personal-finance',name:'Personal finance',d:'Budgets, buffers and money systems that run themselves.'},
  {id:'careers',name:'Careers',d:'The finance job market, internships and getting hired.'}
 ];
-const A=[
-{id:'index-funds-vs-stock-picking',cat:'investing',date:'2026-12-05',lead:true,
-title:'Why most investors should own the index, and when picking stocks still makes sense',
-dek:'The evidence on active funds is brutal. That does not make stock research pointless. It changes what research is for.',
-body:`<p>Every year S&amp;P Dow Jones Indices publishes its SPIVA scorecards, which compare actively managed funds with the benchmarks they are paid to beat. The headline barely moves from one edition to the next: over fifteen-year periods, the large majority of active funds in most categories trail their index after fees. These are professionals with research teams, data terminals and direct access to management.</p>
-<p>That should change how an individual thinks about investing. It does not mean you should never buy a single share.</p>
-<h2>Why beating the index is so hard</h2>
-<p>William Sharpe called it the arithmetic of active management. Before costs, the average actively managed pound must earn the market return, because together active investors hold the market. After costs, the average active pound must earn less. The index fund simply skips most of those costs.</p>
-<p>Fees look small and compound like everything else. A fund charging 1% a year more than a tracker gives up roughly a quarter of its ending value over thirty years at typical equity returns. Add trading costs, cash drag and the odd manager who leaves, and the hurdle grows.</p>
-<h2>What an index fund actually gives you</h2>
-<ul><li><strong>Diversification</strong> across hundreds or thousands of companies, so no single failure can sink you.</li><li><strong>Low cost</strong>, often a fraction of a percent a year.</li><li><strong>No key-person risk</strong>: the strategy does not walk out when a star manager does.</li><li><strong>Behavioural protection</strong>: there is less to tinker with, so you tinker less.</li></ul>
-<h2>Where picking stocks still earns its place</h2>
-<p>Research is the best way to learn how businesses and markets work, and that knowledge pays off in a finance career whether or not your picks beat the market. The sensible structure for most people is <strong>core and satellite</strong>: a broad, cheap index core and a small satellite of individual companies you understand deeply.</p>
-<div class="note"><b>A practical split</b>Many investors keep 80 to 90% in a global index fund and 10 to 20% in individual stocks. The exact numbers matter less than writing them down before you start.</div>
-<h2>The only honest test: keep score</h2>
-<p>Log every pick with the date, price and your reasoning. Then compare it with what the same money would have done in the index fund you would otherwise have owned, dividends included. After three to five years you will know, with real evidence, whether your satellite deserves to grow or shrink.</p>`},
-{id:'finance-internship-market',cat:'careers',date:'2026-12-03',
-title:'How the finance internship market actually works',
-dek:'Big banks recruit a year ahead, boutiques recruit when they need someone. Knowing the calendar is half the battle.',
-body:`<p>Most students discover the finance recruiting calendar about six months too late. Large banks, asset managers and consultancies hire summer interns on a cycle that starts far earlier than seems reasonable, and many fill places on a rolling basis.</p>
-<h2>The structured route: large firms</h2>
-<ul><li><strong>Insight programmes and spring weeks</strong> are aimed mainly at first-year undergraduates in the UK. Applications typically open in the autumn and winter of first year. A good spring week can lead to a fast-track for the following summer.</li><li><strong>Summer internships</strong> (ten weeks or so) are for penultimate-year students and are the main route to a graduate offer. Applications at many large firms open in the summer or early autumn of the year before.</li><li><strong>Off-cycle internships</strong> run outside summer, often for three to six months, and suit students on a placement year or a gap.</li></ul>
-<div class="note"><b>Rolling means early</b>When a firm reviews applications as they arrive, a strong application in week two beats an equally strong one in week eight. Open dates differ by firm and by year, so keep your own list and check each one.</div>
-<h2>What the process looks like</h2>
-<ol><li>Online application with CV and motivation questions.</li><li>Online tests: numerical reasoning, situational judgement, sometimes a game-based assessment.</li><li>A recorded video interview.</li><li>An assessment centre or superday: several interviews, often a case study or group exercise.</li></ol>
-<h2>The less structured route: boutiques and smaller funds</h2>
-<p>Boutique advisory firms, small hedge funds, family offices and early-stage VC funds rarely run a formal programme. They hire when they have work, often through referrals and direct approaches. This is where a thoughtful cold email, a stock pitch or a record of running a student fund can outweigh a famous university name.</p>
-<h2>What to prepare</h2>
-<ul><li>The three financial statements and how they link.</li><li>Valuation basics: multiples, a simple DCF, enterprise value versus equity value.</li><li>Two or three things happening in markets this month, with a view on each.</li><li>One stock pitch you can deliver in two minutes and defend for twenty.</li></ul>`},
-{id:'etf-factsheet',cat:'etfs',date:'2026-12-01',
-title:'How to read an ETF factsheet in five minutes',
-dek:'Two funds tracking the same index can be very different products. These are the lines that tell them apart.',
-body:`<p>An ETF factsheet is one or two pages, and most of it is marketing. The parts that matter fit in a short checklist.</p>
-<h2>1. The index</h2>
-<p>Start with what the fund tracks. "World" can mean developed markets only, or developed plus emerging. "S&amp;P 500" and "US total market" overlap heavily but are not the same. Read the index name in full and check the number of holdings.</p>
-<h2>2. Ongoing charge and tracking difference</h2>
-<p>The TER or ongoing charge is the annual fee. Tracking difference, the gap between the fund's return and the index's, is what you actually experience. Some funds with a slightly higher fee track better because of securities lending or tax efficiency.</p>
-<h2>3. Replication</h2>
-<p><strong>Physical</strong> funds hold the shares, either all of them (full replication) or a representative sample. <strong>Synthetic</strong> funds use a swap with a bank to deliver the index return. Both are regulated; synthetic funds add counterparty exposure, usually limited by collateral.</p>
-<h2>4. Accumulating or distributing</h2>
-<p>Distributing share classes pay dividends out. Accumulating classes reinvest them inside the fund. For long-term growth, accumulating is simpler. For income, distributing is the point. Tax treatment differs by country, so check yours.</p>
-<h2>5. Domicile</h2>
-<p>Many European investors use Irish-domiciled UCITS ETFs. Under the US-Ireland tax treaty, US dividends paid to an Irish fund generally face 15% withholding rather than the default 30%. Retail investors in the UK and EU usually cannot buy US-domiciled ETFs anyway, because those funds do not publish the required key information document.</p>
-<div class="scroll"><table><thead><tr><th>Line</th><th>What a good sign looks like</th></tr></thead><tbody>
-<tr><td>Index</td><td>Broad, clearly named, many holdings</td></tr>
-<tr><td>Ongoing charge</td><td>Low for the asset class</td></tr>
-<tr><td>Tracking difference</td><td>Small and consistent year to year</td></tr>
-<tr><td>Fund size</td><td>Large enough that closure is unlikely</td></tr>
-<tr><td>Age</td><td>Several years of history to judge tracking</td></tr>
-<tr><td>Currency hedging</td><td>A deliberate choice, not an accident</td></tr></tbody></table></div>
-<p class="cap">The trading currency of a share class does not change what you are exposed to. A sterling-listed world ETF still holds mostly dollar assets unless it is hedged.</p>`},
-{id:'visa-research-note',cat:'research',date:'2026-11-30',
-title:'Research note: Visa, a toll road on global spending',
-dek:'Visa does not lend money, does not take credit risk and earns a little on an enormous number of transactions. The question is what could break that.',
-body:`<p>Most people think of Visa as a credit card company. It is not. Visa runs a network that connects the banks that issue cards to the banks that let merchants accept them, and charges for moving the information and settling the money between them.</p>
-<h2>How the model works</h2>
-<p>A card payment involves four parties: the cardholder, the <strong>issuer</strong> (the cardholder's bank), the merchant, and the <strong>acquirer</strong> (the merchant's bank). Visa sits in the middle. The issuer decides who gets credit and bears the losses when people do not repay. Visa takes no credit risk at all.</p>
-<p>Revenue comes from a few lines: service revenues tied to payment volume, data processing fees per transaction, international transaction fees on cross-border payments, and value-added services such as fraud tools. Cross-border volume carries the highest fees and is the most sensitive to travel.</p>
-<h2>Why the moat is so wide</h2>
-<ul><li><strong>Two-sided network effects.</strong> Consumers carry Visa because merchants accept it, and merchants accept it because consumers carry it. A new network has to win both sides at once.</li><li><strong>Low capital needs.</strong> Adding transactions costs very little, so incremental volume is highly profitable. Operating margins have been above 60% in recent years.</li><li><strong>Secular tailwind.</strong> Cash keeps losing share to cards and digital wallets, most of which still run on card rails.</li></ul>
-<h2>Risks I would watch</h2>
-<ul><li><strong>Regulation and antitrust.</strong> Card fees attract political attention in the US and Europe, and both networks have faced long-running legal challenges over pricing and competition.</li><li><strong>Account-to-account payments.</strong> Instant payment systems such as Pix in Brazil and UPI in India show that a cheap public alternative can win domestic payments quickly.</li><li><strong>Client incentives.</strong> Large banks and merchants negotiate hard, and incentives paid to them grow with volume.</li><li><strong>Cross-border cyclicality.</strong> A travel shock hits the most profitable revenue line first.</li></ul>
-<h2>Questions for valuation</h2>
-<p>With a business this steady, the debate is about price. I would build three cases: volume growth in line with nominal consumer spending, a bear case where real-time payments take domestic share, and a bull case where value-added services become a large second engine. Then ask what multiple of earnings each case justifies, and whether today's price already assumes the bull case.</p>
-<div class="note"><b>What would change my mind</b>Evidence that a major market is moving domestic card volume onto a free public rail, or a regulatory ruling that caps network fees directly.</div>`},
-{id:'dividend-yield-trap',cat:'dividends',date:'2026-11-27',
-title:'The dividend yield trap: four numbers to check before you buy a high yield',
-dek:'A high yield is often a warning, not a gift. The yield can rise simply because the share price is falling.',
-body:`<p>Dividend yield is the annual dividend per share divided by the share price. When the market expects a dividend cut, the price falls first, and the yield shoots up. That is why screening for the highest yields often surfaces the riskiest companies.</p>
-<h2>1. Payout ratio</h2>
-<p>Dividends divided by earnings. A company paying out 40 to 60% of profit has room to keep paying in a bad year. One paying more than 100% is funding the dividend from somewhere other than profit.</p>
-<h2>2. Free cash flow cover</h2>
-<p>Earnings include accounting items. Dividends are paid in cash. Divide free cash flow by dividends paid: a cover comfortably above 1x is what you want.</p>
-<h2>3. Balance sheet</h2>
-<p>Net debt to EBITDA shows how stretched the company is. A heavily indebted company will usually protect its lenders before its shareholders.</p>
-<h2>4. History</h2>
-<p>A long record of growing or stable dividends, including through recessions, says something about management priorities. A history of cuts says something too.</p>
-<div class="scroll"><table><thead><tr><th>Check</th><th class="n">Company A</th><th class="n">Company B</th></tr></thead><tbody>
-<tr><td>Dividend yield</td><td class="n">3.1%</td><td class="n">8.6%</td></tr>
-<tr><td>Payout ratio</td><td class="n">45%</td><td class="n">118%</td></tr>
-<tr><td>Free cash flow cover</td><td class="n">2.1x</td><td class="n">0.8x</td></tr>
-<tr><td>Net debt / EBITDA</td><td class="n">1.2x</td><td class="n">4.5x</td></tr>
-<tr><td>Cuts in last 15 years</td><td class="n">0</td><td class="n">2</td></tr></tbody></table></div>
-<p class="cap">Illustrative companies. Company B's yield is higher because the market doubts it can keep paying.</p>
-<h2>The four dates that matter</h2>
-<ul><li><strong>Declaration date</strong>: the board announces the dividend.</li><li><strong>Ex-dividend date</strong>: buy on or after this day and you do not get the payment. The price usually drops by about the dividend amount.</li><li><strong>Record date</strong>: the company checks its register of shareholders.</li><li><strong>Payment date</strong>: cash arrives.</li></ul>`},
-{id:'how-vc-works',cat:'vc',date:'2026-11-24',
-title:'How venture capital actually works: funds, fees and the power law',
-dek:'A venture fund needs a handful of enormous wins to pay for everything else. That one fact explains how VCs behave.',
-body:`<p>A venture capital firm is a manager. The money it invests mostly belongs to others: pension funds, university endowments, foundations, family offices and funds of funds. These are the <strong>limited partners</strong> (LPs). The firm's partners are the <strong>general partners</strong> (GPs), who choose the investments.</p>
-<h2>The life of a fund</h2>
-<p>A typical fund lasts around ten years, often with extensions. The first three to five years are the investment period, when the GPs back new companies. The rest of the time goes to follow-on investments and, eventually, exits through acquisitions or IPOs.</p>
-<h2>Who gets paid, and how</h2>
-<p>The classic structure is <strong>"2 and 20"</strong>: an annual management fee of around 2% of committed capital to run the firm, and carried interest of around 20% of profits once LPs have their money back. Terms vary, and top firms sometimes charge more.</p>
-<h2>The power law</h2>
-<p>Venture returns are not spread evenly. In most funds a small number of companies produce most of the gains, and many investments return little or nothing. So each new investment has to have a plausible path to returning the entire fund on its own.</p>
-<div class="scroll"><table><thead><tr><th>A £100m fund, illustrative</th><th class="n">Invested</th><th class="n">Returned</th></tr></thead><tbody>
-<tr><td>20 companies that fail</td><td class="n">£40m</td><td class="n">£0</td></tr>
-<tr><td>10 modest outcomes</td><td class="n">£30m</td><td class="n">£35m</td></tr>
-<tr><td>3 good outcomes</td><td class="n">£10m</td><td class="n">£60m</td></tr>
-<tr><td>1 breakout</td><td class="n">£5m</td><td class="n">£200m</td></tr>
-<tr><td>Fees and costs</td><td class="n">£15m</td><td class="n"></td></tr>
-<tr><td><b>Total</b></td><td class="n"><b>£100m</b></td><td class="n"><b>£295m</b></td></tr></tbody></table></div>
-<p class="cap">Without the single breakout, the fund returns £95m and loses money.</p>
-<h2>How LPs judge a fund</h2>
-<ul><li><strong>TVPI</strong>: total value (realised plus unrealised) divided by paid-in capital.</li><li><strong>DPI</strong>: cash actually distributed divided by paid-in capital. The number that pays the pension.</li><li><strong>IRR</strong>: the annualised return, which rewards getting money back sooner.</li></ul>
-<p>Early on, fees and write-offs make returns negative before winners mature, which gives the well-known J-curve.</p>
-<h2>What this means for founders</h2>
-<p>A VC passing on a profitable, steady company is not a judgement on its quality. It is the power law at work. Plenty of good businesses are a poor fit for venture money and a great fit for bootstrapping, debt or angel investors.</p>`},
-{id:'read-income-statement',cat:'stocks',date:'2026-11-20',
-title:'Reading an income statement like an analyst',
-dek:'Revenue to earnings per share in six lines, and the questions to ask at each one.',
-body:`<p>The income statement shows what a company sold over a period and what was left after paying for everything. Read it top to bottom and ask one question at every line.</p>
-<h2>Revenue</h2>
-<p>How fast is it growing, and why? Separate volume from price, organic growth from acquisitions, and recurring from one-off sales.</p>
-<h2>Gross profit</h2>
-<p>Revenue minus the direct cost of what was sold. Gross margin shows pricing power and the basic economics of the product. Software businesses often run gross margins far above those of retailers or manufacturers.</p>
-<h2>Operating expenses and operating profit</h2>
-<p>Research and development, sales and marketing, and general and administrative costs. If revenue grows faster than these costs, operating margin expands. That is <strong>operating leverage</strong>, and it is where a lot of equity value is created.</p>
-<h2>Interest, tax and net income</h2>
-<p>Below operating profit come financing costs and tax. A big gap between operating and net profit usually means heavy debt or unusual tax items.</p>
-<h2>Earnings per share</h2>
-<p>Net income divided by shares. Use <strong>diluted</strong> EPS, which counts options and convertibles. A falling share count from buybacks can lift EPS even when profit is flat.</p>
-<div class="scroll"><table><thead><tr><th>£m</th><th class="n">Year 1</th><th class="n">Year 2</th></tr></thead><tbody>
-<tr><td>Revenue</td><td class="n">500</td><td class="n">600</td></tr>
-<tr><td>Gross profit</td><td class="n">300</td><td class="n">372</td></tr>
-<tr><td>Gross margin</td><td class="n">60%</td><td class="n">62%</td></tr>
-<tr><td>Operating expenses</td><td class="n">200</td><td class="n">222</td></tr>
-<tr><td>Operating profit</td><td class="n">100</td><td class="n">150</td></tr>
-<tr><td>Operating margin</td><td class="n">20%</td><td class="n">25%</td></tr></tbody></table></div>
-<p class="cap">Illustrative. Revenue grew 20% but operating profit grew 50%: operating leverage in action.</p>
-<div class="note"><b>Always cross-check</b>Compare net income with cash from operations on the cash flow statement. If profit keeps rising while cash does not, find out why.</div>`},
-{id:'term-sheets-dilution',cat:'startups',date:'2026-11-17',
-title:'Pre-seed to Series A: rounds, dilution and the term sheet clauses that matter',
-dek:'The headline valuation gets the attention. The clauses underneath decide who gets paid.',
-body:`<p>Each funding round should buy a specific milestone. Pre-seed proves the problem is real. Seed finds early product-market fit. Series A scales something that already works. Raising more than the next milestone needs mostly buys dilution.</p>
-<h2>Pre-money, post-money and dilution</h2>
-<p>Pre-money valuation is what the company is worth before new cash. Add the investment to get the post-money valuation. The new investor's stake is investment divided by post-money.</p>
-<div class="scroll"><table><thead><tr><th>Example seed round</th><th class="n">Amount</th></tr></thead><tbody>
-<tr><td>Pre-money valuation</td><td class="n">£4.0m</td></tr><tr><td>New investment</td><td class="n">£1.0m</td></tr><tr><td>Post-money valuation</td><td class="n">£5.0m</td></tr><tr><td>Investor ownership</td><td class="n">20%</td></tr><tr><td>Founders after round (from 100%)</td><td class="n">80%</td></tr></tbody></table></div>
-<p class="cap">If investors require a 10% option pool created before the round, it comes out of the founders' share, not theirs. Founders end at 70%.</p>
-<h2>Early instruments</h2>
-<p>Many early rounds avoid pricing the company. In the US that is usually a SAFE. In the UK it is often an advance subscription agreement, structured so that investors can still claim SEIS or EIS tax relief. Both convert into shares at the next priced round, typically with a discount or a valuation cap.</p>
-<h2>Clauses worth understanding</h2>
-<ul><li><strong>Liquidation preference.</strong> 1x non-participating is standard: investors get their money back first or convert to shares, whichever is worth more. Participating or multiple preferences tilt outcomes sharply.</li><li><strong>Anti-dilution.</strong> Broad-based weighted average is market standard. Full ratchet is harsh on founders.</li><li><strong>Pro-rata rights.</strong> Let investors keep their percentage in future rounds.</li><li><strong>Board composition.</strong> Who controls decisions matters more than an extra half-million of valuation.</li><li><strong>Founder vesting.</strong> Four years with a one-year cliff is common, protecting everyone if a co-founder leaves early.</li></ul>
-<div class="note"><b>Before signing</b>Model the payout at a modest exit, not just a huge one. Preferences that look harmless at £500m can wipe out founders at £20m.</div>`},
-{id:'drip-total-return',cat:'dividends',date:'2026-11-14',
-title:'Reinvesting dividends: the quiet engine of total return',
-dek:'Price charts leave out dividends. Over decades, reinvesting them makes a very large share of the difference.',
-body:`<p>The chart you see on most finance sites shows price return only. Total return adds dividends back in, as if each payment were used to buy more shares. Over long periods, the gap between the two lines becomes enormous, and studies of US stocks have long found that reinvested dividends explain a large share of total equity returns.</p>
-<h2>How a DRIP works</h2>
-<p>A dividend reinvestment plan takes each cash payment and buys more of the same shares, often in fractions. Those new shares pay their own dividends next time. Many brokers offer it as a switch in settings.</p>
-<p>An <strong>accumulating</strong> ETF does the same thing inside the fund, so there is nothing to set up.</p>
-<h2>Why it compounds</h2>
-<p>Every reinvested dividend increases your share count, and every share earns the next dividend. If the company also grows its dividend per share, both forces work together. Try it in the <a href="#tools">dividend calculator</a> with the reinvest switch on and off.</p>
-<h2>Things to watch</h2>
-<ul><li><strong>Tax.</strong> In many countries dividends are taxable when paid, even if reinvested. Holding inside a tax-sheltered account such as a UK Stocks and Shares ISA avoids this.</li><li><strong>Concentration.</strong> Reinvesting always into the same high-yield stock can quietly make it your biggest position.</li><li><strong>Record keeping.</strong> Each reinvestment is a purchase with its own cost, which matters when you sell.</li></ul>
-<div class="note"><b>Rule of thumb</b>If you do not need the income now, reinvest it. Switch to taking it as cash when the income becomes the point.</div>`},
-{id:'stock-research-checklist',cat:'research',date:'2026-11-09',
-title:'My stock research checklist, from first look to final note',
-dek:'Eleven steps that turn an interesting ticker into a decision you can defend.',
-body:`<p>A process does not guarantee good returns. It does make your mistakes visible, which is how you get better. This is the checklist I work through before any position.</p>
-<ol>
-<li><strong>Explain the business in one paragraph.</strong> If I cannot, I stop here.</li>
-<li><strong>Map how it makes money.</strong> Revenue by segment and geography, and which line drives profit.</li>
-<li><strong>Check unit economics.</strong> What does one more customer or unit cost and earn?</li>
-<li><strong>Name the moat.</strong> Network effects, switching costs, scale, brand, regulation, or none.</li>
-<li><strong>Judge management and capital allocation.</strong> Track record on acquisitions, buybacks, dividends and debt. How are they paid?</li>
-<li><strong>Test financial health.</strong> Debt maturities, interest cover, cash conversion.</li>
-<li><strong>Size the runway.</strong> How much bigger can this realistically get in ten years?</li>
-<li><strong>Value it in three cases.</strong> Bear, base and bull, each with a probability.</li>
-<li><strong>Run a pre-mortem.</strong> It is three years later and this lost 50%. What happened?</li>
-<li><strong>Size the position.</strong> Conviction and downside set the weight, not excitement.</li>
-<li><strong>Write the note.</strong> Thesis, key numbers, risks, and what would make me sell.</li>
-</ol>
-<h2>Where the information comes from</h2>
-<ul><li>Annual reports, and in the US the 10-K and 10-Q filings.</li><li>Earnings call transcripts, especially the analyst questions.</li><li>Investor day presentations for long-term targets.</li><li>Competitors' reports, which describe the same market from another side.</li></ul>
-<div class="note"><b>The sell criteria matter most</b>Write down in advance what would prove the thesis wrong. Without it, every fall looks like a buying opportunity.</div>`},
-{id:'student-money-system',cat:'personal-finance',date:'2026-11-05',
-title:'A money system for students that runs itself',
-dek:'Four accounts, one payday routine and twenty minutes a month. Willpower not required.',
-body:`<p>Budgets fail because they rely on decisions every day. A system decides once and then runs on autopilot.</p>
-<h2>Four pots</h2>
-<ul><li><strong>Bills</strong>: rent, phone, subscriptions, transport. Fixed and automatic.</li><li><strong>Spending</strong>: food, going out, everything else. When it is empty, the month is done.</li><li><strong>Buffer</strong>: an emergency fund in an easy-access savings account.</li><li><strong>Invest</strong>: long-term money you will not touch for years.</li></ul>
-<h2>The payday routine</h2>
-<p>When money lands, from a loan instalment, a job or family, move it straight into the pots by fixed amounts. <strong>Pay yourself first</strong>: the buffer and investment transfers go out before you spend anything. A 50/30/20 split of needs, wants and saving is a reasonable starting point, but student budgets are often tighter on needs, and that is fine.</p>
-<h2>Build the buffer before investing</h2>
-<p>Aim first for one month of essential costs, then three. Clear any expensive debt, such as overdrafts beyond the interest-free limit or credit card balances, before investing at all.</p>
-<h2>Use the right wrappers</h2>
-<ul><li>In the UK, a Stocks and Shares ISA shelters investment growth and dividends from tax. A Lifetime ISA, opened between 18 and 39, adds a 25% government bonus on contributions for a first home or retirement, with a penalty for other withdrawals.</li><li>In Spain, moving money between investment funds (fondos de inversión) by traspaso does not trigger tax, though most ETFs do not get that treatment.</li></ul>
-<p>Allowances and rules change, so check the current limits each tax year.</p>
-<div class="note"><b>The monthly review</b>Twenty minutes, once a month: check each pot, note one thing that went wrong, adjust one transfer. That is the whole maintenance plan.</div>`},
-{id:'cold-email-boutiques',cat:'careers',date:'2026-10-28',
-title:'Cold emailing boutique firms: a structure that gets replies',
-dek:'Small firms do not run graduate programmes. They answer short, specific emails from people who have done their homework.',
-body:`<p>At a boutique advisory firm or a small fund, the person reading your email is probably a partner with no HR team and very little time. That works in your favour if the email is short and clearly about them.</p>
-<h2>Before writing</h2>
-<ul><li>Build a list of 30 to 50 firms in the area you want: M&amp;A advisory, equity research, small hedge funds, early-stage VC.</li><li>For each, find one specific thing: a recent deal, a fund launch, an interview, a research piece.</li><li>Find the right person. A named partner beats a generic inbox.</li></ul>
-<h2>The structure</h2>
-<ol><li><strong>Subject line</strong> that is specific and short.</li><li><strong>Who you are</strong> in one line.</li><li><strong>Why them</strong>, referencing the specific thing you found.</li><li><strong>What you bring</strong>: one piece of proof, such as a fund you run or a pitch you wrote.</li><li><strong>A small ask</strong>: fifteen minutes, or whether they take interns.</li></ol>
-<pre>Subject: Second-year student, interest in {Firm}'s {sector} work
-
-Dear {Name},
-
-I am a second-year Business &amp; Management student at {University} and
-I run a student investment fund with {n} analysts.
-
-I read about {Firm}'s advisory role on {deal}, and the way your team
-{specific detail} is exactly the kind of work I want to learn.
-
-I have attached a short research note on {company} as an example of
-how I work.
-
-Would you have fifteen minutes in the next few weeks, or do you take
-interns for summer {year}?
-
-Kind regards,
-{Your name}</pre>
-<h2>After sending</h2>
-<p>Follow up once, about a week later, with one line. Track every email in a spreadsheet: firm, person, date sent, follow-up date, reply. Response rates of 10 to 20% are normal, which is why the list needs to be long.</p>`}
-];
-A.forEach(a=>{const w=a.body.replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length;a.mins=Math.max(2,Math.round(w/220))});
+const A=window.VELETA_ARTICLES||[];
+A.forEach(a=>{const w=a.body.replace(/<[^>]+>/g,' ').split(/\s+/).filter(Boolean).length;a.mins=Math.max(2,Math.round(w/200))});
 A.sort((x,y)=>y.date.localeCompare(x.date));
 
 const $=s=>document.querySelector(s);
@@ -493,12 +279,12 @@ const main=$('#main');
 const catOf=id=>C.find(c=>c.id===id);
 const fd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
 const row=a=>`<a class="row" href="#${a.id}"><span class="t">${catOf(a.cat).name}</span><h3>${a.title}</h3><p>${a.dek}</p></a>`;
-const meta=a=>`<div class="meta"><span>By <b>Hugo Christie</b></span><span>${fd(a.date)}</span><span>${a.mins} min read</span></div>`;
+const meta=a=>`<div class="meta"><span>By <b>Veleta Research</b></span><span>${fd(a.date)}</span><span>${a.mins} min read</span></div>`;
 $('#yr').textContent=new Date().getFullYear();
 $('#topics').innerHTML=[{id:'',name:'Latest'}].concat(C,[{id:'tools',name:'Tools'},{id:'newsletter',name:'Newsletter'}]).map(c=>`<a href="#${c.id}" data-r="${c.id}">${c.name}</a>`).join('');
 
 const code={investing:'INV',stocks:'STK',research:'RSCH',etfs:'ETF',dividends:'DIV',vc:'VC',startups:'SEED','personal-finance':'PF',careers:'JOBS'};
-const tp=A.map(a=>`<a href="#${a.id}"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
+const tp=A.slice(0,14).map(a=>`<a href="#${a.id}"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
 $('#tape').innerHTML=tp+tp;
 /* skyline scene: rooftops trace a rising price line */
 function scene(){
@@ -537,7 +323,7 @@ function home(){
   <div class="latest"><h3 class="sec">Latest</h3>${rest.slice(0,4).map(row).join('')}</div></div>
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
   <div class="tlist">${C.map(c=>{const l=A.filter(a=>a.cat===c.id);return `<a href="#${c.id}"><strong>${c.name}<span>${l.length}</span></strong><small>${l[0]?l[0].title:c.d}</small></a>`}).join('')}</div></div>
-  <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Everything else published so far, newest first.</p></div><div class="cgrid" style="padding:0">${rest.slice(4).map(row).join('')}</div></div>
+  <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Recent articles from every desk. The full archive is one click away.</p></div><div class="cgrid" style="padding:0">${rest.slice(4,12).map(row).join('')}</div><a class="pill solid" href="#all" style="margin-top:20px">See all ${A.length} articles</a></div></div>
   <div style="background:var(--pale)"><div class="wrap teaser"><div><h2>Run the numbers yourself</h2><p>Two calculators for long-term investors: compound growth with monthly contributions, and dividend income with or without reinvestment.</p><a class="pill solid" href="#tools">Open the tools</a></div>
   <div class="mini" style="background:var(--bg)"><div class="lbl">£200 a month for 30 years at 7%</div><div class="big" id="mbig"></div><svg id="msvg" viewBox="0 0 600 150" preserveAspectRatio="none"></svg><div class="key"><span><i style="background:var(--b2)"></i>Paid in</span><span><i style="background:var(--red)"></i>Growth</span></div></div></div></div>
   ${newsBand()}`;
@@ -562,9 +348,23 @@ function article(a){
   $('#copy').onclick=e=>{const b=e.currentTarget;navigator.clipboard.writeText(location.href).then(()=>b.textContent='Link copied',()=>b.textContent='Copy failed')};
 }
 function about(){
-  main.innerHTML=`<section class="chead"><div class="wrap"><h1>About Veleta</h1><p>A veleta is a weathervane. This site tries to do the same job for money: show which way things are moving, and why.</p></div></section>
-  <div class="wrap about"><div class="prose"><p>Veleta Finance is written by Hugo Christie, a Business &amp; Management student at Royal Holloway, University of London, who also runs a student-led investment fund.</p><p>The goal is simple: explain investing, companies, venture capital and the finance job market clearly enough that a curious student can act on it, and rigorously enough that a professional would not wince.</p><p>Articles are researched from primary sources where possible: company filings, regulator publications and the data behind the headlines. Where something is a judgement, it is written as one.</p><p>Nothing here is a recommendation to buy or sell any security. Do your own research, and consider professional advice for your own situation.</p></div>
-  <div class="facts"><div><b>${A.length} articles</b><span>across ${C.length} topics</span></div><div><b>Based in London and Madrid</b><span>Writing with a UK and European lens</span></div><div><b>The Vane</b><span><a href="#newsletter">A weekly newsletter</a></span></div></div></div>${newsBand()}`;
+  main.innerHTML=`<section class="chead"><div class="wrap"><h1>About Veleta</h1><p>A veleta is a weathervane. We do the same job for money: show which way things are moving, and why.</p></div></section>
+  <div class="wrap about"><div class="prose"><p>Veleta Finance is an independent financial research and education publisher. We cover investing, listed companies, ETFs and dividends, venture capital and startups, personal finance and careers in the finance industry.</p><p>Our aim is simple: explain finance clearly enough that a curious reader can act on it, and rigorously enough that a professional would not wince.</p><p>Articles are researched from primary sources wherever possible: company filings, regulator publications, fund documents and the data behind the headlines. Facts and judgements are kept separate, and where something is an opinion, we say so.</p><p>We are not regulated financial advisers. Nothing we publish is a recommendation to buy or sell any security. Always do your own research, and consider professional advice for your own situation.</p></div>
+  <div class="facts"><div><b>${A.length} articles</b><span>across ${C.length} topics</span></div><div><b>UK and European focus</b><span>Written for investors on both sides of the Channel</span></div><div><b>Independent</b><span>No sponsored content, no paid recommendations</span></div><div><b>Get in touch</b><span><a href="#contact">Contact us</a></span></div></div></div>${newsBand()}`;
+}
+function contact(){
+  main.innerHTML=`<section class="chead"><div class="wrap"><h1>Contact</h1><p>Questions, corrections, article ideas or partnership enquiries. We read every message.</p></div></section>
+  <div class="wrap about"><form class="cform" id="cform" novalidate>
+   <div class="fld"><label for="c-name">Name</label><div class="in"><input id="c-name" autocomplete="name" required></div></div>
+   <div class="fld"><label for="c-mail">Email</label><div class="in"><input id="c-mail" type="email" autocomplete="email" required></div></div>
+   <div class="fld"><label for="c-topic">Topic</label><div class="in"><select id="c-topic"><option>General question</option><option>Correction</option><option>Article idea</option><option>Partnership or press</option></select></div></div>
+   <div class="fld"><label for="c-msg">Message</label><div class="in"><textarea id="c-msg" rows="6" required></textarea></div></div>
+   <button class="pill solid" type="submit">Send message</button><p class="cnote" role="status" aria-live="polite"></p></form>
+  <div class="facts"><div><b>Corrections</b><span>If you spot an error in an article, tell us which one and what is wrong. We fix mistakes quickly and note significant changes.</span></div><div><b>Not financial advice</b><span>We cannot give personal investment advice or comment on individual portfolios.</span></div><div><b>Response time</b><span>We aim to reply within a few working days.</span></div></div></div>`;
+  $('#cform').addEventListener('submit',e=>{e.preventDefault();$('.cnote').textContent="Thanks for writing. Our contact form isn't live yet, so this message wasn't sent. Please check back soon."});
+}
+function archive(){
+  main.innerHTML=`<section class="chead"><div class="wrap"><h1>All articles</h1><p>${A.length} articles across ${C.length} topics, newest first.</p></div></section><div class="wrap cgrid">${A.map(a=>row(a).replace('</p></a>',`</p><div class="meta" style="margin-top:8px"><span>${fd(a.date)}</span><span>${a.mins} min read</span></div></a>`)).join('')}</div>`;
 }
 
 /* money helpers */
@@ -637,13 +437,13 @@ addEventListener('scroll',()=>{const a=$('#art');if(!a){bar.style.width=0;return
 
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));rob.disconnect();
-  if(!h)home();else if(catOf(h))category(h);else if(h==='tools')tools();else if(h==='about')about();
+  if(!h)home();else if(catOf(h))category(h);else if(h==='tools')tools();else if(h==='about')about();else if(h==='contact')contact();else if(h==='all')archive();
   else if(h==='newsletter'){home();requestAnimationFrame(()=>$('#nl').scrollIntoView())}
   else{const a=A.find(x=>x.id===h);a?article(a):home()}
   if(h!=='newsletter')scrollTo(0,0);
   const art=A.find(x=>x.id===h);
   document.querySelectorAll('#topics a').forEach(e=>e.classList.toggle('on',e.dataset.r===(art?art.cat:h)));
-  document.title=art?art.title+' | Veleta Finance':catOf(h)?catOf(h).name+' | Veleta Finance':'Veleta Finance';
+  document.title=art?art.title+' | Veleta Finance':catOf(h)?catOf(h).name+' | Veleta Finance':h==='contact'?'Contact | Veleta Finance':h==='about'?'About | Veleta Finance':'Veleta Finance';
 }
 addEventListener('hashchange',route);route();
 }

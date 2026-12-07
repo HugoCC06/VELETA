@@ -2,7 +2,7 @@
 
 A finance blog covering investing, stocks, ETFs, dividends, venture capital, startups, personal finance, finance careers and stock research.
 
-The whole site is a single `index.html` file, so it runs on GitHub Pages with no build step.
+The site is two files: `index.html` (design and pages) and `articles.js` (every article). It runs on GitHub Pages with no build step.
 
 ## Publish on GitHub Pages
 
@@ -10,4 +10,4 @@ Go to **Settings → Pages**, set the source to **Deploy from a branch**, choose
 
 ## Adding an article
 
-Articles live in the `A` array near the bottom of `index.html`. Copy an existing entry and change `id`, `cat`, `date`, `title`, `dek` and `body`. Reading time is calculated automatically.
+Open `articles.js`, copy an existing entry and change `id`, `cat`, `date`, `title`, `dek` and `body`. `cat` must be one of: investing, stocks, research, etfs, dividends, vc, startups, personal-finance, careers. Articles are sorted by date automatically and reading time is calculated from the word count.

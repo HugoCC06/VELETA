@@ -215,34 +215,63 @@ button,input,select{font:inherit;color:inherit}
 .next .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
 @media(max-width:760px){.next .grid{grid-template-columns:1fr}.prose{font-size:18px}}
 /* tools */
-.calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,3vw,40px);background:var(--panel);border:1px solid var(--rule);border-radius:22px;padding:clamp(18px,3vw,32px);margin-bottom:32px}
+.thead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.thead .fld{width:220px;margin:0}
+.tpick{position:relative;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:24px;padding-bottom:2px}
+.tpick::-webkit-scrollbar{display:none}
+.tpick a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;background:var(--bg);border:1px solid var(--rule);text-decoration:none;font-weight:600;font-size:14px}
+.tpick a:hover{border-color:var(--ink)}
+.tpick a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.calc{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,3vw,44px);background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:clamp(18px,3vw,34px);margin-block:32px}
 .calc h2{font-size:30px;margin-bottom:6px}
-.calc .sub{color:var(--soft);font-size:15px;margin:0 0 18px}
-.fld{display:grid;gap:6px;margin-bottom:14px}
+.chd{grid-column:1/-1;margin-bottom:-14px}
+.calc .tsub{color:var(--soft);font-size:15px;margin:0 0 16px}
+.pre{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.pre button{border:1px solid var(--rule);background:var(--bg);border-radius:999px;min-height:36px;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer}
+.pre button:hover{border-color:var(--red);color:var(--red)}
+.fld{display:grid;gap:4px;margin-bottom:12px}
+.fl{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .fld label{font-size:14px;font-weight:600}
 .fld .in{display:flex;align-items:center;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:0 12px}
+.fl .in{width:9.5em;flex:none}
 .fld .in:focus-within{border-color:var(--slate)}
-.fld input,.fld select{border:0;background:transparent;font-size:16px;padding:11px 0;width:100%;outline:none;font-variant-numeric:tabular-nums}
-.fld .u{color:var(--soft);font-size:14px;white-space:nowrap;padding-left:6px}
-.chk{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600;min-height:44px;cursor:pointer}
-.chk input{width:20px;height:20px;accent-color:var(--red)}
-.res .big{font:700 clamp(40px,5vw,64px)/1 "Source Serif 4",Georgia,serif;white-space:nowrap}
-.res .lbl{color:var(--soft);font-size:15px;margin-top:6px}
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0}
+.fld input,.fld select{border:0;background:transparent;font-size:16px;padding:9px 0;width:100%;outline:none;font-variant-numeric:tabular-nums}
+.fl input{text-align:right}
+.fld .u{color:var(--soft);font-size:14px;white-space:nowrap;padding:0 4px}
+.fld input[type=range]{padding:0;height:26px;accent-color:var(--red);cursor:pointer}
+.reset{border:0;background:none;color:var(--soft);font-size:14px;text-decoration:underline;cursor:pointer;padding:8px 0;min-height:44px}
+.res .big{font:700 clamp(40px,5.4vw,68px)/1 "Source Serif 4",Georgia,serif;white-space:nowrap;letter-spacing:-.02em}
+.res .lbl{color:var(--soft);font-size:16px;margin-top:8px;max-width:56ch}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:10px;margin:20px 0}
 .figs div{background:var(--bg);border-radius:14px;padding:12px 14px}
 .figs b{display:block;font-size:20px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .figs span{font-size:13px;color:var(--soft)}
-.fig{position:relative;min-height:300px}
+.fig{position:relative;min-height:300px;touch-action:pan-y}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
 .fig svg text{font:13px Inter,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
-.key{display:flex;gap:18px;font-size:14px;color:var(--soft);margin-top:8px;flex-wrap:wrap}
+.tip{position:absolute;top:0;left:0;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:10px;padding:8px 11px;font-size:13px;line-height:1.5;white-space:nowrap;display:none;z-index:2}
+.tip b{display:block}
+.key{display:flex;gap:18px;font-size:14px;color:var(--soft);margin-top:10px;flex-wrap:wrap}
 .key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .bars{display:grid;gap:8px;margin-top:8px}
 .br{display:grid;grid-template-columns:4.5em minmax(0,1fr) max-content;gap:12px;align-items:center;font-size:14px}
 .br .tr{height:22px;background:var(--bg);border-radius:6px;overflow:hidden}
 .br .tr i{display:block;height:100%;background:var(--red);border-radius:6px}
 .br b{font-variant-numeric:tabular-nums;min-width:6em;text-align:right}
-@media(max-width:760px){.calc{grid-template-columns:1fr}}
+.sens{width:100%;border-collapse:separate;border-spacing:4px;font-variant-numeric:tabular-nums;font-size:15px}
+.sens th{font-size:13px;color:var(--soft);font-weight:600;padding:6px;text-align:right}
+.sens td{background:var(--bg);border-radius:8px;padding:10px;text-align:right;white-space:nowrap}
+.sens td.mid{background:var(--red);color:#fff;font-weight:700}
+.how{font-size:14px;color:var(--soft);border-top:1px solid var(--rule);padding-top:14px;margin-top:18px}
+.how b{color:var(--ink)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:12px;margin-top:14px}
+.tgrid a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:18px 20px}
+.tgrid a:hover{border-color:var(--ink)}
+.tgrid b{display:block;font:600 20px/1.2 "Source Serif 4",Georgia,serif;margin-bottom:4px}
+.tgrid span{font-size:14px;color:var(--soft)}
+@media(max-width:800px){.calc{grid-template-columns:1fr}.res{order:-1}.chd{order:-2}}
+.chk{display:flex;gap:10px;align-items:center;font-size:15px;font-weight:600;min-height:44px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--red)}
 .about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(36px,5vw,64px)}
 .about .prose{margin:0}
 .cform{display:grid;gap:4px;align-content:start}
@@ -324,7 +353,7 @@ function home(){
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
   <div class="tlist">${C.map(c=>{const l=A.filter(a=>a.cat===c.id);return `<a href="#${c.id}"><strong>${c.name}<span>${l.length}</span></strong><small>${l[0]?l[0].title:c.d}</small></a>`}).join('')}</div></div>
   <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Recent articles from every desk. The full archive is one click away.</p></div><div class="cgrid" style="padding:0">${rest.slice(4,12).map(row).join('')}</div><a class="pill solid" href="#all" style="margin-top:20px">See all ${A.length} articles</a></div></div>
-  <div style="background:var(--pale)"><div class="wrap teaser"><div><h2>Run the numbers yourself</h2><p>Two calculators for long-term investors: compound growth with monthly contributions, and dividend income with or without reinvestment.</p><a class="pill solid" href="#tools">Open the tools</a></div>
+  <div style="background:var(--pale)"><div class="wrap teaser"><div><h2>Run the numbers yourself</h2><p>Seven calculators: compound growth, dividend income, fee drag, financial independence, CAGR, loans and mortgages, and a DCF valuation with a sensitivity table.</p><a class="pill solid" href="#tools">Open the tools</a></div>
   <div class="mini" style="background:var(--bg)"><div class="lbl">£200 a month for 30 years at 7%</div><div class="big" id="mbig"></div><svg id="msvg" viewBox="0 0 600 150" preserveAspectRatio="none"></svg><div class="key"><span><i style="background:var(--b2)"></i>Paid in</span><span><i style="background:var(--red)"></i>Growth</span></div></div></div></div>
   ${newsBand()}`;
   const s=series(0,200,7,30);$('#mbig').textContent=money(s.v[30]);
@@ -369,57 +398,150 @@ function archive(){
 
 /* money helpers */
 let cur='GBP';
-const money=(v,c)=>new Intl.NumberFormat('en-GB',{style:'currency',currency:cur,maximumFractionDigits:0,notation:c?'compact':'standard'}).format(v);
+const SYM={GBP:'£',EUR:'€',USD:'$'};
+const money=(v,c,d)=>isFinite(v)?new Intl.NumberFormat('en-GB',{style:'currency',currency:cur,maximumFractionDigits:d||0,minimumFractionDigits:d||0,notation:c?'compact':'standard'}).format(v):'–';
+const pct=(v,d)=>isFinite(v)?(v*100).toFixed(d??1)+'%':'–';
 function series(p,m,r,y){const v=[p],c=[p];let V=p,P=p;for(let k=1;k<=y*12;k++){V=V*(1+r/1200)+m;P+=m;if(k%12===0){v.push(V);c.push(P)}}return{v,c}}
-const get=id=>parseFloat($('#'+id).value)||0;
-let saved={};try{saved=JSON.parse(localStorage.getItem('veleta-tools')||'{}')}catch(e){}
-const val=(id,d)=>saved[id]??d;
-const fld=(id,l,d,u,step)=>`<div class="fld"><label for="${id}">${l}</label><div class="in"><input id="${id}" type="number" inputmode="decimal" step="${step||1}" min="0" value="${val(id,d)}"><span class="u">${u}</span></div></div>`;
+let saved={};try{saved=JSON.parse(localStorage.getItem('veleta-tools2')||'{}')}catch(e){}
+const store=()=>{try{localStorage.setItem('veleta-tools2',JSON.stringify(saved))}catch(e){}};
 
-function tools(){
-  cur=val('cur','GBP');
-  main.innerHTML=`<section class="chead"><div class="wrap"><h1>Tools</h1><p>Calculators for long-term investors. Change any number and the results update. Projections assume steady returns, which markets never deliver.</p>
-  <div class="fld" style="max-width:220px;margin-top:20px"><label for="cur">Currency</label><div class="in"><select id="cur"><option value="GBP">Pound sterling (£)</option><option value="EUR">Euro (€)</option><option value="USD">US dollar ($)</option></select></div></div></div></section>
-  <div class="wrap" style="padding-block:36px 64px">
-  <section class="calc"><div><h2>Compound growth</h2><p class="sub">A lump sum plus monthly contributions, compounded monthly.</p>${fld('c-init','Starting amount',1000,'')}${fld('c-month','Monthly contribution',200,'')}${fld('c-rate','Annual return',7,'%',.1)}${fld('c-years','Years',30,'yrs')}</div>
-  <div class="res"><div class="big" id="cbig"></div><div class="lbl" id="clbl"></div><div class="figs" id="cfigs"></div><div class="fig"><svg id="cchart"></svg></div><div class="key"><span><i style="background:var(--b2)"></i>Paid in</span><span><i style="background:var(--red)"></i>Growth</span></div></div></section>
-  <section class="calc"><div><h2>Dividend income</h2><p class="sub">Yearly dividend income, with optional reinvestment.</p>${fld('d-amt','Amount invested',10000,'')}${fld('d-month','Monthly contribution',100,'')}${fld('d-yield','Starting dividend yield',3.5,'%',.1)}${fld('d-dg','Dividend growth per year',5,'%',.1)}${fld('d-pg','Share price growth per year',4,'%',.1)}${fld('d-years','Years',25,'yrs')}<label class="chk"><input type="checkbox" id="d-drip" ${val('d-drip',true)?'checked':''}>Reinvest dividends</label></div>
-  <div class="res"><div class="big" id="dbig"></div><div class="lbl" id="dlbl"></div><div class="figs" id="dfigs"></div><h3 class="sec" style="margin-top:6px">Annual dividend income</h3><div class="bars" id="dbars"></div></div></section>
-  <p style="color:var(--soft);font-size:14px">Illustrative projections only, before tax and fees. Not investment advice.</p></div>`;
+/* tool definitions: field = [key, label, default, unit, min, max, step] */
+const T=[
+{id:'compound',name:'Compound growth',d:'See what regular investing grows into, in today’s money too.',
+ f:[['init','Starting amount',1000,'cur',0,100000,100],['month','Monthly contribution',200,'cur',0,5000,10],['rate','Annual return',7,'%',0,15,.1],['years','Years',30,'yrs',1,50,1],['infl','Inflation',2.5,'%',0,10,.1]],
+ pre:[['Student',{init:500,month:50,rate:7,years:40}],['Graduate',{init:2000,month:300,rate:7,years:35}],['Max out an ISA',{init:0,month:1666,rate:7,years:20}]],
+ run:v=>{const y=v.years,r=v.rate/1200;let V=v.init,P=v.init;const val=[V],paid=[P];
+  for(let k=1;k<=y*12;k++){V=V*(1+r)+v.month;P+=v.month;if(k%12===0){val.push(V);paid.push(P)}}
+  const real=V/Math.pow(1+v.infl/100,y);
+  return{big:money(V),lbl:`after ${y} years. That is about ${money(real)} in today’s money at ${v.infl}% inflation.`,
+   figs:[[money(P),'You paid in'],[money(V-P),'Investment growth'],[V>0?Math.round((V-P)/V*100)+'%':'0%','Of the total is growth']],
+   chart:{s:[{n:'Total value',c:'var(--red)',v:val,area:1},{n:'Paid in',c:'var(--b2)',v:paid,area:1}]},
+   how:`<b>How it works:</b> each month the balance grows by ${v.rate}% ÷ 12, then ${money(v.month)} is added. Today’s money divides the final value by (1 + ${v.infl}%) to the power of ${y}.`}}},
+{id:'dividends',name:'Dividend income',d:'Project yearly dividend income, with or without reinvesting.',
+ f:[['amt','Amount invested',10000,'cur',0,500000,500],['month','Monthly contribution',100,'cur',0,5000,10],['yield','Starting dividend yield',3.5,'%',0,12,.1],['dg','Dividend growth per year',5,'%',0,15,.1],['pg','Share price growth per year',4,'%',-5,15,.1],['years','Years',25,'yrs',1,50,1],['drip','Reinvest dividends',1,'bool']],
+ pre:[['High yield',{yield:6,dg:1,pg:1,drip:1}],['Dividend growth',{yield:2.5,dg:9,pg:6,drip:1}],['Take the income',{yield:4,dg:4,pg:3,drip:0}]],
+ run:v=>{let p=1,dps=v.yield/100,sh=v.amt,tot=0;const y=v.years,inc=[],val=[v.amt];
+  for(let k=1;k<=y;k++){const d=sh*dps;inc.push(d);tot+=d;if(v.drip>=1)sh+=d/p;sh+=v.month*12/p;p*=1+v.pg/100;dps*=1+v.dg/100;val.push(sh*p)}
+  const last=inc[y-1]||0,mx=Math.max(...inc,1),pts=[...new Set([1,...[5,10,15,20,25,30,40,50].filter(k=>k<y),y])];
+  return{big:money(last),lbl:`a year in dividends by year ${y}, about ${money(last/12)} a month. Dividends ${v.drip>=1?'are':'are not'} reinvested.`,
+   figs:[[money(tot),'Total dividends received'],[money(sh*p),'Portfolio value'],[pct(v.amt?last/v.amt:0),'Yield on first investment']],
+   chart:{s:[{n:'Portfolio value',c:'var(--b2)',v:val,area:1}]},
+   bt:'Annual dividend income',bars:pts.map(k=>[`Year ${k}`,inc[k-1]/mx,money(inc[k-1])]),
+   how:`<b>How it works:</b> dividends = shares × dividend per share. Each year the dividend per share grows ${v.dg}% and the share price ${v.pg}%. Before tax and fees.`}}},
+{id:'fees',name:'Fee drag',d:'How much a higher fund fee really costs over decades.',
+ f:[['amt','Starting amount',10000,'cur',0,500000,500],['month','Monthly contribution',200,'cur',0,5000,10],['rate','Return before fees',7,'%',0,15,.1],['years','Years',30,'yrs',1,50,1],['feeA','Low fee',0.15,'%',0,3,.01],['feeB','High fee',1,'%',0,3,.01]],
+ pre:[['Tracker vs active fund',{feeA:0.15,feeB:1}],['Tracker vs platform + fund',{feeA:0.2,feeB:0.7}],['Tracker vs adviser',{feeA:0.15,feeB:2}]],
+ run:v=>{const y=v.years,g=fee=>{let V=v.amt;const a=[V],r=(v.rate-fee)/1200;for(let k=1;k<=y*12;k++){V=V*(1+r)+v.month;if(k%12===0)a.push(V)}return a};
+  const A=g(v.feeA),B=g(v.feeB),diff=A[y]-B[y];
+  return{big:money(Math.abs(diff)),lbl:`${diff>=0?'less':'more'} after ${y} years by paying ${v.feeB}% a year instead of ${v.feeA}%.`,
+   figs:[[money(A[y]),`With a ${v.feeA}% fee`],[money(B[y]),`With a ${v.feeB}% fee`],[A[y]?Math.round(Math.abs(diff)/A[y]*100)+'%':'0%','Of the low-fee pot']],
+   chart:{s:[{n:`${v.feeA}% fee`,c:'var(--slate)',v:A},{n:`${v.feeB}% fee`,c:'var(--red)',v:B}]},
+   how:`<b>How it works:</b> the fee is taken from the return each year (${v.rate}% minus the fee), compounded monthly. A gap that looks tiny each year compounds just like returns do.`}}},
+{id:'fire',name:'Financial independence',d:'Your FIRE number, and how long it takes to get there.',
+ f:[['spend','Yearly spending',25000,'cur',5000,150000,500],['wr','Withdrawal rate',4,'%',2.5,6,.1],['saved','Invested so far',10000,'cur',0,1000000,1000],['month','Monthly investing',1000,'cur',0,10000,50],['rate','Return after inflation',5,'%',0,10,.1]],
+ pre:[['Lean',{spend:18000,month:800}],['Comfortable',{spend:30000,month:1500}],['Fat',{spend:60000,month:3000}]],
+ run:v=>{const target=v.wr>0?v.spend/(v.wr/100):Infinity,r=v.rate/1200;let V=v.saved,m=0;
+  while(V<target&&m<70*12){V=V*(1+r)+v.month;m++}
+  const hit=V>=target,yrs=m/12,Yn=hit?Math.min(70,Math.ceil(yrs)+3):40;let U=v.saved;const val=[U];for(let k=1;k<=Yn*12;k++){U=U*(1+r)+v.month;if(k%12===0)val.push(U)}
+  return{big:money(target),lbl:hit?`invested covers ${money(v.spend)} a year at a ${v.wr}% withdrawal rate. At this pace you get there in about ${yrs.toFixed(1)} years.`:`invested covers ${money(v.spend)} a year at a ${v.wr}% withdrawal rate. At this pace it takes more than 70 years.`,
+   figs:[[hit?yrs.toFixed(1)+' years':'70+ years','Time to reach it'],[money(target*v.wr/100/12),'Monthly income at target'],[pct(isFinite(target)&&target?v.saved/target:0,0),'Of the way there today']],
+   chart:{s:[{n:'Portfolio',c:'var(--red)',v:val,area:1}],target:target,tl:'Target'},
+   how:`<b>How it works:</b> target = yearly spending ÷ withdrawal rate. The 4% guideline comes from US studies of historical returns and is a starting point, not a guarantee. Returns here are after inflation, so the answer is in today’s money.`}}},
+{id:'cagr',name:'CAGR and doubling',d:'The true yearly growth rate between two values, and the rule of 72.',
+ f:[['start','Starting value',10000,'cur',1,1000000,100],['end','Ending value',25000,'cur',1,2000000,100],['years','Years',8,'yrs',1,50,1],['rate','Rate for rule of 72',8,'%',1,30,.5]],
+ pre:[['Doubled in 10 years',{start:10000,end:20000,years:10}],['Tripled in 15 years',{start:10000,end:30000,years:15}],['Lost a third in 5',{start:10000,end:6667,years:5}]],
+ run:v=>{const c=Math.pow(v.end/v.start,1/v.years)-1,path=[],line=[];for(let t=0;t<=v.years;t++){path.push(v.start*Math.pow(1+c,t));line.push(v.start+(v.end-v.start)*t/v.years)}
+  return{big:pct(c,2),lbl:`a year, compounded, turns ${money(v.start)} into ${money(v.end)} over ${v.years} years.`,
+   figs:[[pct(v.end/v.start-1),'Total return'],[c>0?(Math.log(2)/Math.log(1+c)).toFixed(1)+' years':'Never','Doubling time at this rate'],[(72/v.rate).toFixed(1)+' years',`Rule of 72 at ${v.rate}%`]],
+   chart:{s:[{n:'Compound path',c:'var(--red)',v:path},{n:'Straight line',c:'var(--b2)',v:line}]},
+   how:`<b>How it works:</b> CAGR = (end ÷ start) to the power of (1 ÷ years), minus 1. Rule of 72: years to double ≈ 72 ÷ the yearly rate in percent.`}}},
+{id:'loan',name:'Loan and mortgage',d:'Monthly payment, total interest and what overpaying saves.',
+ f:[['amount','Amount borrowed',200000,'cur',1000,1000000,1000],['rate','Interest rate',4.5,'%',0,15,.05],['years','Term',25,'yrs',1,40,1],['extra','Monthly overpayment',0,'cur',0,5000,25]],
+ pre:[['Mortgage',{amount:250000,rate:4.5,years:25,extra:0}],['Car loan',{amount:15000,rate:7.9,years:5,extra:0}],['Student loan style',{amount:45000,rate:6,years:30,extra:0}]],
+ run:v=>{const r=v.rate/1200,n=v.years*12,pm=r?v.amount*r/(1-Math.pow(1+r,-n)):v.amount/n;
+  const sim=ex=>{let B=v.amount,I=0,m=0;const bal=[B],ci=[0];while(B>0.01&&m<n){const i=B*r;I+=i;B=B+i-Math.min(B+i,pm+ex);m++;if(m%12===0||B<=0.01){bal.push(Math.max(B,0));ci.push(I)}}return{bal,ci,I,m}};
+  const a=sim(0),b=sim(v.extra);
+  return{big:money(pm),lbl:`a month for ${v.years} years at ${v.rate}% interest.`,
+   figs:v.extra>0?[[money(b.I),'Total interest with overpaying'],[money(a.I-b.I),'Interest saved'],[((a.m-b.m)/12).toFixed(1)+' years','Paid off sooner']]:[[money(a.I),'Total interest'],[money(v.amount+a.I),'Total repaid'],[pct(a.I/(v.amount+a.I),0),'Of repayments is interest']],
+   chart:{s:[{n:'Balance owed',c:'var(--b2)',v:b.bal,area:1},{n:'Interest paid so far',c:'var(--red)',v:b.ci}]},
+   how:`<b>How it works:</b> payment = P × r ÷ (1 − (1 + r) to the power of −n), where P is the amount, r the monthly rate and n the number of months.`}}},
+{id:'dcf',name:'DCF valuation',d:'Value a company from its cash flows, with a sensitivity table.',
+ f:[['fcf','Free cash flow this year',100,'curm',1,10000,1],['g','Growth, years 1 to 5',8,'%',-10,40,.5],['tg','Terminal growth',2.5,'%',0,4,.1],['wacc','Discount rate (WACC)',9,'%',4,16,.1],['debt','Net debt',200,'curm',-2000,5000,10],['shares','Shares outstanding',50,'m',1,5000,1],['price','Current share price',25,'cur',0.5,1000,.5]],
+ pre:[['Steady compounder',{g:6,tg:2.5,wacc:8}],['Fast grower',{g:20,tg:3,wacc:10}],['Mature cash cow',{g:1,tg:1.5,wacc:8.5}]],
+ run:v=>{const val=(w,tg)=>{w/=100;tg/=100;if(w<=tg)return NaN;let pv=0,f=v.fcf;const rows=[];for(let t=1;t<=5;t++){f*=1+v.g/100;const p=f/Math.pow(1+w,t);pv+=p;rows.push(p)}const tv=f*(1+tg)/(w-tg)/Math.pow(1+w,5);return{ev:pv+tv,tv,ps:(pv+tv-v.debt)/v.shares,rows}};
+  const o=val(v.wacc,v.tg),up=o.ps/v.price-1,ws=[v.wacc-1,v.wacc,v.wacc+1],gs=[v.tg-.5,v.tg,v.tg+.5];
+  const tbl=`<div class="scroll"><table class="sens"><thead><tr><th>WACC ↓ / terminal growth →</th>${gs.map(g=>`<th>${g.toFixed(1)}%</th>`).join('')}</tr></thead><tbody>${ws.map((w,i)=>`<tr><th>${w.toFixed(1)}%</th>${gs.map((g,j)=>`<td class="${i===1&&j===1?'mid':''}">${money(val(w,g).ps,0,2)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  return{big:money(o.ps,0,2),lbl:`estimated value per share, ${isFinite(up)?(up>=0?'+':'')+pct(up):'–'} against a price of ${money(v.price,0,2)}.`,
+   figs:[[money(o.ev*1e6,1,1),'Enterprise value'],[money((o.ev-v.debt)*1e6,1,1),'Equity value'],[pct(o.tv/o.ev,0),'Of value from terminal value']],
+   table:tbl,bt:'Where the value comes from (present value)',bars:(()=>{const it=o.rows.map((p,i)=>[`Year ${i+1}`,p]).concat([['Terminal',o.tv]]),mx=Math.max(...it.map(x=>x[1]),1);return it.map(x=>[x[0],x[1]/mx,money(x[1]*1e6,1,1)])})(),
+   how:`<b>How it works:</b> five years of free cash flow growing ${v.g}% a year, plus a terminal value of year-5 cash flow × (1 + g) ÷ (WACC − g), all discounted at ${v.wacc}%. Value per share = (enterprise value − net debt) ÷ shares. The table shows how much the answer moves with two assumptions.`}}}
+];
+
+let LC=null,geo=null,curT=null;
+const setF=(k,x)=>{const n=$('#f-'+k),rg=$('#r-'+k);if(!n)return;if(n.type==='checkbox'){n.checked=x>=1;return}n.value=x;if(rg)rg.value=x};
+const unit=(u)=>u==='cur'?[SYM[cur],'']:u==='curm'?[SYM[cur],'m']:['',u];
+function tools(id){
+  const t=T.find(x=>x.id===id)||T[0];curT=t;cur=saved.cur||'GBP';
+  const v=Object.assign({},...t.f.map(f=>({[f[0]]:f[2]})),saved[t.id]||{});
+  main.innerHTML=`<section class="chead"><div class="wrap"><div class="thead"><div><h1>Tools</h1><p>Seven calculators for investors, founders and anyone planning with money. Change any number and everything updates.</p></div>
+  <div class="fld"><label for="cur">Currency</label><div class="in"><select id="cur"><option value="GBP">Pound sterling (£)</option><option value="EUR">Euro (€)</option><option value="USD">US dollar ($)</option></select></div></div></div>
+  <nav class="tpick" aria-label="Choose a tool">${T.map(x=>`<a href="#tool-${x.id}" class="${x===t?'on':''}">${x.name}</a>`).join('')}</nav></div></section>
+  <div class="wrap" style="padding-bottom:64px">
+  <section class="calc"><div class="chd"><h2>${t.name}</h2><p class="tsub">${t.d}</p></div><div>
+   <div class="pre">${t.pre.map((p,i)=>`<button type="button" data-p="${i}">${p[0]}</button>`).join('')}</div>
+   ${t.f.map(f=>{if(f[3]==='bool')return `<label class="chk"><input type="checkbox" id="f-${f[0]}" ${v[f[0]]>=1?'checked':''}>${f[1]}</label>`;const [a,b]=unit(f[3]);return `<div class="fld"><div class="fl"><label for="f-${f[0]}">${f[1]}</label><div class="in">${a?`<span class="u">${a}</span>`:''}<input id="f-${f[0]}" type="number" inputmode="decimal" step="${f[6]}" value="${v[f[0]]}">${b?`<span class="u">${b}</span>`:''}</div></div><input type="range" id="r-${f[0]}" aria-label="${f[1]}" min="${f[4]}" max="${f[5]}" step="${f[6]}" value="${v[f[0]]}"></div>`}).join('')}
+   <button type="button" class="reset" id="reset">Reset to defaults</button></div>
+   <div class="res"><div class="big" id="big"></div><div class="lbl" id="lbl"></div><div class="figs" id="figs"></div>
+    <div class="fig" id="figbox"><svg id="chart"></svg><div class="tip" id="tip"></div></div><div class="key" id="key"></div>
+    <div class="bars" id="bars"></div><div id="tbl"></div><p class="how" id="how"></p></div></section>
+  <h3 class="sec">More tools</h3><div class="tgrid">${T.filter(x=>x!==t).map(x=>`<a href="#tool-${x.id}"><b>${x.name}</b><span>${x.d}</span></a>`).join('')}</div>
+  <p style="color:var(--soft);font-size:14px;margin-top:28px">Illustrative projections only, before tax unless stated. Real returns vary from year to year. Not financial advice.</p></div>`;
   $('#cur').value=cur;
-  main.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));
-  calc();rob.observe($('#cchart'));
+  {const p=$('.tpick'),o=p.querySelector('.on');if(o)p.scrollLeft=o.offsetLeft-p.clientWidth/2+o.offsetWidth/2}
+  $('#cur').addEventListener('change',e=>{saved.cur=e.target.value;store();tools(t.id)});
+  t.f.forEach(f=>{const n=$('#f-'+f[0]),r=$('#r-'+f[0]);if(!r){n.addEventListener('change',calc);return}n.addEventListener('input',()=>{r.value=n.value;calc()});r.addEventListener('input',()=>{n.value=r.value;calc()})});
+  main.querySelectorAll('.pre button').forEach(b=>b.addEventListener('click',()=>{const p=t.pre[+b.dataset.p][1];Object.keys(p).forEach(k=>setF(k,p[k]));calc()}));
+  $('#reset').addEventListener('click',()=>{t.f.forEach(f=>setF(f[0],f[2]));calc()});
+  const g=$('#chart');g.addEventListener('pointermove',hover);g.addEventListener('pointerleave',()=>{$('#tip').style.display='none';const h=$('#hx');if(h)h.setAttribute('opacity',0)});
+  calc();rob.observe(g);
 }
 function calc(){
-  cur=$('#cur').value;
-  main.querySelectorAll('.calc input').forEach(e=>saved[e.id]=e.type==='checkbox'?e.checked:e.value);saved.cur=cur;
-  try{localStorage.setItem('veleta-tools',JSON.stringify(saved))}catch(e){}
-  const y=Math.min(60,Math.max(1,Math.round(get('c-years')))),s=series(get('c-init'),get('c-month'),get('c-rate'),y);
-  const end=s.v[y],paid=s.c[y];
-  $('#cbig').textContent=money(end);$('#clbl').textContent=`after ${y} years`;
-  $('#cfigs').innerHTML=`<div><b>${money(paid)}</b><span>Paid in</span></div><div><b>${money(end-paid)}</b><span>Growth</span></div><div><b>${end>0?Math.round((end-paid)/end*100):0}%</b><span>Of the total is growth</span></div>`;
-  drawC(s);
-  /* dividends: track shares and price */
-  let p=1,dps=get('d-yield')/100,sh=get('d-amt'),tot=0;const Y=Math.min(60,Math.max(1,Math.round(get('d-years')))),inc=[],drip=$('#d-drip').checked;
-  for(let k=1;k<=Y;k++){const d=sh*dps;inc.push(d);tot+=d;if(drip)sh+=d/p;sh+=get('d-month')*12/p;p*=1+get('d-pg')/100;dps*=1+get('d-dg')/100;}
-  const last=inc[Y-1]||0;
-  $('#dbig').textContent=money(last);$('#dlbl').textContent=`a year in dividends by year ${Y}, about ${money(last/12)} a month`;
-  $('#dfigs').innerHTML=`<div><b>${money(tot)}</b><span>Total dividends</span></div><div><b>${money(sh*p)}</b><span>Portfolio value</span></div><div><b>${(get('d-amt')?last/get('d-amt')*100:0).toFixed(1)}%</b><span>Yield on first investment</span></div>`;
-  const pts=[...new Set([1,...[5,10,15,20,25,30,40,50,60].filter(k=>k<Y),Y])],mx=Math.max(...inc,1);
-  $('#dbars').innerHTML=pts.map(k=>`<div class="br"><span>Year ${k}</span><div class="tr"><i style="width:${(inc[k-1]/mx*100).toFixed(1)}%"></i></div><b>${money(inc[k-1])}</b></div>`).join('');
+  const t=curT,v={};t.f.forEach(f=>{const el=$('#f-'+f[0]);if(f[3]==='bool'){v[f[0]]=el.checked?1:0;return}const x=parseFloat(el.value);v[f[0]]=isFinite(x)?x:f[2]});
+  if(v.years!==undefined)v.years=Math.max(1,Math.min(60,Math.round(v.years)));
+  saved[t.id]=v;store();
+  const o=t.run(v);
+  $('#big').textContent=o.big;$('#lbl').textContent=o.lbl;
+  $('#figs').innerHTML=o.figs.map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+  $('#figbox').style.display=o.chart?'':'none';$('#key').style.display=o.chart?'':'none';
+  $('#bars').innerHTML=o.bars?`<h3 class="sec" style="margin-top:18px">${o.bt}</h3>`+o.bars.map(b=>`<div class="br"><span>${b[0]}</span><div class="tr"><i style="width:${(b[1]*100).toFixed(1)}%"></i></div><b>${b[2]}</b></div>`).join(''):'';
+  $('#tbl').innerHTML=o.table?`<h3 class="sec" style="margin-top:22px">Value per share: sensitivity</h3>`+o.table:'';
+  $('#how').innerHTML=o.how;
+  LC=o.chart||null;
+  if(LC){$('#key').innerHTML=LC.s.map(s=>`<span><i style="background:${s.c}"></i>${s.n}</span>`).join('')+(LC.target?`<span><i style="background:var(--ink);height:2px;vertical-align:4px"></i>${LC.tl}</span>`:'');draw()}
 }
-let lastS=null;
-function drawC(s){
-  if(s)lastS=s;const g=$('#cchart');if(!g||!lastS)return;s=lastS;
-  const W=g.clientWidth,H=g.clientHeight;if(!W)return;const l=W<520?52:64,r=14,t=12,b=30,y=s.v.length-1;
-  const mxv=Math.max(...s.v,1),mag=Math.pow(10,Math.floor(Math.log10(mxv))),step=[1,2,2.5,5,10].map(m=>m*mag/2).find(st=>mxv/st<=5)||mag,top=Math.ceil(mxv/step)*step;
-  const X=i=>l+(W-l-r)*i/y,Yv=v=>t+(H-t-b)*(1-v/top);
-  const area=a=>`M${X(0)} ${Yv(0)} ${a.map((v,i)=>`L${X(i).toFixed(1)} ${Yv(v).toFixed(1)}`).join(' ')} L${X(y)} ${Yv(0)}Z`;
-  let ax='';for(let v=0;v<=top+1e-9;v+=step)ax+=`<line x1="${l}" x2="${W-r}" y1="${Yv(v)}" y2="${Yv(v)}" stroke="var(--rule)"/><text x="${l-8}" y="${Yv(v)+4}" text-anchor="end">${money(v,1)}</text>`;
-  const ev=y<=10?1:y<=30?5:10;let xt='';for(let i=0;i<=y;i+=ev)if(!(W<520&&i%(ev*2)&&i!==y))xt+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${i===0?'Now':'Yr '+i}</text>`;
-  g.innerHTML=ax+`<path d="${area(s.v)}" fill="var(--red)"/><path d="${area(s.c)}" fill="var(--b2)"/>`+xt;
+function draw(){
+  const g=$('#chart');if(!g||!LC)return;const W=g.clientWidth,H=g.clientHeight;if(!W||(geo&&geo.W===W&&geo.H===H&&geo.lc===LC))return;
+  const l=W<520?52:66,r=16,t=14,b=30,n=LC.s[0].v.length-1;
+  const all=LC.s.flatMap(s=>s.v).concat(LC.target&&isFinite(LC.target)?[LC.target]:[]).filter(isFinite),mxv=Math.max(...all,1);
+  const mag=Math.pow(10,Math.floor(Math.log10(mxv))),step=[.1,.2,.25,.5,1,2,2.5,5].map(m=>m*mag).find(st=>mxv/st<=5)||mag,top=Math.ceil(mxv/step)*step;
+  const X=i=>l+(W-l-r)*i/Math.max(n,1),Y=v=>t+(H-t-b)*(1-Math.max(0,v)/top);
+  geo={l,r,W,H,t,b,n,X,Y,lc:LC};
+  let ax='';for(let v=0;v<=top+1e-9;v+=step)ax+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${l-8}" y="${Y(v)+4}" text-anchor="end">${money(v,1)}</text>`;
+  const ev=n<=10?1:n<=30?5:10;let xt='';for(let i=0;i<=n;i+=ev)if(!(W<520&&(i/ev)%2&&i!==n))xt+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${i===0?'Now':'Yr '+i}</text>`;
+  const pts=a=>a.map((v,i)=>`${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' L');
+  const marks=LC.s.map(s=>s.area?`<path d="M${X(0)},${Y(0)} L${pts(s.v)} L${X(s.v.length-1)},${Y(0)}Z" fill="${s.c}"/>`:`<path d="M${pts(s.v)}" fill="none" stroke="${s.c}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`).join('');
+  const tg=LC.target&&isFinite(LC.target)?`<line x1="${l}" x2="${W-r}" y1="${Y(LC.target)}" y2="${Y(LC.target)}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="6 5"/><text x="${l+8}" y="${Y(LC.target)-8}" style="fill:var(--ink);font-weight:600">${LC.tl} ${money(LC.target,1)}</text>`:'';
+  g.innerHTML=ax+marks+tg+xt+`<line id="hx" x1="0" x2="0" y1="${t}" y2="${H-b}" stroke="var(--ink)" stroke-width="1" opacity="0"/>`;
 }
-const rob=new ResizeObserver(()=>drawC());
+function hover(e){
+  if(!LC||!geo)return;const rc=e.currentTarget.getBoundingClientRect(),x=e.clientX-rc.left;
+  const i=Math.max(0,Math.min(geo.n,Math.round((x-geo.l)/(geo.W-geo.l-geo.r)*geo.n))),px=geo.X(i);
+  const h=$('#hx');h.setAttribute('x1',px);h.setAttribute('x2',px);h.setAttribute('opacity',.4);
+  const tip=$('#tip');tip.innerHTML=`<b>${i===0?'Now':'Year '+i}</b>`+LC.s.map(s=>s.v[i]!==undefined?`${s.n}: ${money(s.v[i])}`:'').filter(Boolean).join('<br>');
+  tip.style.display='block';const w=tip.offsetWidth;tip.style.transform=`translate(${Math.min(Math.max(px-w/2,0),geo.W-w)}px,${Math.max(geo.Y(Math.max(...LC.s.map(s=>s.v[i]??0)))-tip.offsetHeight-12,0)}px)`;
+}
+const rob=new ResizeObserver(()=>draw());
+
 
 main.addEventListener('submit',e=>{const f=e.target.closest('.sub');if(!f)return;e.preventDefault();f.nextElementSibling.textContent="Thanks for your interest. The Vane isn't live yet, so we can't take sign-ups just now. Check back soon."});
 /* search */
@@ -437,12 +559,12 @@ addEventListener('scroll',()=>{const a=$('#art');if(!a){bar.style.width=0;return
 
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));rob.disconnect();
-  if(!h)home();else if(catOf(h))category(h);else if(h==='tools')tools();else if(h==='about')about();else if(h==='contact')contact();else if(h==='all')archive();
+  if(!h)home();else if(catOf(h))category(h);else if(h==='tools'||h.startsWith('tool-'))tools(h.slice(5));else if(h==='about')about();else if(h==='contact')contact();else if(h==='all')archive();
   else if(h==='newsletter'){home();requestAnimationFrame(()=>$('#nl').scrollIntoView())}
   else{const a=A.find(x=>x.id===h);a?article(a):home()}
   if(h!=='newsletter')scrollTo(0,0);
   const art=A.find(x=>x.id===h);
-  document.querySelectorAll('#topics a').forEach(e=>e.classList.toggle('on',e.dataset.r===(art?art.cat:h)));
+  document.querySelectorAll('#topics a').forEach(e=>e.classList.toggle('on',e.dataset.r===(art?art.cat:h.startsWith('tool-')?'tools':h)));
   document.title=art?art.title+' | Veleta Finance':catOf(h)?catOf(h).name+' | Veleta Finance':h==='contact'?'Contact | Veleta Finance':h==='about'?'About | Veleta Finance':'Veleta Finance';
 }
 addEventListener('hashchange',route);route();

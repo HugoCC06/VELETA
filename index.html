@@ -7,7 +7,7 @@
 <meta name="description" content="Investing, stocks, ETFs, dividends, venture capital, startups, personal finance and finance careers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE  a serious weekly finance paper, written by one student investor
    IDEA   the veleta (weathervane) on a city rooftop: reading which way the wind blows in markets
@@ -312,56 +312,59 @@ button,input,select{font:inherit;color:inherit}
 .nextl a:hover b{color:var(--red)}
 .kind{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--pale);white-space:nowrap}
 @media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
-/* careers: board */
-.bhead{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
-.bstat{display:flex;gap:10px;flex-wrap:wrap}
-.bstat div{background:var(--bg);border-radius:16px;padding:12px 16px;min-width:8.5em}
-.bstat b{display:block;font:700 28px/1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
-.bstat span{font-size:13px;color:var(--soft)}
-.bar2{position:sticky;top:106px;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.bar2 .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:12px}
-.seg{display:inline-flex;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:3px}
-.seg button{border:0;background:none;border-radius:999px;min-height:34px;padding:0 14px;font-size:14px;font-weight:600;color:var(--soft);cursor:pointer}
-.seg button.on{background:var(--ink);color:var(--bg)}
-.chipf{border:1px solid var(--rule);background:var(--bg);border-radius:999px;min-height:36px;padding:0 13px;font-size:13px;font-weight:600;color:var(--soft);cursor:pointer}
-.chipf.on{border-color:var(--ink);color:var(--ink);background:var(--panel)}
-.bsearch{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:0 14px;min-height:38px;margin-left:auto;background:var(--bg)}
-.bsearch input{border:0;background:none;outline:none;font-size:14px;width:11em}
-.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:22px 56px;align-items:start}
-.colm{background:var(--panel);border:1px solid var(--rule);border-radius:22px;padding:12px;display:flex;flex-direction:column;max-height:calc(100vh - 190px);min-height:240px}
-.colh{display:flex;align-items:center;gap:10px;padding:6px 8px 12px}
-.colh h2{font:700 15px/1 Inter,sans-serif;letter-spacing:0}
-.colh .n{margin-left:auto;font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
-.colh small{display:block;font-size:12px;color:var(--soft);font-weight:500;margin-top:3px}
-.dot{width:10px;height:10px;border-radius:50%;flex:none}
-.soon .dot{background:var(--slate)}.open .dot{background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}.closed .dot{background:var(--soft)}
-.cards{display:grid;gap:10px;overflow-y:auto;padding:2px;scrollbar-width:thin}
-.card{background:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:14px 15px 12px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(0,0,0,.35);border-color:color-mix(in srgb,var(--ink) 30%,var(--rule))}
-.open .card{border-left:4px solid var(--red)}
-.soon .card{border-left:4px solid var(--slate)}
-.closed .card{opacity:.78}
-.ctop{display:flex;gap:11px;align-items:flex-start}
-.ini{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;font:700 13px/1 Inter,sans-serif;color:#fff}
-.ctop h3{font:600 18px/1.2 "Source Serif 4",Georgia,serif;margin:0}
-.ctop p{margin:3px 0 0;font-size:13px;color:var(--soft);line-height:1.35}
-.chips{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0 0}
-.chips span{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;background:var(--panel);color:var(--soft)}
-.chips .fy{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
-.when{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:11px;padding-top:10px;border-top:1px dashed var(--rule)}
-.when b{font-size:15px;font-variant-numeric:tabular-nums}
-.when i{font-style:normal;font-size:12.5px;color:var(--soft);text-align:right}
-.open .when i.hot{color:var(--red);font-weight:700}
-.est{font-size:11.5px;color:var(--soft);margin-top:4px}
-.cf{display:flex;gap:6px;align-items:center;margin-top:10px}
-.cf select{flex:1;min-width:0;font-size:12.5px;font-weight:600;border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:5px 9px;cursor:pointer}
-.cf select.set{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cf a,.cf button{flex:none;font-size:12.5px;font-weight:600;text-decoration:none;border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:5px 10px;cursor:pointer;white-space:nowrap}
-.cf a:hover,.cf button:hover{border-color:var(--ink)}
-.empty{font-size:14px;color:var(--soft);padding:18px 10px;text-align:center}
+/* careers: board, styled as a departures board */
+.dep{--bd:#0c1216;--bl:#1d2a31;--amber:#ffb627;--dim:#6f8591;--txt:#e8eef1;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+.dhead{padding-block:clamp(36px,5vw,60px) 22px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.dhead h1{font-size:clamp(40px,5.5vw,68px)}
+.dhead p{margin:10px 0 0;color:var(--soft);font:400 18px/1.5 "Source Serif 4",Georgia,serif;max-width:46ch}
+.dctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dctl select,.dctl input{font:500 14px Inter,sans-serif;border:1px solid var(--rule);background:var(--bg);border-radius:10px;padding:0 12px;height:40px;outline:none}
+.dctl input{width:12em}
+.dctl select:focus,.dctl input:focus{border-color:var(--ink)}
+.dctl .tg{display:inline-flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden;height:40px}
+.dctl .tg button{border:0;background:var(--bg);font:600 13px Inter,sans-serif;padding:0 14px;cursor:pointer;color:var(--soft)}
+.dctl .tg button+button{border-left:1px solid var(--rule)}
+.dctl .tg button.on{background:var(--ink);color:var(--bg)}
+.board{background:var(--bd);color:var(--txt);border-radius:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);margin-bottom:18px}
+.colm{display:flex;flex-direction:column;min-width:0;border-left:1px solid var(--bl)}
+.colm:first-child{border-left:0}
+.colh{display:flex;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--bl);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.colh b{color:var(--txt);font-weight:600}
+.colh .n{margin-left:auto;color:var(--amber);font-weight:600}
+.lamp{width:8px;height:8px;border-radius:50%}
+.soon .lamp{background:var(--amber)}
+.open .lamp{background:#3ddc84;box-shadow:0 0 10px #3ddc84;animation:blink 2.4s ease-in-out infinite}
+.closed .lamp{background:#46565e}
+@keyframes blink{50%{opacity:.35}}
+.rows{list-style:none;margin:0;padding:0;overflow-y:auto;max-height:min(70vh,760px);scrollbar-width:thin;scrollbar-color:#2a3a42 transparent}
+.r{border-bottom:1px solid var(--bl)}
+.rh{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 18px;cursor:pointer}
+.rh:hover{background:#121b20}
+.rh:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+.d{font-size:15px;font-weight:600;color:var(--amber);letter-spacing:.02em;line-height:1.15;white-space:nowrap}
+.d small{display:block;font-size:10.5px;font-weight:500;color:var(--dim);letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.open .d{color:#3ddc84}
+.closed .d{color:var(--dim)}
+.nm{min-width:0}
+.nm b{display:block;font:600 16px/1.2 Inter,sans-serif;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nm i{display:block;font-style:normal;font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.closed .nm b{color:#9fb0b8}
+.k{font-size:10.5px;letter-spacing:.1em;color:var(--dim);border:1px solid var(--bl);border-radius:5px;padding:2px 6px}
+.r.t .nm b::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-left:8px;vertical-align:2px}
+.rx{padding:2px 18px 16px calc(4.6em + 32px);font-size:12.5px;color:var(--dim)}
+.rx p{margin:0 0 10px;line-height:1.5}
+.rx .acts{display:flex;gap:8px;flex-wrap:wrap}
+.rx select,.rx a,.rx button{font:600 12.5px Inter,sans-serif;height:32px;border-radius:8px;border:1px solid #2c3d45;background:#121b20;color:var(--txt);padding:0 11px;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.rx a{background:var(--amber);border-color:var(--amber);color:#111}
+.rx a:hover{filter:brightness(1.08)}
+.rx button:hover,.rx select:hover{border-color:var(--dim)}
+.empty{font-size:13px;color:var(--soft);padding:22px 18px;text-align:center}
+.board .empty{color:var(--dim)}
 .mtabs{display:none}
-.src{font-size:13px;color:var(--soft);margin:0 0 40px}
-@media(max-width:900px){.bar2{position:static}.bar2 .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar2 .wrap>*{flex:none}.bsearch{min-width:13em}.bstat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.bstat div{min-width:0;padding:10px 12px}.bstat b{font-size:24px}.mtabs button{white-space:nowrap;padding:0 6px;font-size:12.5px;flex:1}.mtabs{width:100%}.board{grid-template-columns:1fr}.colm{max-height:none}.board .colm{display:none}.board[data-show=soon] .soon,.board[data-show=open] .open,.board[data-show=closed] .closed{display:flex}.mtabs{display:flex;margin-top:18px}.colh{display:none}.bar2{top:100px}}
+.src{font-size:13px;color:var(--soft);margin:0 0 48px;max-width:80ch}
+@media(max-width:900px){.board{grid-template-columns:1fr}.board .colm{display:none}.board[data-show=soon] .soon,.board[data-show=open] .open,.board[data-show=closed] .closed{display:flex}.board .colm{border-left:0}.board .colh{display:none}.rows{max-height:none}
+ .mtabs{display:flex;background:var(--bd);border-radius:14px;padding:4px;margin-bottom:8px}.mtabs button{flex:1;border:0;background:none;color:#8ea2ac;font:600 12.5px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;height:38px;border-radius:10px;cursor:pointer}.mtabs button.on{background:#1d2a31;color:#ffb627}
+ .dctl{width:100%}.dctl input{flex:1;width:auto;min-width:8em}.rx{padding-left:18px}}
 /* careers: outreach */
 .otop{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px 64px;align-items:start}
 .oform{background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:22px;position:sticky;top:120px}
@@ -686,59 +689,47 @@ function phase(x){
 let my={};try{my=JSON.parse(localStorage.getItem('veleta-board')||'{}')}catch(e){}
 const saveMy=()=>{try{localStorage.setItem('veleta-board',JSON.stringify(my))}catch(e){}};
 const ST=['Applied','Online test','Interview','Assessment centre','Offer','Rejected','Not for me'];
-let bf={kind:'all',sec:[],q:'',mine:false,show:'open'};
-const ini=f=>{const w=f.replace(/&|\.|,/g,' ').split(/\s+/).filter(w=>w&&/^[A-Z0-9]/.test(w));if(w.length>1)return w[0][0]+w[1][0];const o=w[0]||f;return /^[A-Z0-9-]+$/.test(o)?o.replace(/-/g,'').slice(0,2):o[0]};
-function card(x,ph){
-  let when='';
-  if(ph.col==='soon'){const n=days(ph.d);when=`<div class="when"><b>${ph.est?'Likely opens':'Opens'} ${sd(ph.d)}</b><i>${n<=1?(n===1?'tomorrow':'today'):'in '+n+' days'}</i></div>${ph.est?`<div class="est">${ph.rolled?'Estimated from last year’s opening date':'Estimate based on last year'}</div>`:''}`}
-  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);when=`<div class="when"><b>Closes ${sd(ph.d)}</b><i class="${n<=7?'hot':''}">${n===0?'last day':n+(n===1?' day':' days')+' left'}</i></div>`}else when=`<div class="when"><b>Open since ${sd(pd(x.o))}</b><i>Rolling, apply early</i></div>`}
-  else when=`<div class="when"><b>${ph.d?'Closed '+sd(ph.d):'Likely closed'}</b><i>Next round ~${ph.next.toLocaleDateString('en-GB',{month:'short',year:'numeric'})}</i></div>`;
-  const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`;
-  const s=my[x.id]||'';
-  return `<article class="card"><div class="ctop"><span class="ini" style="background:${SCOL[x.s]}">${esc(ini(x.f))}</span><div><h3>${esc(x.f)}</h3><p>${esc(x.n)}</p></div></div>
-  <div class="chips"><span>${x.p==='summer'?'Summer internship':'Spring week'}</span><span>${SEC[x.s]}</span>${x.y?'<span class="fy">First years</span>':''}</div>${when}
-  <div class="cf"><select data-id="${x.id}" class="${s?'set':''}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><button type="button" data-add="${esc(x.f)}" title="Add to outreach tracker">+ Outreach</button></div></article>`;
+let bf={kind:'all',sec:'',q:'',show:'open',open:''};
+const MON=d=>d.toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpperCase();
+function rowHtml(x,ph){
+  let d,sub,line;
+  if(ph.col==='soon'){const n=days(ph.d);d=(ph.est?'~':'')+MON(ph.d);sub=n<=0?'today':n===1?'tomorrow':'in '+n+'d';line=ph.est?`Likely opens ${sd(ph.d,1)}. This is an estimate based on last year’s date.`:`Opens ${sd(ph.d,1)}.`}
+  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'last day':'closes · '+n+'d';line=`Open now. Closes ${sd(ph.d,1)}.`}else{d='OPEN';sub='rolling';line=`Opened ${sd(pd(x.o),1)}. No deadline published and places can fill early, so apply soon.`}}
+  else{d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase().replace(' ','·');sub='next round';line=`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Last opened ${sd(pd(x.o),1)}, so the next round should open around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`}
+  const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`,s=my[x.id]||'',op=bf.open===x.id;
+  return `<li class="r${s?' t':''}"><button class="rh" type="button" data-r="${x.id}" aria-expanded="${op}"><span class="d">${d}<small>${sub}</small></span><span class="nm"><b>${esc(x.f)}</b><i>${esc(x.n)}</i></span><span class="k">${x.p==='summer'?'SUMMER':'SPRING'}</span></button>
+  <div class="rx"${op?'':' hidden'}><p>${line} ${SEC[x.s]}${x.y?' · first years can apply':''}.</p><div class="acts"><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><select data-id="${x.id}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><button type="button" data-add="${esc(x.f)}">Add to outreach</button></div></div></li>`;
 }
 function boardData(){return IN.map(x=>({x,ph:phase(x)}))}
 function board(){
-  const all=boardData(),cnt=k=>all.filter(r=>r.ph.col===k).length,mine=Object.keys(my).filter(k=>my[k]).length;
-  main.innerHTML=`<section class="chead"><div class="wrap bhead"><div><span class="ctag">Careers</span><h1>Internship board</h1><p>UK summer internships and spring weeks in finance, sorted by what opens next, what’s open now and what has closed.</p></div>
-  <div class="bstat"><div><b>${cnt('soon')}</b><span>Opening soon</span></div><div><b>${cnt('open')}</b><span>Open now</span></div><div><b>${mine}</b><span>You’re tracking</span></div></div></div></section>
-  <div class="bar2"><div class="wrap">
-   <div class="seg" id="bkind"><button data-k="all">All</button><button data-k="summer">Summer internships</button><button data-k="spring">Spring weeks</button></div>
-   ${Object.keys(SEC).map(k=>`<button class="chipf" data-s="${k}">${SEC[k]}</button>`).join('')}
-   <button class="chipf" id="bmine">Only mine</button>
-   <label class="bsearch"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="vh">Search firms</span><input id="bq" type="search" placeholder="Search firms" value="${esc(bf.q)}"></label>
-  </div></div>
-  <div class="wrap"><div class="seg mtabs" id="btabs"><button data-c="soon">Opening soon</button><button data-c="open">Open</button><button data-c="closed">Closed</button></div>
+  main.innerHTML=`<div class="dep"><div class="wrap dhead"><div><h1>Internship board</h1><p>UK finance summer internships and spring weeks. Tap any line for the link.</p></div>
+  <div class="dctl"><div class="tg" id="bkind"><button data-k="all">All</button><button data-k="summer">Summer</button><button data-k="spring">Spring weeks</button></div>
+   <select id="bsec" aria-label="Sector"><option value="">All sectors</option>${Object.keys(SEC).map(k=>`<option value="${k}">${SEC[k]}</option>`).join('')}<option value="mine">My list</option></select>
+   <input id="bq" type="search" placeholder="Search a firm" aria-label="Search a firm" value="${esc(bf.q)}"></div></div>
+  <div class="wrap"><div class="mtabs" id="btabs"><button data-c="soon">Soon</button><button data-c="open">Open</button><button data-c="closed">Closed</button></div>
   <div class="board" id="board"></div>
-  <p class="src">Opening dates come from Trackr’s public 2027 timelines (<a href="${window.VELETA_SOURCE}" target="_blank" rel="noopener">the-trackr.com</a>) and firms’ own careers pages, checked ${sd(pd(window.VELETA_CHECKED),1)}. Future dates are estimates based on last year, and rolling programmes can fill up before any deadline, so always confirm on the firm’s site. Your statuses are saved in this browser only.</p></div>`;
-  const sync=()=>{
-    document.querySelectorAll('#bkind button').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));
-    document.querySelectorAll('.chipf[data-s]').forEach(b=>b.classList.toggle('on',bf.sec.includes(b.dataset.s)));
-    $('#bmine').classList.toggle('on',bf.mine);
-    document.querySelectorAll('#btabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.show));
-    drawBoard();
-  };
+  <p class="src">Dates from Trackr’s public 2027 timelines (<a href="${window.VELETA_SOURCE}" target="_blank" rel="noopener">the-trackr.com</a>) and firms’ careers pages, checked ${sd(pd(window.VELETA_CHECKED),1)}. A ~ means the date is an estimate from last year. Always confirm on the firm’s site. Your statuses stay in this browser.</p></div></div>`;
+  $('#bsec').value=bf.sec;
+  const sync=()=>{document.querySelectorAll('#bkind button').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));document.querySelectorAll('#btabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.show));drawBoard()};
   $('#bkind').onclick=e=>{const b=e.target.closest('button');if(b){bf.kind=b.dataset.k;sync()}};
-  document.querySelectorAll('.chipf[data-s]').forEach(b=>b.onclick=()=>{const s=b.dataset.s;bf.sec=bf.sec.includes(s)?bf.sec.filter(x=>x!==s):bf.sec.concat(s);sync()});
-  $('#bmine').onclick=()=>{bf.mine=!bf.mine;sync()};
+  $('#bsec').onchange=e=>{bf.sec=e.target.value;drawBoard()};
   $('#btabs').onclick=e=>{const b=e.target.closest('button');if(b){bf.show=b.dataset.c;sync()}};
   $('#bq').oninput=e=>{bf.q=e.target.value;drawBoard()};
-  $('#board').addEventListener('change',e=>{const s=e.target.closest('select[data-id]');if(!s)return;my[s.dataset.id]=s.value;if(!s.value)delete my[s.dataset.id];saveMy();s.classList.toggle('set',!!s.value);$('.bstat div:last-child b').textContent=Object.keys(my).length});
-  $('#board').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;try{sessionStorage.setItem('veleta-prefill',b.dataset.add)}catch(err){}location.hash='outreach'});
+  const bd=$('#board');
+  bd.addEventListener('click',e=>{const h=e.target.closest('.rh');if(h){const li=h.parentElement,x=li.querySelector('.rx'),op=x.hidden;bd.querySelectorAll('.rx').forEach(r=>{r.hidden=true;r.previousElementSibling.setAttribute('aria-expanded','false')});x.hidden=!op;h.setAttribute('aria-expanded',op);bf.open=op?h.dataset.r:'';return}
+    const a=e.target.closest('[data-add]');if(a){try{sessionStorage.setItem('veleta-prefill',a.dataset.add)}catch(err){}location.hash='outreach'}});
+  bd.addEventListener('change',e=>{const s=e.target.closest('select[data-id]');if(!s)return;if(s.value)my[s.dataset.id]=s.value;else delete my[s.dataset.id];saveMy();s.closest('.r').classList.toggle('t',!!s.value)});
   sync();
 }
 function drawBoard(){
   const q=bf.q.trim().toLowerCase();
-  const rows=boardData().filter(({x})=>(bf.kind==='all'||x.p===bf.kind)&&(!bf.sec.length||bf.sec.includes(x.s))&&(!bf.mine||my[x.id])&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
-  const COLS=[['soon','Opening soon','Next 4 months, soonest first'],['open','Open','Closing soonest first'],['closed','Closed','Back next cycle']];
+  const rows=boardData().filter(({x})=>(bf.kind==='all'||x.p===bf.kind)&&(!bf.sec||(bf.sec==='mine'?my[x.id]:x.s===bf.sec))&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
+  const COLS=[['soon','Opening soon'],['open','Open now'],['closed','Closed']];
   const sorters={soon:(a,b)=>a.ph.d-b.ph.d,open:(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o),closed:(a,b)=>a.ph.next-b.ph.next};
-  $('#board').dataset.show=bf.show;
-  $('#board').innerHTML=COLS.map(([k,name,sub])=>{const l=rows.filter(r=>r.ph.col===k).sort(sorters[k]);
-    return `<section class="colm ${k}" aria-label="${name}"><div class="colh"><span class="dot"></span><div><h2>${name}</h2><small>${sub}</small></div><span class="n">${l.length}</span></div>
-    <div class="cards">${l.map(r=>card(r.x,r.ph)).join('')||'<p class="empty">Nothing here with these filters.</p>'}</div></section>`}).join('');
-  document.querySelectorAll('#btabs button').forEach(b=>{const n=rows.filter(r=>r.ph.col===b.dataset.c).length;b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+` (${n})`});
+  const bd=$('#board');bd.dataset.show=bf.show;
+  bd.innerHTML=COLS.map(([k,name])=>{const l=rows.filter(r=>r.ph.col===k).sort(sorters[k]);
+    return `<section class="colm ${k}" aria-label="${name}"><div class="colh"><span class="lamp"></span><b>${name}</b><span class="n">${String(l.length).padStart(2,'0')}</span></div><ul class="rows">${l.map(r=>rowHtml(r.x,r.ph)).join('')||'<li class="empty">Nothing here</li>'}</ul></section>`}).join('');
+  document.querySelectorAll('#btabs button').forEach(b=>{const n=rows.filter(r=>r.ph.col===b.dataset.c).length;b.textContent=({soon:'Soon',open:'Open',closed:'Closed'})[b.dataset.c]+' '+n});
 }
 function nextOpenings(n){return boardData().filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,n)}
 const nextList=l=>`<div class="nextl">${l.map(({x,ph})=>`<a href="#internships"><span class="dt">${sd(ph.d)}<small>${ph.est?'likely':'confirmed'}</small></span><div><b>${esc(x.f)}</b><span>${esc(x.n)}</span></div><span class="kind">${x.p==='summer'?'Summer':'Spring week'}</span></a>`).join('')||'<p class="empty">Nothing scheduled in the next four months.</p>'}</div>`;

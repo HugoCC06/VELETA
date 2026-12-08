@@ -30,7 +30,7 @@ const U={
  'Perella Weinberg':'https://pwpartners.com/careers/intern-graduate-recruitment/'
 };
 const out=[];
-function R(f,n,s,p,o,c,e,y,u){out.push({id:(f+'-'+n).toLowerCase().replace(/[^a-z0-9]+/g,'-'),f,n,s,p,o,c:c||'',e:e||0,y:y||0,u:u||U[f]||''})}
+function R(f,n,s,p,o,c,e,y,u){out.push({id:(f+'-'+n).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''),f,n,s,p,o,c:c||'',e:e||0,y:y||0,u:u||U[f]||''})}
 
 /* ---------- Summer internships 2027 (applications opened in 2026) ---------- */
 R('Citadel','2027 Associate Intern','HF','summer','2026-05-21');

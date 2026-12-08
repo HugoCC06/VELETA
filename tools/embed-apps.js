@@ -15,6 +15,7 @@ function embed(src, dest, name, title, desc) {
   const head = `<link rel="canonical" href="https://veletafinance.com/${dest}/"><meta property="og:site_name" content="Veleta Finance"><meta property="og:url" content="https://veletafinance.com/${dest}/"><meta property="og:image" content="https://veletafinance.com/assets/og.png">`;
   if (!/rel="canonical"/.test(h)) h = h.replace(/<\/head>/i, head + '</head>');
   if (!/name="description"/.test(h)) h = h.replace(/<\/head>/i, `<meta name="description" content="${desc}"></head>`);
+  if (!/cloudflareinsights/.test(h)) h = h.replace(/<\/head>/i, `<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script></head>`);
   fs.writeFileSync(p, h);
   console.log(`Embedded ${name} at /${dest}/`);
 }

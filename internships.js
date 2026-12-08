@@ -1,9 +1,9 @@
 /* Veleta Careers: UK summer internships and spring weeks.
-   Opening dates come from Trackr's public 2027 timelines (the-trackr.com), checked on VELETA_CHECKED.
+   Opening dates come from Trackr's public 2027 timelines (the-trackr.com) and Gradcracker listings, checked on VELETA_CHECKED.
    Each row: R(firm, programme, sector, kind, opens, closes, estimate, firstYears, link)
    sector: IB investment banking, AM asset management, HF hedge funds, PC private capital, MT markets & trading
    kind:   'summer' or 'spring'
-   opens/closes: 'YYYY-MM-DD' ('' if no closing date was published)
+   opens/closes: 'YYYY-MM-DD' ('' if no closing date was published, 'ongoing' if the firm says applications stay open)
    estimate: 1 when the opening date is a forecast from last year's date
    firstYears: 1 when first-year students can apply to a summer internship
    link: the firm's careers page ('' to fall back to a search link)
@@ -40,7 +40,7 @@ R('Citadel Securities','Trading & Quant Internship 2027','MT','summer','2026-05-
 R('D.E. Shaw','Trader/Analyst Intern, London','HF','summer','2026-06-01');
 R('GIC','Internship Programme 2027','AM','summer','2026-06-11','',0,1);
 R('Blackstone','2027 Summer Analyst','PC','summer','2026-06-15');
-R('BlackRock','2027 Summer Internship Program, EMEA','AM','summer','2026-06-30');
+R('BlackRock','2027 Summer Internship Program, EMEA','AM','summer','2026-06-30','2026-09-30');
 R('Virtu Financial','Summer Internship 2027','MT','summer','2026-07-01');
 R('DRW','Summer Internship 2027','MT','summer','2026-07-13');
 R('Jump Trading','Summer Internship 2027','MT','summer','2026-07-13');
@@ -49,7 +49,7 @@ R('G-Research','Summer Internship 2027','MT','summer','2026-07-23');
 R('Millennium','Summer Internship 2027','HF','summer','2026-07-31');
 R('IMC Trading','Summer Internship 2027','MT','summer','2026-07-31');
 R('Jane Street','Summer Internship 2027','MT','summer','2026-08-03');
-R('Bank of America','Summer Internship 2027','IB','summer','2026-08-03');
+R('Bank of America','Global Corporate & Investment Banking Summer 2027 Analyst','IB','summer','2026-08-03','',0,0,'https://www.gradcracker.com/hub/236/bank-of-america/work-placement-internship/82276/global-corporate-and-investment-banking-summer-2027-analyst');
 R('Hudson River Trading','Summer Internship 2027','MT','summer','2026-08-04');
 R('Qatalyst Partners','2027 M&A Advisory Summer Internship','IB','summer','2026-08-05');
 R('SMBC','Summer Internship 2027','IB','summer','2026-08-07');
@@ -60,7 +60,7 @@ R('Standard Chartered','Internship Programme UK 2027','IB','summer','2026-08-17'
 R('BNP Paribas','2027 Summer Internship Programme','IB','summer','2026-08-18');
 R('Rothschild & Co','2027 Summer Internship','IB','summer','2026-08-19');
 R('Ares Management','Summer Internship 2027','PC','summer','2026-08-19');
-R('Barclays','Summer Internship Programme 2027','IB','summer','2026-08-20');
+R('Barclays','Banking Summer Internship Programme 2027','IB','summer','2026-08-20','2026-09-25',0,0,'https://www.gradcracker.com/hub/180/barclays/work-placement-internship/83461/banking-summer-internship-programme-2027');
 R('Optiver','Summer Internship 2027','MT','summer','2026-08-20');
 R('Perella Weinberg','Summer Internship 2027','IB','summer','2026-08-21');
 R('Santander CIB','Summer Internship Program 2027','IB','summer','2026-08-23','',1);
@@ -95,7 +95,7 @@ R('MUFG','2027 Summer Analyst Programme','IB','summer','2026-09-09');
 R('Lazard','2027 Summer Internship','IB','summer','2026-09-09');
 R('Lincoln International','UK Summer Internship Programme 2027','IB','summer','2026-09-09','2026-10-09');
 R('General Atlantic','2027 Summer Analyst','PC','summer','2026-09-10','',1);
-R('BNY','Summer Internship 2027','AM','summer','2026-09-15');
+R('BNY','2027 Summer Internship Program, Investments','AM','summer','2026-09-15','ongoing',0,0,'https://www.gradcracker.com/hub/1489/bny/work-placement-internship/83479/2027-bny-summer-internship-program-investments');
 R('CIBC','Summer Internship 2027','IB','summer','2026-09-21');
 R('Moelis & Company','Summer Analyst 2027','IB','summer','2026-09-23');
 R('Brevan Howard','Summer Internship 2027','HF','summer','2026-09-24');
@@ -139,7 +139,7 @@ R('Aquatic Capital Management','Quantitative Researcher Intern (Summer 2028)','H
 R('Capula Investment Management','2028 Trading and Research Summer Internship','HF','summer','2027-04-30','',1,1);
 
 /* ---------- Spring weeks 2027 ---------- */
-R('BlackRock','2027 Spring Insight Event, EMEA','AM','spring','2026-06-30');
+R('BlackRock','2027 Spring Insight Event, EMEA','AM','spring','2026-06-30','2026-12-04');
 R('Jefferies','2027 Spring Week Programme','IB','spring','2026-08-31');
 R('Nomura','Women’s Immersion Programme','IB','spring','2026-08-31');
 R('G-Research','Spring into Quant Finance 2027','MT','spring','2026-09-01');

@@ -678,8 +678,9 @@ const days=d=>Math.round((d-today())/DAY);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* which column is a programme in today? */
 function phase(x){
-  const t=today(),o=pd(x.o),c=x.c?pd(x.c):null;
+  const t=today(),o=pd(x.o),c=x.c&&x.c!=='ongoing'?pd(x.c):null;
   if(o>t)return{col:'soon',d:o,est:x.e};
+  if(x.c==='ongoing'&&(t-o)/DAY<300)return{col:'open',d:null,ongoing:1};
   if(c&&c>=t)return{col:'open',d:c};
   if(!c&&(t-o)/DAY<=70)return{col:'open',d:null};
   const n=new Date(o);do n.setFullYear(n.getFullYear()+1);while(n<=t);
@@ -694,7 +695,7 @@ const MON=d=>d.toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpper
 function rowHtml(x,ph){
   let d,sub,line;
   if(ph.col==='soon'){const n=days(ph.d);d=(ph.est?'~':'')+MON(ph.d);sub=n<=0?'today':n===1?'tomorrow':'in '+n+'d';line=ph.est?`Likely opens ${sd(ph.d,1)}. This is an estimate based on last year’s date.`:`Opens ${sd(ph.d,1)}.`}
-  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'last day':'closes · '+n+'d';line=`Open now. Closes ${sd(ph.d,1)}.`}else{d='OPEN';sub='rolling';line=`Opened ${sd(pd(x.o),1)}. No deadline published and places can fill early, so apply soon.`}}
+  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'last day':'closes · '+n+'d';line=`Open now. Closes ${sd(ph.d,1)}.`}else{d='OPEN';sub=ph.ongoing?'ongoing':'rolling';line=ph.ongoing?`Opened ${sd(pd(x.o),1)}. Applications are listed as ongoing, but places can fill at any time.`:`Opened ${sd(pd(x.o),1)}. No deadline published and places can fill early, so apply soon.`}}
   else{d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase().replace(' ','·');sub='next round';line=`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Last opened ${sd(pd(x.o),1)}, so the next round should open around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`}
   const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`,s=my[x.id]||'',op=bf.open===x.id;
   return `<li class="r${s?' t':''}"><button class="rh" type="button" data-r="${x.id}" aria-expanded="${op}"><span class="d">${d}<small>${sub}</small></span><span class="nm"><b>${esc(x.f)}</b><i>${esc(x.n)}</i></span><span class="k">${x.p==='summer'?'SUMMER':'SPRING'}</span></button>
@@ -708,7 +709,7 @@ function board(){
    <input id="bq" type="search" placeholder="Search a firm" aria-label="Search a firm" value="${esc(bf.q)}"></div></div>
   <div class="wrap"><div class="mtabs" id="btabs"><button data-c="soon">Soon</button><button data-c="open">Open</button><button data-c="closed">Closed</button></div>
   <div class="board" id="board"></div>
-  <p class="src">Dates from Trackr’s public 2027 timelines (<a href="${window.VELETA_SOURCE}" target="_blank" rel="noopener">the-trackr.com</a>) and firms’ careers pages, checked ${sd(pd(window.VELETA_CHECKED),1)}. A ~ means the date is an estimate from last year. Always confirm on the firm’s site. Your statuses stay in this browser.</p></div></div>`;
+</div></div>`;
   $('#bsec').value=bf.sec;
   const sync=()=>{document.querySelectorAll('#bkind button').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));document.querySelectorAll('#btabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.show));drawBoard()};
   $('#bkind').onclick=e=>{const b=e.target.closest('button');if(b){bf.kind=b.dataset.k;sync()}};

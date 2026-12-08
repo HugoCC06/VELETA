@@ -48,13 +48,18 @@ button,input,select{font:inherit;color:inherit}
 .topics a:hover{color:var(--ink);background:var(--panel)}
 .topics a.on{color:var(--bg);background:var(--ink)}
 #bar{position:absolute;left:0;bottom:-1px;height:3px;background:var(--red);width:0}
-@media(max-width:600px){.mlinks .hide{display:none}.kbd{display:none}.logo{font-size:20px}}
+.sect{display:flex;gap:4px;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:4px}
+.sect a{text-decoration:none;font-weight:600;font-size:14px;padding:0 16px;min-height:34px;display:inline-flex;align-items:center;border-radius:999px;color:var(--soft)}
+.sect a:hover{color:var(--ink)}
+.sect a.on{background:var(--ink);color:var(--bg)}
+.topics .lbl{flex:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);padding:6px 8px 6px 0;align-self:center}
+@media(max-width:600px){.mlinks .hide{display:none}.kbd{display:none}.logo{font-size:20px}.logo em{display:none}.sect a{padding:0 12px}#openFind{padding:0 12px;font-size:0;gap:0}#openFind svg{width:18px;height:18px}}
 </style>
 <header class="mast">
   <div class="wrap mrow">
     <a class="logo" href="#" aria-label="Veleta Finance home"><span class="tab"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22V6M5 9h14M14 9l5-3M5 9l3 3"/><circle cx="12" cy="4" r="1.6" fill="#fff" stroke="none"/></svg></span>Veleta<em>&nbsp;Finance</em></a>
+    <nav class="sect" aria-label="Sections"><a href="#invest" id="s-invest">Invest</a><a href="#careers" id="s-careers">Careers</a></nav>
     <nav class="mlinks">
-      <a class="pill hide" href="#tools">Tools</a>
       <a class="pill hide" href="#about">About</a>
       <a class="pill hide" href="#contact">Contact</a>
       <button class="pill" id="openFind" aria-label="Search articles"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Search <span class="kbd">/</span></button>
@@ -115,8 +120,8 @@ button,input,select{font:inherit;color:inherit}
   <div class="wrap">
     <div class="fgrid">
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
-      <div><h4>Markets</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#research">Research</a></div>
-      <div><h4>Private markets</h4><a href="#vc">Venture capital</a><a href="#startups">Startups</a><a href="#personal-finance">Personal finance</a><a href="#careers">Careers</a></div>
+      <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a></div>
+      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="#careers-reading">Career articles</a></div>
       <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
     <div class="fine"><span>© <span id="yr"></span> Veleta Finance. Content is for education only and is not investment advice.</span><span>Past performance does not guarantee future results.</span></div>
@@ -285,7 +290,103 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:820px){.about{grid-template-columns:1fr}}
 </style>
 
+<style>
+/* careers: hub */
+.ctag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:32px 8px}
+.door{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:26px 28px;transition:transform .15s,border-color .15s}
+.door:hover{transform:translateY(-2px);border-color:var(--ink)}
+.door h2{font-size:32px}
+.door p{margin:0;color:var(--soft);max-width:44ch}
+.door .go{margin-top:auto;font-weight:600;font-size:14px;color:var(--red)}
+.dstats{display:flex;gap:22px;flex-wrap:wrap;margin:6px 0}
+.dstats b{display:block;font:700 30px/1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
+.dstats span{font-size:13px;color:var(--soft)}
+.nextl{display:grid;gap:0}
+.nextl a{display:grid;grid-template-columns:5.4em minmax(0,1fr) auto;gap:14px;align-items:center;text-decoration:none;padding:13px 0;border-top:1px solid var(--rule)}
+.nextl a:first-child{border-top:0}
+.nextl .dt{font:700 15px/1.1 Inter,sans-serif;color:var(--red);font-variant-numeric:tabular-nums}
+.nextl .dt small{display:block;font-weight:500;color:var(--soft);font-size:12px;margin-top:3px}
+.nextl b{display:block;font:600 18px/1.25 "Source Serif 4",Georgia,serif}
+.nextl span{font-size:14px;color:var(--soft)}
+.nextl a:hover b{color:var(--red)}
+.kind{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--pale);white-space:nowrap}
+@media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
+/* careers: board */
+.bhead{display:flex;justify-content:space-between;gap:24px;align-items:end;flex-wrap:wrap}
+.bstat{display:flex;gap:10px;flex-wrap:wrap}
+.bstat div{background:var(--bg);border-radius:16px;padding:12px 16px;min-width:8.5em}
+.bstat b{display:block;font:700 28px/1 "Source Serif 4",Georgia,serif;font-variant-numeric:tabular-nums}
+.bstat span{font-size:13px;color:var(--soft)}
+.bar2{position:sticky;top:106px;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.bar2 .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.seg{display:inline-flex;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;border-radius:999px;min-height:34px;padding:0 14px;font-size:14px;font-weight:600;color:var(--soft);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.chipf{border:1px solid var(--rule);background:var(--bg);border-radius:999px;min-height:36px;padding:0 13px;font-size:13px;font-weight:600;color:var(--soft);cursor:pointer}
+.chipf.on{border-color:var(--ink);color:var(--ink);background:var(--panel)}
+.bsearch{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);border-radius:999px;padding:0 14px;min-height:38px;margin-left:auto;background:var(--bg)}
+.bsearch input{border:0;background:none;outline:none;font-size:14px;width:11em}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:22px 56px;align-items:start}
+.colm{background:var(--panel);border:1px solid var(--rule);border-radius:22px;padding:12px;display:flex;flex-direction:column;max-height:calc(100vh - 190px);min-height:240px}
+.colh{display:flex;align-items:center;gap:10px;padding:6px 8px 12px}
+.colh h2{font:700 15px/1 Inter,sans-serif;letter-spacing:0}
+.colh .n{margin-left:auto;font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:2px 10px;font-variant-numeric:tabular-nums}
+.colh small{display:block;font-size:12px;color:var(--soft);font-weight:500;margin-top:3px}
+.dot{width:10px;height:10px;border-radius:50%;flex:none}
+.soon .dot{background:var(--slate)}.open .dot{background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}.closed .dot{background:var(--soft)}
+.cards{display:grid;gap:10px;overflow-y:auto;padding:2px;scrollbar-width:thin}
+.card{background:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:14px 15px 12px;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(0,0,0,.35);border-color:color-mix(in srgb,var(--ink) 30%,var(--rule))}
+.open .card{border-left:4px solid var(--red)}
+.soon .card{border-left:4px solid var(--slate)}
+.closed .card{opacity:.78}
+.ctop{display:flex;gap:11px;align-items:flex-start}
+.ini{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;font:700 13px/1 Inter,sans-serif;color:#fff}
+.ctop h3{font:600 18px/1.2 "Source Serif 4",Georgia,serif;margin:0}
+.ctop p{margin:3px 0 0;font-size:13px;color:var(--soft);line-height:1.35}
+.chips{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0 0}
+.chips span{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;background:var(--panel);color:var(--soft)}
+.chips .fy{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.when{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:11px;padding-top:10px;border-top:1px dashed var(--rule)}
+.when b{font-size:15px;font-variant-numeric:tabular-nums}
+.when i{font-style:normal;font-size:12.5px;color:var(--soft);text-align:right}
+.open .when i.hot{color:var(--red);font-weight:700}
+.est{font-size:11.5px;color:var(--soft);margin-top:4px}
+.cf{display:flex;gap:6px;align-items:center;margin-top:10px}
+.cf select{flex:1;min-width:0;font-size:12.5px;font-weight:600;border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:5px 9px;cursor:pointer}
+.cf select.set{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cf a,.cf button{flex:none;font-size:12.5px;font-weight:600;text-decoration:none;border:1px solid var(--rule);background:var(--bg);border-radius:999px;padding:5px 10px;cursor:pointer;white-space:nowrap}
+.cf a:hover,.cf button:hover{border-color:var(--ink)}
+.empty{font-size:14px;color:var(--soft);padding:18px 10px;text-align:center}
+.mtabs{display:none}
+.src{font-size:13px;color:var(--soft);margin:0 0 40px}
+@media(max-width:900px){.bar2{position:static}.bar2 .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bar2 .wrap>*{flex:none}.bsearch{min-width:13em}.bstat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.bstat div{min-width:0;padding:10px 12px}.bstat b{font-size:24px}.mtabs button{white-space:nowrap;padding:0 6px;font-size:12.5px;flex:1}.mtabs{width:100%}.board{grid-template-columns:1fr}.colm{max-height:none}.board .colm{display:none}.board[data-show=soon] .soon,.board[data-show=open] .open,.board[data-show=closed] .closed{display:flex}.mtabs{display:flex;margin-top:18px}.colh{display:none}.bar2{top:100px}}
+/* careers: outreach */
+.otop{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px 64px;align-items:start}
+.oform{background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:22px;position:sticky;top:120px}
+.oform h2{font-size:26px;margin-bottom:12px}
+.oform .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.olist{display:grid;gap:10px}
+.oh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.orow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;background:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.orow.due{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
+.orow h3{font:600 19px/1.2 "Source Serif 4",Georgia,serif;margin:0}
+.orow p{margin:3px 0 0;font-size:14px;color:var(--soft)}
+.orow .nt{grid-column:1/-1;font-size:14px;background:var(--panel);border-radius:10px;padding:8px 12px;margin:0;color:var(--ink)}
+.orow .meta2{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--soft)}
+.orow .meta2 .fu{font-weight:700;color:var(--ink)}
+.orow.due .meta2 .fu{color:var(--red)}
+.oact{display:flex;gap:6px;align-items:start}
+.oact select,.oact button{font-size:12.5px;font-weight:600;border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:5px 10px;cursor:pointer}
+.oact button:hover{border-color:var(--ink)}
+.fld textarea{border:0;background:transparent;font-size:16px;padding:10px 0;width:100%;outline:none;resize:vertical;font-family:inherit}
+.toast{font-size:14px;min-height:1.5em;color:var(--soft)}
+.toast button{border:0;background:none;color:var(--red);font-weight:700;cursor:pointer;text-decoration:underline}
+@media(max-width:860px){.otop{grid-template-columns:1fr}.oform{position:static}}
+</style>
 <script src="articles.js"></script>
+<script src="internships.js"></script>
 <script>
 {
 const C=[
@@ -310,7 +411,16 @@ const fd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toL
 const row=a=>`<a class="row" href="#${a.id}"><span class="t">${catOf(a.cat).name}</span><h3>${a.title}</h3><p>${a.dek}</p></a>`;
 const meta=a=>`<div class="meta"><span>By <b>Veleta Research</b></span><span>${fd(a.date)}</span><span>${a.mins} min read</span></div>`;
 $('#yr').textContent=new Date().getFullYear();
-$('#topics').innerHTML=[{id:'',name:'Latest'}].concat(C,[{id:'tools',name:'Tools'},{id:'newsletter',name:'Newsletter'}]).map(c=>`<a href="#${c.id}" data-r="${c.id}">${c.name}</a>`).join('');
+/* sections: Invest and Careers */
+const INV=[['invest','Overview']].concat(C.filter(c=>c.id!=='careers').map(c=>[c.id,c.name]),[['tools','Calculators']]);
+const CAR=[['careers','Overview'],['internships','Internship board'],['outreach','Outreach tracker'],['careers-reading','Career articles']];
+const CARR=CAR.map(x=>x[0]);
+function sectionOf(h,art){if(art)return art.cat==='careers'?'careers':'invest';if(CARR.includes(h))return 'careers';if(h==='invest'||h==='tools'||h.startsWith('tool-')||catOf(h))return 'invest';return ''}
+function topicRow(sec,cur){
+  const L=a=>a.map(([id,n])=>`<a href="#${id}" class="${id===cur?'on':''}">${n}</a>`).join('');
+  $('#topics').innerHTML=sec==='careers'?L(CAR):sec==='invest'?L(INV):`<a href="#" class="${cur===''?'on':''}">Latest</a><span class="lbl">Invest</span>${L(INV.slice(1))}<span class="lbl">Careers</span>${L(CAR.slice(1))}`;
+  ['invest','careers'].forEach(s=>$('#s-'+s).classList.toggle('on',s===sec));
+}
 
 const code={investing:'INV',stocks:'STK',research:'RSCH',etfs:'ETF',dividends:'DIV',vc:'VC',startups:'SEED','personal-finance':'PF',careers:'JOBS'};
 const tp=A.slice(0,14).map(a=>`<a href="#${a.id}"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
@@ -350,6 +460,7 @@ function home(){
   main.innerHTML=`<section class="hero">${scene()}<div class="hname"><h1>Veleta Finance</h1><p>Which way the wind is blowing in markets, companies and finance careers.</p></div></section>
   <div class="wrap lead"><article><a class="tag" href="#${lead.cat}">${catOf(lead.cat).name}</a><h2><a href="#${lead.id}">${lead.title}</a></h2><p class="dek">${lead.dek}</p>${meta(lead)}</article>
   <div class="latest"><h3 class="sec">Latest</h3>${rest.slice(0,4).map(row).join('')}</div></div>
+  <div style="background:var(--panel)"><div class="wrap topsec" style="border:0"><div><span class="ctag">Careers</span><h2>Opening next</h2><p>UK summer internships and spring weeks about to open applications.</p><a class="pill solid" href="#internships" style="margin-top:20px">Open the internship board</a></div>${nextList(nextOpenings(4))}</div></div>
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
   <div class="tlist">${C.map(c=>{const l=A.filter(a=>a.cat===c.id);return `<a href="#${c.id}"><strong>${c.name}<span>${l.length}</span></strong><small>${l[0]?l[0].title:c.d}</small></a>`}).join('')}</div></div>
   <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Recent articles from every desk. The full archive is one click away.</p></div><div class="cgrid" style="padding:0">${rest.slice(4,12).map(row).join('')}</div><a class="pill solid" href="#all" style="margin-top:20px">See all ${A.length} articles</a></div></div>
@@ -543,6 +654,155 @@ function hover(e){
 const rob=new ResizeObserver(()=>draw());
 
 
+/* ---------- Invest hub ---------- */
+function investHub(){
+  const IC=C.filter(c=>c.id!=='careers'),L=A.filter(a=>a.cat!=='careers');
+  main.innerHTML=`<section class="chead"><div class="wrap"><span class="ctag">Invest</span><h1>Invest</h1><p>Markets, companies, funds and the long game, with calculators to run the numbers yourself.</p></div></section>
+  <div class="wrap topsec"><div><h2>${IC.length} desks</h2><p>Every investing article sits in one of these topics.</p></div>
+  <div class="tlist">${IC.map(c=>{const l=A.filter(a=>a.cat===c.id);return `<a href="#${c.id}"><strong>${c.name}<span>${l.length}</span></strong><small>${l[0]?l[0].title:c.d}</small></a>`}).join('')}</div></div>
+  <div class="wrap topsec" style="border:0"><div><h2>Latest in Invest</h2><p>The newest pieces from every investing desk.</p><a class="pill solid" href="#tools" style="margin-top:20px">Open the calculators</a></div><div class="cgrid" style="padding:0">${L.slice(0,8).map(row).join('')}</div></div>${newsBand()}`;
+}
+
+/* ---------- Careers: internship board ---------- */
+const IN=window.VELETA_INTERNSHIPS||[];
+const SEC={IB:'Investment banking',AM:'Asset management',HF:'Hedge funds',PC:'Private capital',MT:'Markets & trading'};
+const SCOL={IB:'#2e6f8e',AM:'#3f7d5c',HF:'#7a4fa0',PC:'#b2672a',MT:'#c23b55'};
+const DAY=864e5;
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const sd=(d,y)=>d.toLocaleDateString('en-GB',y?{day:'numeric',month:'short',year:'numeric'}:{day:'numeric',month:'short'});
+const days=d=>Math.round((d-today())/DAY);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* which column is a programme in today? */
+function phase(x){
+  const t=today(),o=pd(x.o),c=x.c?pd(x.c):null;
+  if(o>t)return{col:'soon',d:o,est:x.e};
+  if(c&&c>=t)return{col:'open',d:c};
+  if(!c&&(t-o)/DAY<=70)return{col:'open',d:null};
+  const n=new Date(o);do n.setFullYear(n.getFullYear()+1);while(n<=t);
+  if((n-t)/DAY<=120)return{col:'soon',d:n,est:1,rolled:1};
+  return{col:'closed',d:c,next:n};
+}
+let my={};try{my=JSON.parse(localStorage.getItem('veleta-board')||'{}')}catch(e){}
+const saveMy=()=>{try{localStorage.setItem('veleta-board',JSON.stringify(my))}catch(e){}};
+const ST=['Applied','Online test','Interview','Assessment centre','Offer','Rejected','Not for me'];
+let bf={kind:'all',sec:[],q:'',mine:false,show:'open'};
+const ini=f=>{const w=f.replace(/&|\.|,/g,' ').split(/\s+/).filter(w=>w&&/^[A-Z0-9]/.test(w));if(w.length>1)return w[0][0]+w[1][0];const o=w[0]||f;return /^[A-Z0-9-]+$/.test(o)?o.replace(/-/g,'').slice(0,2):o[0]};
+function card(x,ph){
+  let when='';
+  if(ph.col==='soon'){const n=days(ph.d);when=`<div class="when"><b>${ph.est?'Likely opens':'Opens'} ${sd(ph.d)}</b><i>${n<=1?(n===1?'tomorrow':'today'):'in '+n+' days'}</i></div>${ph.est?`<div class="est">${ph.rolled?'Estimated from last year’s opening date':'Estimate based on last year'}</div>`:''}`}
+  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);when=`<div class="when"><b>Closes ${sd(ph.d)}</b><i class="${n<=7?'hot':''}">${n===0?'last day':n+(n===1?' day':' days')+' left'}</i></div>`}else when=`<div class="when"><b>Open since ${sd(pd(x.o))}</b><i>Rolling, apply early</i></div>`}
+  else when=`<div class="when"><b>${ph.d?'Closed '+sd(ph.d):'Likely closed'}</b><i>Next round ~${ph.next.toLocaleDateString('en-GB',{month:'short',year:'numeric'})}</i></div>`;
+  const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`;
+  const s=my[x.id]||'';
+  return `<article class="card"><div class="ctop"><span class="ini" style="background:${SCOL[x.s]}">${esc(ini(x.f))}</span><div><h3>${esc(x.f)}</h3><p>${esc(x.n)}</p></div></div>
+  <div class="chips"><span>${x.p==='summer'?'Summer internship':'Spring week'}</span><span>${SEC[x.s]}</span>${x.y?'<span class="fy">First years</span>':''}</div>${when}
+  <div class="cf"><select data-id="${x.id}" class="${s?'set':''}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><button type="button" data-add="${esc(x.f)}" title="Add to outreach tracker">+ Outreach</button></div></article>`;
+}
+function boardData(){return IN.map(x=>({x,ph:phase(x)}))}
+function board(){
+  const all=boardData(),cnt=k=>all.filter(r=>r.ph.col===k).length,mine=Object.keys(my).filter(k=>my[k]).length;
+  main.innerHTML=`<section class="chead"><div class="wrap bhead"><div><span class="ctag">Careers</span><h1>Internship board</h1><p>UK summer internships and spring weeks in finance, sorted by what opens next, what’s open now and what has closed.</p></div>
+  <div class="bstat"><div><b>${cnt('soon')}</b><span>Opening soon</span></div><div><b>${cnt('open')}</b><span>Open now</span></div><div><b>${mine}</b><span>You’re tracking</span></div></div></div></section>
+  <div class="bar2"><div class="wrap">
+   <div class="seg" id="bkind"><button data-k="all">All</button><button data-k="summer">Summer internships</button><button data-k="spring">Spring weeks</button></div>
+   ${Object.keys(SEC).map(k=>`<button class="chipf" data-s="${k}">${SEC[k]}</button>`).join('')}
+   <button class="chipf" id="bmine">Only mine</button>
+   <label class="bsearch"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span class="vh">Search firms</span><input id="bq" type="search" placeholder="Search firms" value="${esc(bf.q)}"></label>
+  </div></div>
+  <div class="wrap"><div class="seg mtabs" id="btabs"><button data-c="soon">Opening soon</button><button data-c="open">Open</button><button data-c="closed">Closed</button></div>
+  <div class="board" id="board"></div>
+  <p class="src">Opening dates come from Trackr’s public 2027 timelines (<a href="${window.VELETA_SOURCE}" target="_blank" rel="noopener">the-trackr.com</a>) and firms’ own careers pages, checked ${sd(pd(window.VELETA_CHECKED),1)}. Future dates are estimates based on last year, and rolling programmes can fill up before any deadline, so always confirm on the firm’s site. Your statuses are saved in this browser only.</p></div>`;
+  const sync=()=>{
+    document.querySelectorAll('#bkind button').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));
+    document.querySelectorAll('.chipf[data-s]').forEach(b=>b.classList.toggle('on',bf.sec.includes(b.dataset.s)));
+    $('#bmine').classList.toggle('on',bf.mine);
+    document.querySelectorAll('#btabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.show));
+    drawBoard();
+  };
+  $('#bkind').onclick=e=>{const b=e.target.closest('button');if(b){bf.kind=b.dataset.k;sync()}};
+  document.querySelectorAll('.chipf[data-s]').forEach(b=>b.onclick=()=>{const s=b.dataset.s;bf.sec=bf.sec.includes(s)?bf.sec.filter(x=>x!==s):bf.sec.concat(s);sync()});
+  $('#bmine').onclick=()=>{bf.mine=!bf.mine;sync()};
+  $('#btabs').onclick=e=>{const b=e.target.closest('button');if(b){bf.show=b.dataset.c;sync()}};
+  $('#bq').oninput=e=>{bf.q=e.target.value;drawBoard()};
+  $('#board').addEventListener('change',e=>{const s=e.target.closest('select[data-id]');if(!s)return;my[s.dataset.id]=s.value;if(!s.value)delete my[s.dataset.id];saveMy();s.classList.toggle('set',!!s.value);$('.bstat div:last-child b').textContent=Object.keys(my).length});
+  $('#board').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;try{sessionStorage.setItem('veleta-prefill',b.dataset.add)}catch(err){}location.hash='outreach'});
+  sync();
+}
+function drawBoard(){
+  const q=bf.q.trim().toLowerCase();
+  const rows=boardData().filter(({x})=>(bf.kind==='all'||x.p===bf.kind)&&(!bf.sec.length||bf.sec.includes(x.s))&&(!bf.mine||my[x.id])&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
+  const COLS=[['soon','Opening soon','Next 4 months, soonest first'],['open','Open','Closing soonest first'],['closed','Closed','Back next cycle']];
+  const sorters={soon:(a,b)=>a.ph.d-b.ph.d,open:(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o),closed:(a,b)=>a.ph.next-b.ph.next};
+  $('#board').dataset.show=bf.show;
+  $('#board').innerHTML=COLS.map(([k,name,sub])=>{const l=rows.filter(r=>r.ph.col===k).sort(sorters[k]);
+    return `<section class="colm ${k}" aria-label="${name}"><div class="colh"><span class="dot"></span><div><h2>${name}</h2><small>${sub}</small></div><span class="n">${l.length}</span></div>
+    <div class="cards">${l.map(r=>card(r.x,r.ph)).join('')||'<p class="empty">Nothing here with these filters.</p>'}</div></section>`}).join('');
+  document.querySelectorAll('#btabs button').forEach(b=>{const n=rows.filter(r=>r.ph.col===b.dataset.c).length;b.textContent=b.textContent.replace(/ \(\d+\)$/,'')+` (${n})`});
+}
+function nextOpenings(n){return boardData().filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,n)}
+const nextList=l=>`<div class="nextl">${l.map(({x,ph})=>`<a href="#internships"><span class="dt">${sd(ph.d)}<small>${ph.est?'likely':'confirmed'}</small></span><div><b>${esc(x.f)}</b><span>${esc(x.n)}</span></div><span class="kind">${x.p==='summer'?'Summer':'Spring week'}</span></a>`).join('')||'<p class="empty">Nothing scheduled in the next four months.</p>'}</div>`;
+
+/* ---------- Careers: outreach tracker ---------- */
+let OR=[];try{OR=JSON.parse(localStorage.getItem('veleta-outreach')||'[]')}catch(e){}
+const saveOR=()=>{try{localStorage.setItem('veleta-outreach',JSON.stringify(OR))}catch(e){}};
+const OST=['Sent','Replied','Call booked','Call done','Referred','No reply'];
+const OCH=['Email','LinkedIn','Event','Coffee chat','Referral','Other'];
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const isDue=o=>o.fu&&!['Call done','Referred'].includes(o.st)&&pd(o.fu)<=today();
+let lastDel=null;
+function outreach(){
+  let pre='';try{pre=sessionStorage.getItem('veleta-prefill')||'';sessionStorage.removeItem('veleta-prefill')}catch(e){}
+  const firms=[...new Set(IN.map(x=>x.f))].sort();
+  main.innerHTML=`<section class="chead"><div class="wrap bhead"><div><span class="ctag">Careers</span><h1>Outreach tracker</h1><p>Log every cold email, LinkedIn message and coffee chat, and never miss a follow-up.</p></div><div class="bstat" id="ostat"></div></div></section>
+  <div class="wrap otop">
+   <form class="oform" id="oform" novalidate><h2>Add someone</h2>
+    <div class="fld"><label for="o-firm">Firm</label><div class="in"><input id="o-firm" list="o-firms" required value="${esc(pre)}" placeholder="e.g. Lazard"></div></div><datalist id="o-firms">${firms.map(f=>`<option value="${esc(f)}">`).join('')}</datalist>
+    <div class="two"><div class="fld"><label for="o-name">Person</label><div class="in"><input id="o-name" placeholder="Name"></div></div><div class="fld"><label for="o-role">Role</label><div class="in"><input id="o-role" placeholder="e.g. Analyst"></div></div></div>
+    <div class="two"><div class="fld"><label for="o-ch">How</label><div class="in"><select id="o-ch">${OCH.map(c=>`<option>${c}</option>`).join('')}</select></div></div><div class="fld"><label for="o-st">Status</label><div class="in"><select id="o-st">${OST.map(c=>`<option>${c}</option>`).join('')}</select></div></div></div>
+    <div class="two"><div class="fld"><label for="o-date">Contacted</label><div class="in"><input id="o-date" type="date" value="${iso(today())}"></div></div><div class="fld"><label for="o-fu">Follow up</label><div class="in"><input id="o-fu" type="date" value="${iso(plus(today(),7))}"></div></div></div>
+    <div class="fld"><label for="o-notes">Notes</label><div class="in"><textarea id="o-notes" rows="3" placeholder="What you talked about, who referred you…"></textarea></div></div>
+    <button class="pill solid" type="submit">Add to tracker</button><p class="cnote" role="status" aria-live="polite"></p></form>
+   <div><div class="oh"><h3 class="sec" style="margin:0">Your outreach</h3><div style="display:flex;gap:8px"><button class="pill" id="ocsv" type="button">Export CSV</button></div></div><p class="toast" role="status" aria-live="polite" id="otoast"></p><div class="olist" id="olist"></div>
+   <p class="src" style="margin-top:20px">Everything here is saved in this browser only. Nothing is sent anywhere. Export a CSV to keep a copy.</p></div>
+  </div>`;
+  if(pre)$('#o-name').focus();
+  $('#oform').addEventListener('submit',e=>{e.preventDefault();const firm=$('#o-firm').value.trim();if(!firm){$('#oform .cnote').textContent='Add the firm name first.';$('#o-firm').focus();return}
+    OR.unshift({id:Date.now().toString(36),firm,name:$('#o-name').value.trim(),role:$('#o-role').value.trim(),ch:$('#o-ch').value,st:$('#o-st').value,date:$('#o-date').value,fu:$('#o-fu').value,notes:$('#o-notes').value.trim()});
+    saveOR();$('#o-firm').defaultValue='';e.target.reset();$('#o-date').value=iso(today());$('#o-fu').value=iso(plus(today(),7));$('#oform .cnote').textContent=`Added ${firm}.`;drawOR()});
+  $('#olist').addEventListener('change',e=>{const s=e.target.closest('select[data-st]');if(!s)return;const o=OR.find(x=>x.id===s.dataset.st);o.st=s.value;saveOR();drawOR()});
+  $('#olist').addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const i=OR.findIndex(x=>x.id===b.dataset.id);if(i<0)return;
+    if(b.dataset.a==='fu'){OR[i].fu=iso(plus(today(),7));saveOR();drawOR();$('#otoast').textContent=`Next follow-up with ${OR[i].firm} set for ${sd(plus(today(),7))}.`}
+    else{lastDel={o:OR[i],i};OR.splice(i,1);saveOR();drawOR();$('#otoast').innerHTML=`Removed ${esc(lastDel.o.firm)}. <button type="button" id="oundo">Undo</button>`}});
+  $('#otoast').addEventListener('click',e=>{if(e.target.id!=='oundo'||!lastDel)return;OR.splice(lastDel.i,0,lastDel.o);lastDel=null;saveOR();drawOR();$('#otoast').textContent='Restored.'});
+  $('#ocsv').onclick=()=>{const cols=['firm','name','role','ch','st','date','fu','notes'],head=['Firm','Person','Role','Channel','Status','Contacted','Follow up','Notes'];
+    const q=v=>'"'+String(v||'').replace(/"/g,'""')+'"';const csv=[head.join(',')].concat(OR.map(o=>cols.map(c=>q(o[c])).join(','))).join('\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='veleta-outreach.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+  drawOR();
+}
+function drawOR(){
+  const due=OR.filter(isDue),replied=OR.filter(o=>!['Sent','No reply'].includes(o.st)).length;
+  $('#ostat').innerHTML=`<div><b>${OR.length}</b><span>People contacted</span></div><div><b>${OR.length?Math.round(replied/OR.length*100):0}%</b><span>Reply rate</span></div><div><b style="${due.length?'color:var(--red)':''}">${due.length}</b><span>Follow-ups due</span></div>`;
+  const l=OR.slice().sort((a,b)=>isDue(b)-isDue(a));
+  $('#olist').innerHTML=l.map(o=>{const d=isDue(o);return `<div class="orow${d?' due':''}"><div><h3>${esc(o.firm)}</h3><p>${[o.name,o.role].filter(Boolean).map(esc).join(', ')||'No contact name yet'}</p></div>
+   <div class="oact"><select data-st="${o.id}" aria-label="Status">${OST.map(s=>`<option${s===o.st?' selected':''}>${s}</option>`).join('')}</select>${d?`<button type="button" data-a="fu" data-id="${o.id}">Followed up</button>`:''}<button type="button" data-a="del" data-id="${o.id}" aria-label="Remove ${esc(o.firm)}">Remove</button></div>
+   <div class="meta2"><span>${esc(o.ch)}</span>${o.date?`<span>· contacted ${sd(pd(o.date))}</span>`:''}${o.fu&&!['Call done','Referred'].includes(o.st)?`<span class="fu">· ${d?'follow up now':'follow up '+sd(pd(o.fu))}</span>`:''}</div>${o.notes?`<p class="nt">${esc(o.notes)}</p>`:''}</div>`}).join('')||'<p class="empty" style="background:var(--panel);border-radius:16px">No one yet. Add the first person you’ve reached out to, or use “+ Outreach” on the internship board.</p>';
+}
+
+/* ---------- Careers hub ---------- */
+function careersHub(){
+  const all=boardData(),open=all.filter(r=>r.ph.col==='open').length,soon=all.filter(r=>r.ph.col==='soon').length,due=OR.filter(isDue).length;
+  const L=A.filter(a=>a.cat==='careers');
+  main.innerHTML=`<section class="chead"><div class="wrap"><span class="ctag">Careers</span><h1>Break into finance</h1><p>Know when UK internships and spring weeks open, keep track of who you’ve contacted, and read up before you apply.</p></div></section>
+  <div class="wrap"><div class="doors">
+   <a class="door" href="#internships"><h2>Internship board</h2><p>${IN.length} UK summer internships and spring weeks, sorted into opening soon, open and closed.</p><div class="dstats"><div><b>${open}</b><span>Open now</span></div><div><b>${soon}</b><span>Opening soon</span></div></div><span class="go">Open the board →</span></a>
+   <a class="door" href="#outreach"><h2>Outreach tracker</h2><p>Log cold emails, LinkedIn messages and coffee chats, with reminders when it’s time to follow up.</p><div class="dstats"><div><b>${OR.length}</b><span>People contacted</span></div><div><b>${due}</b><span>Follow-ups due</span></div></div><span class="go">Open the tracker →</span></a>
+  </div></div>
+  <div class="wrap topsec"><div><h2>Opening next</h2><p>The next programmes to open applications. Have your CV ready before the date.</p><a class="pill solid" href="#internships" style="margin-top:20px">See the full board</a></div>${nextList(nextOpenings(6))}</div>
+  <div class="wrap topsec" style="border:0"><div><h2>Career articles</h2><p>How the finance job market works and how to get hired.</p></div><div class="cgrid" style="padding:0">${L.slice(0,8).map(row).join('')||'<p>No articles yet.</p>'}</div></div>`;
+}
+
 main.addEventListener('submit',e=>{const f=e.target.closest('.sub');if(!f)return;e.preventDefault();f.nextElementSibling.textContent="Thanks for your interest. The Vane isn't live yet, so we can't take sign-ups just now. Check back soon."});
 /* search */
 const find=$('#find'),q=$('#q'),qr=$('#qr');
@@ -559,13 +819,16 @@ addEventListener('scroll',()=>{const a=$('#art');if(!a){bar.style.width=0;return
 
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));rob.disconnect();
-  if(!h)home();else if(catOf(h))category(h);else if(h==='tools'||h.startsWith('tool-'))tools(h.slice(5));else if(h==='about')about();else if(h==='contact')contact();else if(h==='all')archive();
-  else if(h==='newsletter'){home();requestAnimationFrame(()=>$('#nl').scrollIntoView())}
-  else{const a=A.find(x=>x.id===h);a?article(a):home()}
-  if(h!=='newsletter')scrollTo(0,0);
   const art=A.find(x=>x.id===h);
-  document.querySelectorAll('#topics a').forEach(e=>e.classList.toggle('on',e.dataset.r===(art?art.cat:h.startsWith('tool-')?'tools':h)));
-  document.title=art?art.title+' | Veleta Finance':catOf(h)?catOf(h).name+' | Veleta Finance':h==='contact'?'Contact | Veleta Finance':h==='about'?'About | Veleta Finance':'Veleta Finance';
+  const TT={invest:'Invest',careers:'Careers',internships:'Internship board',outreach:'Outreach tracker','careers-reading':'Career articles',tools:'Calculators',contact:'Contact',about:'About',all:'All articles'};
+  if(!h)home();else if(h==='invest')investHub();else if(h==='careers')careersHub();else if(h==='internships')board();else if(h==='outreach')outreach();else if(h==='careers-reading')category('careers');
+  else if(catOf(h))category(h);else if(h==='tools'||h.startsWith('tool-'))tools(h.slice(5));else if(h==='about')about();else if(h==='contact')contact();else if(h==='all')archive();
+  else if(h==='newsletter'){home();requestAnimationFrame(()=>$('#nl').scrollIntoView())}
+  else{art?article(art):home()}
+  if(h!=='newsletter')scrollTo(0,0);
+  const sec=sectionOf(h,art);
+  topicRow(sec,art?(art.cat==='careers'?'careers-reading':art.cat):h.startsWith('tool-')?'tools':h==='newsletter'?'':h);
+  document.title=art?art.title+' | Veleta Finance':TT[h]?TT[h]+' | Veleta Finance':catOf(h)?catOf(h).name+' | Veleta Finance':'Veleta Finance';
 }
 addEventListener('hashchange',route);route();
 }

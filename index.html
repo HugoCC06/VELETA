@@ -14,6 +14,7 @@
 <meta property="og:url" content="https://veletafinance.com/">
 <meta property="og:image" content="https://veletafinance.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Veleta Finance","url":"https://veletafinance.com/"},{"@type":"Organization","name":"Veleta Finance","url":"https://veletafinance.com/","logo":"https://veletafinance.com/assets/og.png"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -130,7 +131,7 @@ button,input,select{font:inherit;color:inherit}
     <div class="fgrid">
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
       <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a></div>
-      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="#careers-reading">Career articles</a></div>
+      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="#careers-reading">Career articles</a></div>
       <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
     <div class="fine"><span>© <span id="yr"></span> Veleta Finance. Content is for education only and is not investment advice.</span><span>Past performance does not guarantee future results.</span></div>
@@ -419,7 +420,7 @@ const $=s=>document.querySelector(s);
 const main=$('#main');
 const catOf=id=>C.find(c=>c.id===id);
 const fd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})};
-const row=a=>`<a class="row" href="#${a.id}"><span class="t">${catOf(a.cat).name}</span><h3>${a.title}</h3><p>${a.dek}</p></a>`;
+const row=a=>`<a class="row" href="/articles/${a.id}/"><span class="t">${catOf(a.cat).name}</span><h3>${a.title}</h3><p>${a.dek}</p></a>`;
 const meta=a=>`<div class="meta"><span>By <b>Veleta Research</b></span><span>${fd(a.date)}</span><span>${a.mins} min read</span></div>`;
 $('#yr').textContent=new Date().getFullYear();
 /* sections: Invest and Careers */
@@ -434,7 +435,7 @@ function topicRow(sec,cur){
 }
 
 const code={investing:'INV',stocks:'STK',research:'RSCH',etfs:'ETF',dividends:'DIV',vc:'VC',startups:'SEED','personal-finance':'PF',careers:'JOBS'};
-const tp=A.slice(0,14).map(a=>`<a href="#${a.id}"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
+const tp=A.slice(0,14).map(a=>`<a href="/articles/${a.id}/"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
 $('#tape').innerHTML=tp+tp;
 /* skyline scene: rooftops trace a rising price line */
 function scene(){
@@ -469,7 +470,7 @@ function scene(){
 function home(){
   const lead=A.find(a=>a.lead)||A[0],rest=A.filter(a=>a!==lead);
   main.innerHTML=`<section class="hero">${scene()}<div class="hname"><h1>Veleta Finance</h1><p>Which way the wind is blowing in markets, companies and finance careers.</p></div></section>
-  <div class="wrap lead"><article><a class="tag" href="#${lead.cat}">${catOf(lead.cat).name}</a><h2><a href="#${lead.id}">${lead.title}</a></h2><p class="dek">${lead.dek}</p>${meta(lead)}</article>
+  <div class="wrap lead"><article><a class="tag" href="#${lead.cat}">${catOf(lead.cat).name}</a><h2><a href="/articles/${lead.id}/">${lead.title}</a></h2><p class="dek">${lead.dek}</p>${meta(lead)}</article>
   <div class="latest"><h3 class="sec">Latest</h3>${rest.slice(0,4).map(row).join('')}</div></div>
   <div style="background:var(--panel)"><div class="wrap topsec" style="border:0"><div><span class="ctag">Careers</span><h2>Opening next</h2><p>UK summer internships and spring weeks about to open applications.</p><a class="pill solid" href="#internships" style="margin-top:20px">Open the internship board</a></div>${nextList(nextOpenings(4))}</div></div>
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
@@ -821,7 +822,7 @@ main.addEventListener('submit',e=>{const f=e.target.closest('.sub');if(!f)return
 const find=$('#find'),q=$('#q'),qr=$('#qr');
 function openFind(){find.hidden=false;q.value='';results();q.focus()}
 function results(){const t=q.value.trim().toLowerCase();const l=A.filter(a=>!t||(a.title+' '+a.dek+' '+catOf(a.cat).name+' '+a.body.replace(/<[^>]+>/g,' ')).toLowerCase().includes(t));
-  qr.innerHTML=l.length?l.map(a=>`<a href="#${a.id}"><b>${a.title}</b><span>${catOf(a.cat).name}, ${a.mins} min read</span></a>`).join(''):'<div class="none">No articles match that yet.</div>';}
+  qr.innerHTML=l.length?l.map(a=>`<a href="/articles/${a.id}/"><b>${a.title}</b><span>${catOf(a.cat).name}, ${a.mins} min read</span></a>`).join(''):'<div class="none">No articles match that yet.</div>';}
 $('#openFind').onclick=openFind;q.addEventListener('input',results);
 find.addEventListener('click',e=>{if(e.target===find||e.target.closest('#qr a'))find.hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&find.hidden&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openFind()}else if(e.key==='Escape')find.hidden=true});

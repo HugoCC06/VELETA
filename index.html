@@ -338,7 +338,7 @@ button,input,select{font:inherit;color:inherit}
 @keyframes blink{50%{opacity:.35}}
 .rows{list-style:none;margin:0;padding:0;overflow-y:auto;max-height:min(70vh,760px);scrollbar-width:thin;scrollbar-color:#2a3a42 transparent}
 .r{border-bottom:1px solid var(--bl)}
-.rh{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 18px;cursor:pointer}
+.rh{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 18px;cursor:pointer}
 .rh:hover{background:#121b20}
 .rh:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
 .d{font-size:15px;font-weight:600;color:var(--amber);letter-spacing:.02em;line-height:1.15;white-space:nowrap}
@@ -351,7 +351,7 @@ button,input,select{font:inherit;color:inherit}
 .closed .nm b{color:#9fb0b8}
 .k{font-size:10.5px;letter-spacing:.1em;color:var(--dim);border:1px solid var(--bl);border-radius:5px;padding:2px 6px}
 .r.t .nm b::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-left:8px;vertical-align:2px}
-.rx{padding:2px 18px 16px calc(4.6em + 32px);font-size:12.5px;color:var(--dim)}
+.rx{padding:2px 18px 16px calc(5.2em + 32px);font-size:12.5px;color:var(--dim)}
 .rx p{margin:0 0 10px;line-height:1.5}
 .rx .acts{display:flex;gap:8px;flex-wrap:wrap}
 .rx select,.rx a,.rx button{font:600 12.5px Inter,sans-serif;height:32px;border-radius:8px;border:1px solid #2c3d45;background:#121b20;color:var(--txt);padding:0 11px;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
@@ -362,31 +362,29 @@ button,input,select{font:inherit;color:inherit}
 .board .empty{color:var(--dim)}
 .mtabs{display:none}
 .src{font-size:13px;color:var(--soft);margin:0 0 48px;max-width:80ch}
-@media(max-width:900px){.board{grid-template-columns:1fr}.board .colm{display:none}.board[data-show=soon] .soon,.board[data-show=open] .open,.board[data-show=closed] .closed{display:flex}.board .colm{border-left:0}.board .colh{display:none}.rows{max-height:none}
+@media(max-width:900px){.board{grid-template-columns:1fr}.board .colm:not(.on){display:none}.board .colm{border-left:0}.board .colh{display:none}.rows{max-height:none}
  .mtabs{display:flex;background:var(--bd);border-radius:14px;padding:4px;margin-bottom:8px}.mtabs button{flex:1;border:0;background:none;color:#8ea2ac;font:600 12.5px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;height:38px;border-radius:10px;cursor:pointer}.mtabs button.on{background:#1d2a31;color:#ffb627}
  .dctl{width:100%}.dctl input{flex:1;width:auto;min-width:8em}.rx{padding-left:18px}}
-/* careers: outreach */
-.otop{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:32px 64px;align-items:start}
-.oform{background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:22px;position:sticky;top:120px}
-.oform h2{font-size:26px;margin-bottom:12px}
-.oform .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.olist{display:grid;gap:10px}
-.oh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:4px}
-.orow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;background:var(--bg);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
-.orow.due{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
-.orow h3{font:600 19px/1.2 "Source Serif 4",Georgia,serif;margin:0}
-.orow p{margin:3px 0 0;font-size:14px;color:var(--soft)}
-.orow .nt{grid-column:1/-1;font-size:14px;background:var(--panel);border-radius:10px;padding:8px 12px;margin:0;color:var(--ink)}
-.orow .meta2{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--soft)}
-.orow .meta2 .fu{font-weight:700;color:var(--ink)}
-.orow.due .meta2 .fu{color:var(--red)}
-.oact{display:flex;gap:6px;align-items:start}
-.oact select,.oact button{font-size:12.5px;font-weight:600;border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:5px 10px;cursor:pointer}
-.oact button:hover{border-color:var(--ink)}
-.fld textarea{border:0;background:transparent;font-size:16px;padding:10px 0;width:100%;outline:none;resize:vertical;font-family:inherit}
-.toast{font-size:14px;min-height:1.5em;color:var(--soft)}
-.toast button{border:0;background:none;color:var(--red);font-weight:700;cursor:pointer;text-decoration:underline}
-@media(max-width:860px){.otop{grid-template-columns:1fr}.oform{position:static}}
+/* careers: outreach, same board style */
+.due .lamp{background:#ff5b4f;box-shadow:0 0 10px #ff5b4f;animation:blink 1.6s ease-in-out infinite}
+.wait .lamp{background:var(--amber)}
+.talk .lamp{background:#3ddc84}
+.due .d{color:#ff6b5f}.talk .d{color:#3ddc84}
+.qadd{display:grid;grid-template-columns:1.3fr 1.1fr .9fr auto;gap:8px;background:var(--bd);border-radius:18px;padding:12px;margin-bottom:12px}
+.qadd input,.qadd select{font:500 14px Inter,sans-serif;height:44px;border-radius:10px;border:1px solid #2c3d45;background:#121b20;color:var(--txt);padding:0 12px;outline:none;min-width:0}
+.qadd input::placeholder{color:#6f8591}
+.qadd input:focus,.qadd select:focus{border-color:var(--amber)}
+.qadd button{height:44px;border:0;border-radius:10px;background:var(--amber);color:#111;font:700 13px "IBM Plex Mono",monospace;letter-spacing:.08em;padding:0 20px;cursor:pointer}
+.qadd button:hover{filter:brightness(1.08)}
+.rx textarea,.rx input[type=date]{font:500 13px Inter,sans-serif;border-radius:8px;border:1px solid #2c3d45;background:#121b20;color:var(--txt);padding:7px 10px;outline:none;color-scheme:dark}
+.rx textarea{width:100%;resize:vertical;margin-bottom:10px;min-height:60px}
+.rx label{display:inline-flex;align-items:center;gap:6px;font-size:12px}
+.rx .del{background:none;border-color:transparent;color:#8ea2ac}
+.rx .del:hover{color:#ff6b5f;border-color:transparent}
+.ofoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 48px;font-size:13px;color:var(--soft)}
+.ofoot button{border:0;background:none;font:600 13px Inter,sans-serif;color:var(--ink);text-decoration:underline;cursor:pointer;padding:0}
+.ofoot .toast button{color:var(--red)}
+@media(max-width:700px){.qadd{grid-template-columns:1fr 1fr}.qadd #o-firm{grid-column:1/-1}}
 </style>
 <script src="articles.js"></script>
 <script src="internships.js"></script>
@@ -729,7 +727,7 @@ function drawBoard(){
   const sorters={soon:(a,b)=>a.ph.d-b.ph.d,open:(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o),closed:(a,b)=>a.ph.next-b.ph.next};
   const bd=$('#board');bd.dataset.show=bf.show;
   bd.innerHTML=COLS.map(([k,name])=>{const l=rows.filter(r=>r.ph.col===k).sort(sorters[k]);
-    return `<section class="colm ${k}" aria-label="${name}"><div class="colh"><span class="lamp"></span><b>${name}</b><span class="n">${String(l.length).padStart(2,'0')}</span></div><ul class="rows">${l.map(r=>rowHtml(r.x,r.ph)).join('')||'<li class="empty">Nothing here</li>'}</ul></section>`}).join('');
+    return `<section class="colm ${k}${k===bf.show?' on':''}" aria-label="${name}"><div class="colh"><span class="lamp"></span><b>${name}</b><span class="n">${String(l.length).padStart(2,'0')}</span></div><ul class="rows">${l.map(r=>rowHtml(r.x,r.ph)).join('')||'<li class="empty">Nothing here</li>'}</ul></section>`}).join('');
   document.querySelectorAll('#btabs button').forEach(b=>{const n=rows.filter(r=>r.ph.col===b.dataset.c).length;b.textContent=({soon:'Soon',open:'Open',closed:'Closed'})[b.dataset.c]+' '+n});
 }
 function nextOpenings(n){return boardData().filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,n)}
@@ -743,43 +741,56 @@ const OCH=['Email','LinkedIn','Event','Coffee chat','Referral','Other'];
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const isDue=o=>o.fu&&!['Call done','Referred'].includes(o.st)&&pd(o.fu)<=today();
-let lastDel=null;
+let lastDel=null,of={show:'due',open:''};
+const ocol=o=>isDue(o)?'due':['Sent','No reply'].includes(o.st)?'wait':'talk';
+function orow(o){
+  const c=ocol(o);let d,sub;
+  if(c==='due'){d='DUE';sub=MON(pd(o.fu))}
+  else if(c==='wait'){if(o.st==='No reply'){d='—';sub='no reply'}else{d=o.fu?MON(pd(o.fu)):'—';sub='follow up'}}
+  else{d=({Replied:'REPLY','Call booked':'CALL','Call done':'DONE',Referred:'REF'})[o.st]||'REPLY';sub=o.date?MON(pd(o.date)):''}
+  const op=of.open===o.id;
+  return `<li class="r"><button class="rh" type="button" data-r="${o.id}" aria-expanded="${op}"><span class="d">${d}<small>${sub}</small></span><span class="nm"><b>${esc(o.firm)}</b><i>${[o.name,o.role].filter(Boolean).map(esc).join(' · ')||'No contact name'}${o.date?' · contacted '+sd(pd(o.date)):''}</i></span><span class="k">${esc(o.ch).toUpperCase()}</span></button>
+  <div class="rx"${op?'':' hidden'}><textarea data-f="notes" data-id="${o.id}" placeholder="Notes: what you talked about, who referred you…">${esc(o.notes||'')}</textarea>
+  <div class="acts"><select data-f="st" data-id="${o.id}" aria-label="Status">${OST.map(s=>`<option${s===o.st?' selected':''}>${s}</option>`).join('')}</select>
+  <label>Follow up <input type="date" data-f="fu" data-id="${o.id}" value="${o.fu||''}"></label>
+  ${c==='due'?`<button type="button" data-a="fu" data-id="${o.id}">Done, remind me in a week</button>`:''}<button type="button" class="del" data-a="del" data-id="${o.id}">Remove</button></div></div></li>`;
+}
 function outreach(){
   let pre='';try{pre=sessionStorage.getItem('veleta-prefill')||'';sessionStorage.removeItem('veleta-prefill')}catch(e){}
   const firms=[...new Set(IN.map(x=>x.f))].sort();
-  main.innerHTML=`<section class="chead"><div class="wrap bhead"><div><span class="ctag">Careers</span><h1>Outreach tracker</h1><p>Log every cold email, LinkedIn message and coffee chat, and never miss a follow-up.</p></div><div class="bstat" id="ostat"></div></div></section>
-  <div class="wrap otop">
-   <form class="oform" id="oform" novalidate><h2>Add someone</h2>
-    <div class="fld"><label for="o-firm">Firm</label><div class="in"><input id="o-firm" list="o-firms" required value="${esc(pre)}" placeholder="e.g. Lazard"></div></div><datalist id="o-firms">${firms.map(f=>`<option value="${esc(f)}">`).join('')}</datalist>
-    <div class="two"><div class="fld"><label for="o-name">Person</label><div class="in"><input id="o-name" placeholder="Name"></div></div><div class="fld"><label for="o-role">Role</label><div class="in"><input id="o-role" placeholder="e.g. Analyst"></div></div></div>
-    <div class="two"><div class="fld"><label for="o-ch">How</label><div class="in"><select id="o-ch">${OCH.map(c=>`<option>${c}</option>`).join('')}</select></div></div><div class="fld"><label for="o-st">Status</label><div class="in"><select id="o-st">${OST.map(c=>`<option>${c}</option>`).join('')}</select></div></div></div>
-    <div class="two"><div class="fld"><label for="o-date">Contacted</label><div class="in"><input id="o-date" type="date" value="${iso(today())}"></div></div><div class="fld"><label for="o-fu">Follow up</label><div class="in"><input id="o-fu" type="date" value="${iso(plus(today(),7))}"></div></div></div>
-    <div class="fld"><label for="o-notes">Notes</label><div class="in"><textarea id="o-notes" rows="3" placeholder="What you talked about, who referred you…"></textarea></div></div>
-    <button class="pill solid" type="submit">Add to tracker</button><p class="cnote" role="status" aria-live="polite"></p></form>
-   <div><div class="oh"><h3 class="sec" style="margin:0">Your outreach</h3><div style="display:flex;gap:8px"><button class="pill" id="ocsv" type="button">Export CSV</button></div></div><p class="toast" role="status" aria-live="polite" id="otoast"></p><div class="olist" id="olist"></div>
-   <p class="src" style="margin-top:20px">Everything here is saved in this browser only. Nothing is sent anywhere. Export a CSV to keep a copy.</p></div>
-  </div>`;
+  main.innerHTML=`<div class="dep"><div class="wrap dhead"><div><h1>Outreach tracker</h1><p>Everyone you’ve emailed or messaged, and who needs a follow-up. Tap a line to edit it.</p></div></div>
+  <div class="wrap"><form class="qadd" id="oform" novalidate autocomplete="off">
+   <input id="o-firm" list="o-firms" placeholder="Firm" aria-label="Firm" value="${esc(pre)}"><datalist id="o-firms">${firms.map(f=>`<option value="${esc(f)}">`).join('')}</datalist>
+   <input id="o-name" placeholder="Person (optional)" aria-label="Person">
+   <select id="o-ch" aria-label="How you reached out">${OCH.map(c=>`<option>${c}</option>`).join('')}</select>
+   <button type="submit">ADD</button></form>
+  <div class="mtabs" id="otabs"><button data-c="due">Due</button><button data-c="wait">Waiting</button><button data-c="talk">Replied</button></div>
+  <div class="board" id="oboard"></div>
+  <div class="ofoot"><span class="toast" id="otoast" role="status" aria-live="polite">New contacts get a follow-up reminder in 7 days. Saved in this browser only.</span><button type="button" id="ocsv">Export CSV</button></div></div></div>`;
   if(pre)$('#o-name').focus();
-  $('#oform').addEventListener('submit',e=>{e.preventDefault();const firm=$('#o-firm').value.trim();if(!firm){$('#oform .cnote').textContent='Add the firm name first.';$('#o-firm').focus();return}
-    OR.unshift({id:Date.now().toString(36),firm,name:$('#o-name').value.trim(),role:$('#o-role').value.trim(),ch:$('#o-ch').value,st:$('#o-st').value,date:$('#o-date').value,fu:$('#o-fu').value,notes:$('#o-notes').value.trim()});
-    saveOR();$('#o-firm').defaultValue='';e.target.reset();$('#o-date').value=iso(today());$('#o-fu').value=iso(plus(today(),7));$('#oform .cnote').textContent=`Added ${firm}.`;drawOR()});
-  $('#olist').addEventListener('change',e=>{const s=e.target.closest('select[data-st]');if(!s)return;const o=OR.find(x=>x.id===s.dataset.st);o.st=s.value;saveOR();drawOR()});
-  $('#olist').addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const i=OR.findIndex(x=>x.id===b.dataset.id);if(i<0)return;
-    if(b.dataset.a==='fu'){OR[i].fu=iso(plus(today(),7));saveOR();drawOR();$('#otoast').textContent=`Next follow-up with ${OR[i].firm} set for ${sd(plus(today(),7))}.`}
+  $('#oform').addEventListener('submit',e=>{e.preventDefault();const firm=$('#o-firm').value.trim();if(!firm){$('#o-firm').focus();$('#otoast').textContent='Type the firm first.';return}
+    const o={id:Date.now().toString(36),firm,name:$('#o-name').value.trim(),role:'',ch:$('#o-ch').value,st:'Sent',date:iso(today()),fu:iso(plus(today(),7)),notes:''};
+    OR.unshift(o);saveOR();$('#o-firm').value='';$('#o-name').value='';of.show='wait';$('#otoast').textContent=`Added ${firm}. Follow up on ${sd(plus(today(),7))}.`;drawOR();$('#o-firm').focus()});
+  $('#otabs').onclick=e=>{const b=e.target.closest('button');if(b){of.show=b.dataset.c;drawOR()}};
+  const bd=$('#oboard');
+  bd.addEventListener('click',e=>{const h=e.target.closest('.rh');if(h){const x=h.nextElementSibling,op=x.hidden;bd.querySelectorAll('.rx').forEach(r=>{r.hidden=true;r.previousElementSibling.setAttribute('aria-expanded','false')});x.hidden=!op;h.setAttribute('aria-expanded',op);of.open=op?h.dataset.r:'';return}
+    const b=e.target.closest('button[data-a]');if(!b)return;const i=OR.findIndex(x=>x.id===b.dataset.id);if(i<0)return;
+    if(b.dataset.a==='fu'){OR[i].fu=iso(plus(today(),7));saveOR();drawOR();$('#otoast').textContent=`Next reminder for ${OR[i].firm}: ${sd(plus(today(),7))}.`}
     else{lastDel={o:OR[i],i};OR.splice(i,1);saveOR();drawOR();$('#otoast').innerHTML=`Removed ${esc(lastDel.o.firm)}. <button type="button" id="oundo">Undo</button>`}});
+  bd.addEventListener('change',e=>{const f=e.target.closest('[data-f]');if(!f)return;const o=OR.find(x=>x.id===f.dataset.id);if(!o)return;o[f.dataset.f]=f.value;saveOR();if(f.dataset.f!=='notes')drawOR()});
   $('#otoast').addEventListener('click',e=>{if(e.target.id!=='oundo'||!lastDel)return;OR.splice(lastDel.i,0,lastDel.o);lastDel=null;saveOR();drawOR();$('#otoast').textContent='Restored.'});
   $('#ocsv').onclick=()=>{const cols=['firm','name','role','ch','st','date','fu','notes'],head=['Firm','Person','Role','Channel','Status','Contacted','Follow up','Notes'];
     const q=v=>'"'+String(v||'').replace(/"/g,'""')+'"';const csv=[head.join(',')].concat(OR.map(o=>cols.map(c=>q(o[c])).join(','))).join('\n');
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='veleta-outreach.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+  if(!OR.some(isDue))of.show=OR.length?'wait':'due';
   drawOR();
 }
 function drawOR(){
-  const due=OR.filter(isDue),replied=OR.filter(o=>!['Sent','No reply'].includes(o.st)).length;
-  $('#ostat').innerHTML=`<div><b>${OR.length}</b><span>People contacted</span></div><div><b>${OR.length?Math.round(replied/OR.length*100):0}%</b><span>Reply rate</span></div><div><b style="${due.length?'color:var(--red)':''}">${due.length}</b><span>Follow-ups due</span></div>`;
-  const l=OR.slice().sort((a,b)=>isDue(b)-isDue(a));
-  $('#olist').innerHTML=l.map(o=>{const d=isDue(o);return `<div class="orow${d?' due':''}"><div><h3>${esc(o.firm)}</h3><p>${[o.name,o.role].filter(Boolean).map(esc).join(', ')||'No contact name yet'}</p></div>
-   <div class="oact"><select data-st="${o.id}" aria-label="Status">${OST.map(s=>`<option${s===o.st?' selected':''}>${s}</option>`).join('')}</select>${d?`<button type="button" data-a="fu" data-id="${o.id}">Followed up</button>`:''}<button type="button" data-a="del" data-id="${o.id}" aria-label="Remove ${esc(o.firm)}">Remove</button></div>
-   <div class="meta2"><span>${esc(o.ch)}</span>${o.date?`<span>· contacted ${sd(pd(o.date))}</span>`:''}${o.fu&&!['Call done','Referred'].includes(o.st)?`<span class="fu">· ${d?'follow up now':'follow up '+sd(pd(o.fu))}</span>`:''}</div>${o.notes?`<p class="nt">${esc(o.notes)}</p>`:''}</div>`}).join('')||'<p class="empty" style="background:var(--panel);border-radius:16px">No one yet. Add the first person you’ve reached out to, or use “+ Outreach” on the internship board.</p>';
+  const COLS=[['due','Follow up now'],['wait','Waiting'],['talk','Replied']];
+  const sorters={due:(a,b)=>pd(a.fu)-pd(b.fu),wait:(a,b)=>(a.fu?pd(a.fu):Infinity)-(b.fu?pd(b.fu):Infinity),talk:(a,b)=>(b.date||'').localeCompare(a.date||'')};
+  $('#oboard').innerHTML=COLS.map(([k,name])=>{const l=OR.filter(o=>ocol(o)===k).sort(sorters[k]);
+    return `<section class="colm ${k}${k===of.show?' on':''}" aria-label="${name}"><div class="colh"><span class="lamp"></span><b>${name}</b><span class="n">${String(l.length).padStart(2,'0')}</span></div><ul class="rows">${l.map(orow).join('')||`<li class="empty">${k==='due'?'Nothing due':k==='wait'?(OR.length?'No one waiting':'Add the first firm you’ve contacted above'):'No replies yet'}</li>`}</ul></section>`}).join('');
+  document.querySelectorAll('#otabs button').forEach(b=>{b.classList.toggle('on',b.dataset.c===of.show);b.textContent=({due:'Due',wait:'Waiting',talk:'Replied'})[b.dataset.c]+' '+OR.filter(o=>ocol(o)===b.dataset.c).length});
 }
 
 /* ---------- Careers hub ---------- */

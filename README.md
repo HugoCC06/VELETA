@@ -7,9 +7,11 @@ The site has two sections, **Invest** (articles and calculators) and **Careers**
 - `index.html` is the interactive site, `articles.js` holds every article and `internships.js` holds the internship board data.
 - `build.js` turns them into real pages Google can index: one page per internship (`/internships/<id>/`), one per article (`/articles/<id>/`), an internships index, `sitemap.xml` and `robots.txt`. It writes everything to `dist/`. Styles for those pages live in `assets/page.css`.
 
-## Publishing (Vercel)
+## Publishing (GitHub Pages)
 
-The site is hosted on Vercel at https://veletafinance.com. `vercel.json` tells Vercel to run `node build.js` and serve `dist/` on every push to `main`, so the generated pages rebuild automatically, including after the weekly internship update. To preview locally: `node build.js`, then serve `dist/` (for example `python3 -m http.server -d dist`).
+The site is published at https://veletafinance.com by GitHub Pages. The workflow in `.github/workflows/pages.yml` runs `node build.js` and publishes `dist/` on every push to `main`, and again every morning so the open/closed statuses on the static pages stay current. In the repo's Settings → Pages, **Source** must be set to **GitHub Actions**, and the custom domain stays `veletafinance.com`.
+
+To preview locally: `node build.js`, then serve `dist/` (for example `python3 -m http.server -d dist`).
 
 ## Adding an article
 

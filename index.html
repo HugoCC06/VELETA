@@ -54,6 +54,8 @@ button,input,select{font:inherit;color:inherit}
 .kbd{font-size:12px;color:var(--soft);border:1px solid var(--rule);border-radius:5px;padding:0 5px}
 .topics{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}
 .topics::-webkit-scrollbar{display:none}
+.topics .sep{flex:none;width:1px;height:18px;background:var(--rule);align-self:center;margin:0 8px}
+@media(max-width:1100px){.topics{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
 .topics a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--soft);padding:6px 12px;border-radius:999px}
 .topics a:hover{color:var(--ink);background:var(--panel)}
 .topics a.on{color:var(--bg);background:var(--ink)}
@@ -508,7 +510,7 @@ const CARR=CAR.map(x=>x[0]);
 function sectionOf(h,art){if(art)return art.cat==='careers'?'careers':'invest';if(CARR.includes(h))return 'careers';if(h==='invest'||h==='tools'||h.startsWith('tool-')||catOf(h))return 'invest';return ''}
 function topicRow(sec,cur){
   const L=a=>a.map(([id,n])=>`<a href="#${id}" class="${id===cur?'on':''}">${n}</a>`).join('');
-  $('#topics').innerHTML=sec==='careers'?L(CAR):sec==='invest'?L(INV):`<a href="#" class="${cur===''?'on':''}">Latest</a><span class="lbl">Invest</span>${L(INV.slice(1))}<span class="lbl">Careers</span>${L(CAR.slice(1))}`;
+  $('#topics').innerHTML=sec==='careers'?L(CAR):sec==='invest'?L(INV):`<a href="#" class="${cur===''?'on':''}">Latest</a><i class="sep"></i>${L([['investing','Investing'],['stocks','Stocks'],['dividends','Dividends'],['etfs','ETFs'],['tools','Calculators']])}<i class="sep"></i>${L([['internships','Internship board'],['outreach','Outreach tracker'],['careers-reading','Career articles']])}`;
   ['invest','careers'].forEach(s=>$('#s-'+s).classList.toggle('on',s===sec));
 }
 

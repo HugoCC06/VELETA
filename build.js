@@ -178,7 +178,7 @@ ${more.length ? `<h2 class="sub">More in ${CATS[a.cat]}</h2><ul class="alist">${
 /* ---------- run ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT);
-for (const f of ['index.html', 'articles.js', 'internships.js']) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
+for (const f of ['index.html', 'articles.js', 'internships.js', 'CNAME'].filter(f => fs.existsSync(path.join(ROOT, f)))) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 internshipPages();
 articlePages();

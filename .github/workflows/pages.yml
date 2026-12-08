@@ -25,6 +25,8 @@ jobs:
         with:
           node-version: 20
       - run: node build.js
+      - run: node tools/fetch-logos.js
+        continue-on-error: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

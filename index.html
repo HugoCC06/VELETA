@@ -130,7 +130,7 @@ button,input,select{font:inherit;color:inherit}
   <div class="wrap">
     <div class="fgrid">
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
-      <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a></div>
+      <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a><a href="https://hugocc06.github.io/divweb/">Dividend calendar</a><a href="https://hugocc06.github.io/paperhands/">Paperhands game</a></div>
       <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="#careers-reading">Career articles</a></div>
       <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
@@ -167,6 +167,15 @@ button,input,select{font:inherit;color:inherit}
 .tlist a:hover strong{color:var(--red)}
 @media(max-width:820px){.topsec{grid-template-columns:1fr}.tlist{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.tlist{grid-template-columns:1fr}}
+.apps{padding-block:clamp(36px,5vw,60px)}
+.appg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.app{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:end;text-decoration:none;border:1px solid var(--rule);border-radius:18px;padding:22px;background:var(--bg)}
+.app:hover{border-color:var(--ink)}
+.app h2{font-size:30px;margin:8px 0 6px}.app p{color:var(--soft);font-size:15px;margin:0 0 14px}
+.app .go{font-weight:600;font-size:14px}
+.app-v{width:100%;height:auto;color:var(--red)}
+.app-v text{font:600 11px "IBM Plex Mono",monospace;fill:var(--soft)}.app-v text.w{fill:var(--bg)}
+@media(max-width:900px){.appg{grid-template-columns:1fr}}@media(max-width:520px){.app{grid-template-columns:1fr}}
 .teaser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(36px,5vw,64px)}
 .teaser h2{font-size:clamp(30px,3.4vw,42px)}
 .teaser p{color:var(--soft);margin:12px 0 20px;max-width:46ch}
@@ -376,6 +385,75 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:900px){.board{grid-template-columns:1fr}.board .colm:not(.on){display:none}.board .colm{border-left:0}.board .colh{display:none}.rows{max-height:none}
  .mtabs{display:flex;background:var(--bd);border-radius:14px;padding:4px;margin-bottom:8px}.mtabs button{flex:1;border:0;background:none;color:#8ea2ac;font:600 12.5px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;height:38px;border-radius:10px;cursor:pointer}.mtabs button.on{background:#1d2a31;color:#ffb627}
  .dctl{width:100%}.dctl input{flex:1;width:auto;min-width:8em}.rx{padding-left:18px}}
+/* careers: internship board as a trading terminal */
+.term{--k:#000;--o:#ff9a1f;--o2:#ffc266;--g:#2bd96b;--r:#ff4d4d;--y:#ffd23f;--l:#1c1c1c;--m:#7c7c7c;background:var(--k);color:var(--o);font:500 13px/1.35 "IBM Plex Mono",ui-monospace,Menlo,monospace;max-width:1320px;margin:clamp(14px,3vw,32px) auto 48px;border:1px solid #2a2a2a;font-variant-numeric:tabular-nums}
+.term button,.term input,.term select{font:inherit}
+.term .up{color:var(--g)}.term .sn{color:var(--y)}.term .dn{color:var(--m)}
+.tbar{display:flex;gap:14px;align-items:center;background:var(--o);color:#000;padding:5px 12px;font-weight:700;letter-spacing:.04em;font-size:12.5px}
+.tbar .go{background:#000;color:var(--o);padding:0 5px}
+.tb-m{flex:1;text-align:center;font-weight:600;opacity:.8}
+.tb-r{min-width:9.5em;text-align:right}
+.itape{overflow:hidden;border-bottom:1px solid var(--l);background:#0a0a0a;white-space:nowrap;height:30px;display:flex;align-items:center}
+.itape-in{display:inline-flex;animation:tape 120s linear infinite;padding-left:12px}
+.itape:hover .itape-in{animation-play-state:paused}
+.itape span{padding-right:44px;color:#e9e9e9;font-size:12.5px}
+.itape b{font-weight:700;margin-right:6px}.itape em{font-style:normal;color:var(--m);margin-left:6px}
+@media(prefers-reduced-motion:reduce){.itape-in{animation:none;padding-left:12px}}
+.tcmd{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--l)}
+.tcmd .prompt{color:var(--o);font-weight:700;font-size:16px}
+.tcmd input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font-size:15px;text-transform:uppercase;caret-color:var(--o);letter-spacing:.03em}
+.tcmd input::placeholder{color:#555}
+.tcmd input::-webkit-search-cancel-button{filter:invert(1)}
+.tcmd .cal{display:flex;gap:6px}
+.kc{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border:1px solid #333;color:#d9d9d9;font-size:11.5px;letter-spacing:.05em;white-space:nowrap;text-decoration:none}
+.kc:hover{border-color:var(--o);color:var(--o)}
+.kc:focus-visible{outline:1px solid var(--o2)}
+.kc.on{background:var(--o);color:#000;border-color:var(--o)}
+.kc.up.on{background:var(--g);border-color:var(--g)}.kc.sn.on{background:var(--y);border-color:var(--y)}.kc.dn.on{background:#9a9a9a;border-color:#9a9a9a}
+.kc u{text-decoration:none;color:var(--o);font-weight:700}.kc.on u{color:#000}
+.tkeys{display:flex;flex-wrap:wrap;gap:6px 16px;padding:9px 12px;border-bottom:1px solid var(--l)}
+.kgrp{display:flex;gap:4px;flex-wrap:wrap}
+.tstats{display:flex;gap:22px;padding:7px 12px;border-bottom:1px solid var(--l);font-size:12px;color:var(--m);flex-wrap:wrap}
+.tstats b{color:#fff;font-weight:700}
+.tgr{max-height:min(68vh,780px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#333 #000}
+.th,.tr{display:grid;grid-template-columns:44px minmax(0,1.2fr) minmax(0,1.6fr) 84px 54px 114px 96px 30px;gap:0 12px;align-items:center;padding:0 12px}
+.th{position:sticky;top:0;z-index:2;background:#111;color:var(--m);font-size:11px;letter-spacing:.1em;height:26px;border-bottom:1px solid #2a2a2a}
+.tg{position:sticky;top:26px;z-index:1;background:#000;padding:10px 12px 5px;font-size:11.5px;font-weight:700;letter-spacing:.12em;border-bottom:1px solid var(--l)}
+.tg b{color:#fff;margin-left:6px}
+.tr{min-height:34px;border-bottom:1px solid #121212;cursor:pointer;color:#cfcfcf}
+.tr:nth-of-type(even){background:#070707}
+.tr:hover{background:#151007}
+.tr.sel{background:#2a1a05;box-shadow:inset 3px 0 0 var(--o)}
+.tr .n{color:#555}
+.tr .f{display:flex;align-items:center;gap:8px;min-width:0}
+.tr .f b{color:var(--o2);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tr.dn .f b{color:#a07a4a}
+.tr>span,.th>span{min-width:0;overflow:hidden}.tr .p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#bdbdbd}
+.tr .ty{font-size:11.5px;color:#999}.tr .ty em{font-style:normal;color:var(--o);margin-left:4px}
+.tr .se{font-size:11.5px;color:#888}
+.tr .d{color:#fff;font-weight:600;line-height:1.1;padding:4px 0}
+.tr .d small{display:block;font-size:10px;color:var(--m);font-weight:500;letter-spacing:.06em}
+.tr .st{font-size:11.5px;font-weight:700;letter-spacing:.04em}
+.tr.up .st{color:var(--g)}.tr.sn .st{color:var(--y)}.tr.dn .st{color:#666}
+.tr .my{color:#444;text-align:center}.tr.t .my{color:var(--o)}
+.lg{position:relative;flex:none;width:18px;height:18px;display:grid;place-items:center;background:#1a1a1a;color:var(--o);font-size:8.5px;font-weight:700;font-style:normal;overflow:hidden}
+.lg i{font-style:normal}
+.lg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:1px;box-sizing:border-box}
+.tx{background:#0e0a04;border-bottom:1px solid #3a2507;border-left:3px solid var(--o);padding:12px 14px 14px 68px}
+.tx p{margin:0 0 6px;color:#e6e6e6}
+.tx p.ln{color:var(--o2);margin-bottom:12px}
+.tx .acts{display:flex;flex-wrap:wrap;gap:6px}
+.tx .kc{padding:6px 10px}
+.tx select{background:#000;color:#e6e6e6;border:1px solid #333;padding:5px 8px;font-size:11.5px;letter-spacing:.04em}
+.tnone{padding:40px 12px;color:var(--m);text-align:center}
+.thelp{padding:7px 12px;border-top:1px solid var(--l);color:#555;font-size:11px;letter-spacing:.06em}
+@media(max-width:980px){.th{display:none}.tg{top:0}
+ .tr{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"f d" "p st";gap:2px 10px;padding:8px 12px}
+ .tr .n,.tr .ty,.tr .se,.tr .my{display:none}
+ .tr .f{grid-area:f}.tr .p{grid-area:p;font-size:12px}.tr .d{grid-area:d;text-align:right;padding:0}.tr .st{grid-area:st;text-align:right;font-size:10.5px}
+ .tr.t .f b::after{content:" ■";color:var(--o)}
+ .tx{padding-left:14px}.tb-m{display:none}.tcmd{flex-wrap:wrap}.tcmd .cal{width:100%}
+ .thelp{display:none}.tgr{max-height:none}}
 /* careers: outreach, same board style */
 .due .lamp{background:#ff5b4f;box-shadow:0 0 10px #ff5b4f;animation:blink 1.6s ease-in-out infinite}
 .wait .lamp{background:var(--amber)}
@@ -435,8 +513,13 @@ function topicRow(sec,cur){
 }
 
 const code={investing:'INV',stocks:'STK',research:'RSCH',etfs:'ETF',dividends:'DIV',vc:'VC',startups:'SEED','personal-finance':'PF',careers:'JOBS'};
-const tp=A.slice(0,14).map(a=>`<a href="/articles/${a.id}/"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`).join('');
-$('#tape').innerHTML=tp+tp;
+setTimeout(()=>{
+  const arts=A.slice(0,12).map(a=>`<a href="/articles/${a.id}/"><b>${code[a.cat]} ▲</b><span>${a.title}</span></a>`);
+  const rows=boardData(),jobs=rows.filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,6).map(r=>{const n=days(r.ph.d);return `<a href="/internships/${r.x.id}/"><b>${n<=1?(n===1?'OPENS TMRW':'OPENS TODAY'):'OPENS '+n+'D'} ◆</b><span>${esc(r.x.f)} ${r.x.p==='summer'?'Summer Internship':'Spring Week'}</span></a>`})
+   .concat(rows.filter(r=>r.ph.col==='open'&&r.ph.d).sort((a,b)=>a.ph.d-b.ph.d).slice(0,4).map(r=>`<a href="/internships/${r.x.id}/"><b>CLOSES ${MON(r.ph.d)} ▼</b><span>${esc(r.x.f)} ${r.x.p==='summer'?'Summer Internship':'Spring Week'}</span></a>`));
+  const l=[];for(let i=0;i<Math.max(arts.length,jobs.length);i++){if(arts[i])l.push(arts[i]);if(jobs[i])l.push(jobs[i])}
+  const tp=l.join('');$('#tape').innerHTML=tp+tp;
+},0);
 /* skyline scene: rooftops trace a rising price line */
 function scene(){
   let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
@@ -467,6 +550,18 @@ function scene(){
   <rect y="${ground}" width="${W}" height="${H-ground}" fill="var(--b1)"/></svg>`;
 }
 
+const PH='https://hugocc06.github.io/paperhands/',PD='https://hugocc06.github.io/divweb/';
+function appsBand(){
+  const pts=[42,48,45,58,54,63,60,71,66,80,74,88,83,96,90,104,99,112];
+  const line=pts.map((v,i)=>`${i?'L':'M'}${i*17.6},${120-v}`).join('');
+  const days=[2,6,11,15,19,24,27];
+  return `<div class="wrap apps"><h3 class="sec">Also from Veleta</h3><div class="appg">
+   <a class="app" href="${PH}" target="_blank" rel="noopener"><div class="app-t"><span class="ctag">Daily game</span><h2>Paperhands</h2><p>One mystery company a day. You get the share price chart, then hints: industry, CEO, headquarters. Name it in as few guesses as you can.</p><span class="go">Play today’s chart ↗</span></div>
+    <svg class="app-v" viewBox="0 0 300 130" aria-hidden="true"><path d="${line}" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="${line}L299,130L0,130Z" fill="currentColor" opacity=".08"/><text x="6" y="16">???? · 1Y</text></svg></a>
+   <a class="app" href="${PD}" target="_blank" rel="noopener"><div class="app-t"><span class="ctag">Dividend calendar</span><h2>Payday</h2><p>Add your US and UK holdings and see every ex-date and pay date on a calendar, with income totals and DRIP projections.</p><span class="go">Open the calendar ↗</span></div>
+    <svg class="app-v" viewBox="0 0 300 130" aria-hidden="true">${Array.from({length:28},(_,i)=>{const x=8+(i%7)*41,y=8+Math.floor(i/7)*30,on=days.includes(i+1);return `<rect x="${x}" y="${y}" width="36" height="25" rx="3" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-opacity="${on?1:.25}"/>${on?`<text x="${x+5}" y="${y+16}" class="w">${i+1}</text>`:''}`}).join('')}</svg></a>
+  </div></div>`;
+}
 function home(){
   const lead=A.find(a=>a.lead)||A[0],rest=A.filter(a=>a!==lead);
   main.innerHTML=`<section class="hero">${scene()}<div class="hname"><h1>Veleta Finance</h1><p>Which way the wind is blowing in markets, companies and finance careers.</p></div></section>
@@ -478,7 +573,7 @@ function home(){
   <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Recent articles from every desk. The full archive is one click away.</p></div><div class="cgrid" style="padding:0">${rest.slice(4,12).map(row).join('')}</div><a class="pill solid" href="#all" style="margin-top:20px">See all ${A.length} articles</a></div></div>
   <div style="background:var(--pale)"><div class="wrap teaser"><div><h2>Run the numbers yourself</h2><p>Seven calculators: compound growth, dividend income, fee drag, financial independence, CAGR, loans and mortgages, and a DCF valuation with a sensitivity table.</p><a class="pill solid" href="#tools">Open the tools</a></div>
   <div class="mini" style="background:var(--bg)"><div class="lbl">£200 a month for 30 years at 7%</div><div class="big" id="mbig"></div><svg id="msvg" viewBox="0 0 600 150" preserveAspectRatio="none"></svg><div class="key"><span><i style="background:var(--b2)"></i>Paid in</span><span><i style="background:var(--red)"></i>Growth</span></div></div></div></div>
-  ${newsBand()}`;
+  ${appsBand()}${newsBand()}`;
   const s=series(0,200,7,30);$('#mbig').textContent=money(s.v[30]);
   const mx=s.v[30],X=i=>i*20,Y=v=>150-v/mx*140;
   $('#msvg').innerHTML=`<path d="M0 150 ${s.v.map((v,i)=>`L${X(i)} ${Y(v)}`).join(' ')} L600 150Z" fill="var(--red)"/><path d="M0 150 ${s.c.map((v,i)=>`L${X(i)} ${Y(v)}`).join(' ')} L600 150Z" fill="var(--b2)"/>`;
@@ -617,7 +712,7 @@ function tools(id){
    <div class="res"><div class="big" id="big"></div><div class="lbl" id="lbl"></div><div class="figs" id="figs"></div>
     <div class="fig" id="figbox"><svg id="chart"></svg><div class="tip" id="tip"></div></div><div class="key" id="key"></div>
     <div class="bars" id="bars"></div><div id="tbl"></div><p class="how" id="how"></p></div></section>
-  <h3 class="sec">More tools</h3><div class="tgrid">${T.filter(x=>x!==t).map(x=>`<a href="#tool-${x.id}"><b>${x.name}</b><span>${x.d}</span></a>`).join('')}</div>
+  <h3 class="sec">More tools</h3><div class="tgrid">${T.filter(x=>x!==t).map(x=>`<a href="#tool-${x.id}"><b>${x.name}</b><span>${x.d}</span></a>`).join('')}<a href="${PD}" target="_blank" rel="noopener"><b>Payday ↗</b><span>Dividend calendar for US and UK stocks, with DRIP.</span></a><a href="${PH}" target="_blank" rel="noopener"><b>Paperhands ↗</b><span>Daily game: name the company from its chart.</span></a></div>
   <p style="color:var(--soft);font-size:14px;margin-top:28px">Illustrative projections only, before tax unless stated. Real returns vary from year to year. Not financial advice.</p></div>`;
   $('#cur').value=cur;
   {const p=$('.tpick'),o=p.querySelector('.on');if(o)p.scrollLeft=o.offsetLeft-p.clientWidth/2+o.offsetWidth/2}
@@ -699,47 +794,81 @@ function phase(x){
 let my={};try{my=JSON.parse(localStorage.getItem('veleta-board')||'{}')}catch(e){}
 const saveMy=()=>{try{localStorage.setItem('veleta-board',JSON.stringify(my))}catch(e){}};
 const ST=['Applied','Online test','Interview','Assessment centre','Offer','Rejected','Not for me'];
-let bf={kind:'all',sec:'',q:'',show:'open',open:''};
+let bf={kind:'all',sec:'',q:'',st:'all',sel:0,open:''};
 const MON=d=>d.toLocaleDateString('en-GB',{day:'2-digit',month:'short'}).toUpperCase();
-function rowHtml(x,ph){
-  let d,sub,line;
-  if(ph.col==='soon'){const n=days(ph.d);d=(ph.est?'~':'')+MON(ph.d);sub=n<=0?'today':n===1?'tomorrow':'in '+n+'d';line=ph.est?`Likely opens ${sd(ph.d,1)}. This is an estimate based on last year’s date.`:`Opens ${sd(ph.d,1)}.`}
-  else if(ph.col==='open'){if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'last day':'closes · '+n+'d';line=`Open now. Closes ${sd(ph.d,1)}.`}else{d='OPEN';sub=ph.ongoing?'ongoing':'rolling';line=ph.ongoing?`Opened ${sd(pd(x.o),1)}. Applications are listed as ongoing, but places can fill at any time.`:`Opened ${sd(pd(x.o),1)}. No deadline published and places can fill early, so apply soon.`}}
-  else{d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase().replace(' ','·');sub='next round';line=`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Last opened ${sd(pd(x.o),1)}, so the next round should open around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`}
-  const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`,s=my[x.id]||'',op=bf.open===x.id;
-  return `<li class="r${s?' t':''}"><button class="rh" type="button" data-r="${x.id}" aria-expanded="${op}"><span class="d">${d}<small>${sub}</small></span><span class="nm"><b>${esc(x.f)}</b><i>${esc(x.n)}</i></span><span class="k">${x.p==='summer'?'SUMMER':'SPRING'}</span></button>
-  <div class="rx"${op?'':' hidden'}><p>${line} ${SEC[x.s]}${x.y?' · first years can apply':''}.</p><div class="acts"><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><select data-id="${x.id}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><a class="more" href="/internships/${x.id}/">Details</a><button type="button" data-add="${esc(x.f)}">Add to outreach</button></div></div></li>`;
-}
+const fslug=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const CAL='veletafinance.com/calendar/';
+const calLinks=(f='all')=>`<a class="kc" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent('webcal://'+CAL+f+'.ics')}" target="_blank" rel="noopener">+ GOOGLE CAL</a><a class="kc" href="webcal://${CAL}${f}.ics">+ APPLE CAL</a>`;
 function boardData(){return IN.map(x=>({x,ph:phase(x)}))}
+const logo=x=>`<span class="lg"><img src="/assets/logos/${fslug(x.f)}.png" alt="" loading="lazy" onerror="this.remove()"><i>${esc(x.f.replace(/[^A-Za-z0-9 ]/g,'').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase())}</i></span>`;
+function tapeItems(){
+  const t=today(),rows=boardData();
+  const open=rows.filter(r=>r.ph.col==='open').sort((a,b)=>pd(b.x.o)-pd(a.x.o)).slice(0,10).map(r=>`<b class="up">▲ OPEN</b> ${esc(r.x.f.toUpperCase())} ${r.x.p==='summer'?'SUMMER':'SPRING'}${r.ph.d?` <em>CLOSES ${MON(r.ph.d)}</em>`:''}`);
+  const soon=rows.filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,8).map(r=>{const n=days(r.ph.d);return `<b class="sn">◆ ${n<=1?(n===1?'TOMORROW':'TODAY'):'IN '+n+'D'}</b> ${esc(r.x.f.toUpperCase())} ${r.x.p==='summer'?'SUMMER':'SPRING'} <em>${r.ph.est?'~':''}${MON(r.ph.d)}</em>`});
+  const l=[];for(let i=0;i<Math.max(open.length,soon.length);i++){if(soon[i])l.push(soon[i]);if(open[i])l.push(open[i])}
+  return l.map(s=>`<span>${s}</span>`).join('');
+}
 function board(){
-  main.innerHTML=`<div class="dep"><div class="wrap dhead"><div><h1>Internship board</h1><p>UK finance summer internships and spring weeks. Tap any line for the link.</p></div>
-  <div class="dctl"><div class="tg" id="bkind"><button data-k="all">All</button><button data-k="summer">Summer</button><button data-k="spring">Spring weeks</button></div>
-   <select id="bsec" aria-label="Sector"><option value="">All sectors</option>${Object.keys(SEC).map(k=>`<option value="${k}">${SEC[k]}</option>`).join('')}<option value="mine">My list</option></select>
-   <input id="bq" type="search" placeholder="Search a firm" aria-label="Search a firm" value="${esc(bf.q)}"></div></div>
-  <div class="wrap"><div class="mtabs" id="btabs"><button data-c="soon">Soon</button><button data-c="open">Open</button><button data-c="closed">Closed</button></div>
-  <div class="board" id="board"></div>
-</div></div>`;
-  $('#bsec').value=bf.sec;
-  const sync=()=>{document.querySelectorAll('#bkind button').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));document.querySelectorAll('#btabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.show));drawBoard()};
-  $('#bkind').onclick=e=>{const b=e.target.closest('button');if(b){bf.kind=b.dataset.k;sync()}};
-  $('#bsec').onchange=e=>{bf.sec=e.target.value;drawBoard()};
-  $('#btabs').onclick=e=>{const b=e.target.closest('button');if(b){bf.show=b.dataset.c;sync()}};
-  $('#bq').oninput=e=>{bf.q=e.target.value;drawBoard()};
-  const bd=$('#board');
-  bd.addEventListener('click',e=>{const h=e.target.closest('.rh');if(h){const li=h.parentElement,x=li.querySelector('.rx'),op=x.hidden;bd.querySelectorAll('.rx').forEach(r=>{r.hidden=true;r.previousElementSibling.setAttribute('aria-expanded','false')});x.hidden=!op;h.setAttribute('aria-expanded',op);bf.open=op?h.dataset.r:'';return}
+  const all=boardData(),cnt=k=>all.filter(r=>r.ph.col===k).length;
+  main.innerHTML=`<div class="term" id="term">
+  <div class="tbar"><span class="tb-l"><b>VELETA</b> <span class="go">&lt;GO&gt;</span> INTERNSHIPS</span><span class="tb-m">UK · ${IN.length} PROGRAMMES · SUMMER + SPRING</span><span class="tb-r" id="clock"></span></div>
+  <div class="tcmd"><label class="prompt" for="bq">&gt;</label><input id="bq" type="search" autocomplete="off" spellcheck="false" placeholder="TYPE A FIRM, E.G. GOLDMAN   [ / ]" value="${esc(bf.q)}"><span class="cal">${calLinks()}</span></div>
+  <div class="tkeys" role="toolbar" aria-label="Filters">
+   <span class="kgrp" id="bkind"><button class="kc" data-k="all"><u>1</u> ALL</button><button class="kc" data-k="spring"><u>2</u> SPRING</button><button class="kc" data-k="summer"><u>3</u> SUMMER</button><button class="kc" data-k="mine"><u>4</u> MY LIST</button></span>
+   <span class="kgrp" id="bst"><button class="kc" data-s="all">ALL</button><button class="kc up" data-s="open">▲ OPEN</button><button class="kc sn" data-s="soon">◆ SOON</button><button class="kc dn" data-s="closed">▼ CLOSED</button></span>
+   <span class="kgrp" id="bsec"><button class="kc" data-c="">ALL SECTORS</button>${Object.keys(SEC).map(k=>`<button class="kc" data-c="${k}">${k}</button>`).join('')}</span>
+  </div>
+  <div class="tstats"><span class="up">▲ OPEN <b>${cnt('open')}</b></span><span class="sn">◆ SOON <b>${cnt('soon')}</b></span><span class="dn">▼ CLOSED <b>${cnt('closed')}</b></span><span>■ TRACKING <b id="mine">${Object.keys(my).length}</b></span></div>
+  <div class="tgr" role="grid" aria-label="Internships"><div class="th" role="row"><span>#</span><span>FIRM</span><span>PROGRAMME</span><span>TYPE</span><span>SECTOR</span><span>DATE</span><span>STATUS</span><span>MY</span></div><div id="tbody"></div></div>
+  <div class="thelp">↑↓ MOVE · ENTER OPEN · / SEARCH · 1-4 FILTER · ~ = ESTIMATE FROM LAST YEAR</div>
+  </div>`;
+  const tick=()=>{const c=$('#clock');if(!c){clearInterval(window._clk);return}c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/London'})+' LDN'};
+  clearInterval(window._clk);tick();window._clk=setInterval(tick,1000);
+  const sync=()=>{document.querySelectorAll('#bkind .kc').forEach(b=>b.classList.toggle('on',b.dataset.k===bf.kind));document.querySelectorAll('#bst .kc').forEach(b=>b.classList.toggle('on',b.dataset.s===bf.st));document.querySelectorAll('#bsec .kc').forEach(b=>b.classList.toggle('on',b.dataset.c===bf.sec));bf.sel=0;drawBoard()};
+  $('#bkind').onclick=e=>{const b=e.target.closest('.kc');if(b){bf.kind=b.dataset.k;sync()}};
+  $('#bst').onclick=e=>{const b=e.target.closest('.kc');if(b){bf.st=b.dataset.s;sync()}};
+  $('#bsec').onclick=e=>{const b=e.target.closest('.kc');if(b){bf.sec=b.dataset.c;sync()}};
+  $('#bq').oninput=e=>{bf.q=e.target.value;bf.sel=0;drawBoard()};
+  const tb=$('#tbody');
+  tb.addEventListener('click',e=>{const h=e.target.closest('.tr');if(h&&!e.target.closest('.tx')){bf.sel=+h.dataset.i;bf.open=bf.open===h.dataset.r?'':h.dataset.r;drawBoard();return}
     const a=e.target.closest('[data-add]');if(a){try{sessionStorage.setItem('veleta-prefill',a.dataset.add)}catch(err){}location.hash='outreach'}});
-  bd.addEventListener('change',e=>{const s=e.target.closest('select[data-id]');if(!s)return;if(s.value)my[s.dataset.id]=s.value;else delete my[s.dataset.id];saveMy();s.closest('.r').classList.toggle('t',!!s.value)});
+  tb.addEventListener('change',e=>{const s=e.target.closest('select[data-id]');if(!s)return;if(s.value)my[s.dataset.id]=s.value;else delete my[s.dataset.id];saveMy();$('#mine').textContent=Object.keys(my).length;drawBoard()});
+  document.removeEventListener('keydown',window._tkeys);
+  window._tkeys=e=>{if(!$('#term'))return document.removeEventListener('keydown',window._tkeys);
+    const inInput=/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+    if(e.key==='/'&&!inInput){e.preventDefault();$('#bq').focus();return}
+    if(e.key==='Escape'){document.activeElement.blur();bf.open='';drawBoard();return}
+    if(inInput&&document.activeElement.id!=='bq')return;
+    const rows=[...document.querySelectorAll('#tbody .tr')];
+    if(e.key==='ArrowDown'||(!inInput&&e.key==='j')){e.preventDefault();bf.sel=Math.min(rows.length-1,bf.sel+1);mark()}
+    else if(e.key==='ArrowUp'||(!inInput&&e.key==='k')){e.preventDefault();bf.sel=Math.max(0,bf.sel-1);mark()}
+    else if(e.key==='Enter'&&rows[bf.sel]){e.preventDefault();const r=rows[bf.sel].dataset.r;bf.open=bf.open===r?'':r;drawBoard()}
+    else if(!inInput&&/^[1-4]$/.test(e.key)){bf.kind=['all','spring','summer','mine'][+e.key-1];sync()}};
+  document.addEventListener('keydown',window._tkeys);
   sync();
+}
+function mark(){const rows=[...document.querySelectorAll('#tbody .tr')];rows.forEach((r,i)=>r.classList.toggle('sel',i===bf.sel));const s=rows[bf.sel];if(s)s.scrollIntoView({block:'nearest'})}
+function trow(x,ph,i){
+  let d,sub,st,cls;
+  if(ph.col==='soon'){const n=days(ph.d);d=(ph.est?'~':'')+MON(ph.d);sub=n<=1?(n===1?'TOMORROW':'TODAY'):'IN '+n+'D';st='◆ SOON';cls='sn'}
+  else if(ph.col==='open'){cls='up';st='▲ OPEN';if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'LAST DAY':'CLOSES IN '+n+'D'}else{d=MON(pd(x.o));sub='OPENED · ROLLING'}}
+  else{cls='dn';st='▼ CLOSED';d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase();sub='NEXT ROUND'}
+  const s=my[x.id]||'',op=bf.open===x.id,link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`;
+  const line=ph.col==='soon'?(ph.est?`Likely opens ${sd(ph.d,1)}, estimated from last year’s date.`:`Opens ${sd(ph.d,1)}.`):ph.col==='open'?(ph.d?`Open now. Closes ${sd(ph.d,1)}.`:`Opened ${sd(pd(x.o),1)}. No deadline published, and places can fill early.`):`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Next round expected around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`;
+  return `<div class="tr ${cls}${i===bf.sel?' sel':''}${op?' op':''}${s?' t':''}" role="row" data-r="${x.id}" data-i="${i}" tabindex="-1">
+   <span class="n">${String(i+1).padStart(3,'0')}</span><span class="f">${logo(x)}<b>${esc(x.f)}</b></span><span class="p">${esc(x.n)}</span><span class="ty">${x.p==='summer'?'SUMMER':'SPRING'}${x.y?' <em>1Y</em>':''}</span><span class="se">${x.s}</span><span class="d">${d}<small>${sub}</small></span><span class="st">${st}</span><span class="my">${s?'■':'□'}</span></div>
+   ${op?`<div class="tx"><p>${esc(x.f)} · ${esc(x.n)} · ${SEC[x.s]}${x.y?' · first years can apply':''}</p><p class="ln">${line}</p>
+   <div class="acts"><a class="kc on" href="${link}" target="_blank" rel="noopener">${x.u?'APPLY':'FIND IT'} ↗</a><a class="kc" href="/internships/${x.id}/">DETAILS</a>${ph.col==='soon'?`<a class="kc" href="/internships/${x.id}/opens.ics" download>+ REMINDER</a>`:''}<button class="kc" type="button" data-add="${esc(x.f)}">+ OUTREACH</button>
+   <select data-id="${x.id}" aria-label="My status"><option value="">MY STATUS…</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select></div></div>`:''}`;
 }
 function drawBoard(){
   const q=bf.q.trim().toLowerCase();
-  const rows=boardData().filter(({x})=>(bf.kind==='all'||x.p===bf.kind)&&(!bf.sec||(bf.sec==='mine'?my[x.id]:x.s===bf.sec))&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
-  const COLS=[['soon','Opening soon'],['open','Open now'],['closed','Closed']];
-  const sorters={soon:(a,b)=>a.ph.d-b.ph.d,open:(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o),closed:(a,b)=>a.ph.next-b.ph.next};
-  const bd=$('#board');bd.dataset.show=bf.show;
-  bd.innerHTML=COLS.map(([k,name])=>{const l=rows.filter(r=>r.ph.col===k).sort(sorters[k]);
-    return `<section class="colm ${k}${k===bf.show?' on':''}" aria-label="${name}"><div class="colh"><span class="lamp"></span><b>${name}</b><span class="n">${String(l.length).padStart(2,'0')}</span></div><ul class="rows">${l.map(r=>rowHtml(r.x,r.ph)).join('')||'<li class="empty">Nothing here</li>'}</ul></section>`}).join('');
-  document.querySelectorAll('#btabs button').forEach(b=>{const n=rows.filter(r=>r.ph.col===b.dataset.c).length;b.textContent=({soon:'Soon',open:'Open',closed:'Closed'})[b.dataset.c]+' '+n});
+  const rows=boardData().filter(({x,ph})=>(bf.kind==='all'||(bf.kind==='mine'?my[x.id]:x.p===bf.kind))&&(!bf.sec||x.s===bf.sec)&&(bf.st==='all'||ph.col===bf.st)&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
+  const G=[['open','▲ OPEN NOW','up',(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o)],['soon','◆ OPENING SOON','sn',(a,b)=>a.ph.d-b.ph.d],['closed','▼ CLOSED · BACK NEXT CYCLE','dn',(a,b)=>a.ph.next-b.ph.next]];
+  let i=0,html='';
+  for(const[k,name,c,sort] of G){const l=rows.filter(r=>r.ph.col===k).sort(sort);if(!l.length)continue;html+=`<div class="tg ${c}">${name} <b>${l.length}</b></div>`+l.map(r=>trow(r.x,r.ph,i++)).join('')}
+  $('#tbody').innerHTML=html||`<div class="tnone">NO MATCHES. TRY ANOTHER FIRM OR FILTER.</div>`;
+  if(bf.open){const el=document.querySelector('.tr.op');if(el)el.scrollIntoView({block:'nearest'})}
 }
 function nextOpenings(n){return boardData().filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,n)}
 const nextList=l=>`<div class="nextl">${l.map(({x,ph})=>`<a href="#internships"><span class="dt">${sd(ph.d)}<small>${ph.est?'likely':'confirmed'}</small></span><div><b>${esc(x.f)}</b><span>${esc(x.n)}</span></div><span class="kind">${x.p==='summer'?'Summer':'Spring week'}</span></a>`).join('')||'<p class="empty">Nothing scheduled in the next four months.</p>'}</div>`;
@@ -825,7 +954,7 @@ function results(){const t=q.value.trim().toLowerCase();const l=A.filter(a=>!t||
   qr.innerHTML=l.length?l.map(a=>`<a href="/articles/${a.id}/"><b>${a.title}</b><span>${catOf(a.cat).name}, ${a.mins} min read</span></a>`).join(''):'<div class="none">No articles match that yet.</div>';}
 $('#openFind').onclick=openFind;q.addEventListener('input',results);
 find.addEventListener('click',e=>{if(e.target===find||e.target.closest('#qr a'))find.hidden=true});
-document.addEventListener('keydown',e=>{if(e.key==='/'&&find.hidden&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openFind()}else if(e.key==='Escape')find.hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.getElementById('term')&&find.hidden&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();openFind()}else if(e.key==='Escape')find.hidden=true});
 
 /* reading progress */
 const bar=$('#bar');

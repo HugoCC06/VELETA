@@ -378,6 +378,30 @@ ${shareHtml(url, title)}
 }
 
 /* ---------- RSS feed and llms.txt ---------- */
+function calendarFeeds() { /* subscribable feeds: every opening (and deadline) in the next year */
+  const t = new Date(new Date().toISOString().slice(0, 10)), ymd = dt => dt.toISOString().slice(0, 10).replace(/-/g, '');
+  const tx = v => String(v).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
+  const fold = l => { const o = []; while (l.length > 74) { o.push(l.slice(0, 74)); l = ' ' + l.slice(74); } o.push(l); return o.join('\r\n'); };
+  const ev = (x, d, kind) => {
+    const what = x.p === 'summer' ? 'summer internship' : 'spring week', end = new Date(d.getTime() + DAY), url = `${SITE}/internships/${x.id}/`;
+    const sum = kind === 'open' ? `${x.f} ${what} opens${x.est ? ' (estimate)' : ''}` : `${x.f} ${what} closes`;
+    return ['BEGIN:VEVENT', `UID:${x.id}-${kind}-${ymd(d)}@veletafinance.com`, `DTSTAMP:${ymd(t)}T000000Z`, `DTSTART;VALUE=DATE:${ymd(d)}`, `DTEND;VALUE=DATE:${ymd(end)}`,
+      `SUMMARY:${tx(sum)}`, `DESCRIPTION:${tx(x.n + '. Dates and application link: ' + url)}`, `URL:${url}`,
+      'BEGIN:VALARM', 'TRIGGER:-P1D', 'ACTION:DISPLAY', `DESCRIPTION:${tx(kind === 'open' ? x.f + ' applications open tomorrow' : x.f + ' applications close tomorrow')}`, 'END:VALARM', 'END:VEVENT'].map(fold).join('\r\n');
+  };
+  const build = (list, name) => ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Veleta Finance//Internships//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    `X-WR-CALNAME:${name}`, 'X-WR-TIMEZONE:Europe/London', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D'].concat(list.flatMap(x => {
+      const ph = phase(x, t), out = [];
+      if (ph.col === 'soon') out.push(ev(Object.assign({}, x, { est: ph.est }), ph.d, 'open'));
+      else if (ph.col === 'closed') out.push(ev(Object.assign({}, x, { est: 1 }), ph.next, 'open'));
+      else if (ph.d) out.push(ev(x, ph.d, 'close'));
+      return out;
+    }), ['END:VCALENDAR']).join('\r\n') + '\r\n';
+  write('calendar/all.ics', build(IN, 'UK finance internships · Veleta'));
+  write('calendar/spring.ics', build(IN.filter(x => x.p === 'spring'), 'UK spring weeks · Veleta'));
+  write('calendar/summer.ics', build(IN.filter(x => x.p === 'summer'), 'UK summer internships · Veleta'));
+}
+
 function feeds() {
   const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const items = A.slice(0, 30).map(a => `<item><title>${x(strip(a.title))}</title><link>${SITE}/articles/${a.id}/</link><guid>${SITE}/articles/${a.id}/</guid><pubDate>${pd(a.date).toUTCString()}</pubDate><description>${x(strip(a.dek))}</description></item>`).join('\n');
@@ -397,6 +421,7 @@ const rows = internshipPages();
 articlePages();
 const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages());
 feeds();
+calendarFeeds();
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 const urls = ['/', '/internships/'].concat(extra, IN.map(x => `/internships/${x.id}/`), A.map(a => `/articles/${a.id}/`));
 const lastmod = new Date().toISOString().slice(0, 10);

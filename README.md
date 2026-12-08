@@ -30,3 +30,9 @@ Each programme and firm page uses its own preview image from `assets/og/p/` and 
 ## Search engines
 
 Google Search Console is set up for veletafinance.com. After each push, the publish workflow also submits every page to IndexNow (Bing, Yandex and others) using the key file in the site root.
+
+## Calendar feeds and logos
+
+`build.js` writes subscribable calendars to `/calendar/all.ics`, `/calendar/spring.ics` and `/calendar/summer.ics` (openings, plus deadlines for open programmes). The board links to them for Google and Apple Calendar; subscribers get updates whenever the site rebuilds.
+
+`tools/fetch-logos.js` runs in the publish workflow and saves small firm icons to `/assets/logos/`. Domains live in `tools/logos.json`; when a new firm is added to `internships.js`, add its domain there. Firms without an icon show their initials.

@@ -1,6 +1,80 @@
 /* Veleta Finance articles. Add a new article by copying an entry. */
 window.VELETA_ARTICLES=[
 
+{id:'how-to-get-a-spring-week',cat:'careers',date:'2026-12-08',
+title:'How to get a spring week: a practical guide for first-years',
+dek:'Spring weeks are the easiest way into a finance summer internship. Here is how to pick them, apply early and stand out.',
+body:`<p>A spring week is a short insight programme, usually a few days around the Easter break, run by banks, asset managers, hedge funds and trading firms for students early in their degree. You shadow teams, sit through presentations, work on a small case and meet people across the firm. For many students it is the first real look inside the industry.</p>
+<p>It is also a recruiting tool. Many firms use their spring week to spot students they want back for a summer internship the following year, and some fast-track strong attendees straight into later interview rounds. That is why competition is fierce, and why applying well matters more than applying everywhere.</p>
+<h2>Who can apply</h2>
+<p>Most UK spring weeks are aimed at first-year undergraduates on a three-year degree, or second-years on a four-year course. Some are open to any year, and a growing number are run for specific groups, such as women in finance or students from under-represented backgrounds. Your degree subject rarely matters. Read each firm's eligibility before you start, because applying for a programme you cannot join wastes an application slot you might need elsewhere.</p>
+<h2>Apply in the first weeks, not before the deadline</h2>
+<p>The biggest mistake first-years make is treating the closing date as the target. Many firms review applications on a rolling basis and close early once they have enough strong candidates. Most UK finance spring weeks open between September and January, so the work starts in your first term.</p>
+<p>The practical answer is to know the opening dates in advance. Our <a href="/spring-weeks/">spring weeks page</a> lists every programme we track with its opening date, and each one has an add-to-calendar button so you get a reminder the day before applications open.</p>
+<h2>Choose a spread of firms</h2>
+<p>Apply across different types of firm rather than ten investment banks. A sensible mix might include a few large banks, a couple of advisory boutiques, an asset manager and, if you like maths, a trading firm. It improves your odds and helps you work out which part of finance actually suits you. If you are not sure what the differences are, start with <a href="/articles/ib-vs-am-vs-pe/">investment banking vs asset management vs private equity</a>.</p>
+<h2>What the application looks like</h2>
+<ul><li><b>Online form and CV.</b> Keep your CV to one page and lead with what you have done: jobs, societies, projects, competitions. See <a href="/articles/finance-cv/">how to write a finance CV</a>.</li><li><b>Motivation questions.</b> Usually "why finance?" and "why this firm?" in a few hundred words.</li><li><b>Online tests or a game-based assessment.</b> Practise numerical and logical reasoning beforehand.</li><li><b>A video interview.</b> Recorded answers to short questions, often with a minute or two each.</li></ul>
+<h2>Make "why this firm?" specific</h2>
+<p>Generic answers are the fastest way out. Mention something you can only say about that firm: a division you want to see, a deal or market story you followed, or a conversation with someone who works there. A short, polite message to a junior employee on LinkedIn before you apply often gives you exactly that detail.</p>
+<h2>Keep track of everything</h2>
+<p>By December you may have a dozen applications in different stages. Use the <a href="/#internships">internship board</a> to mark each one as applied, test, interview or offer, and the <a href="/#outreach">outreach tracker</a> to log who you have contacted and when to follow up.</p>
+<div class="note"><b>The short version</b>Check opening dates now, apply in the first week a programme opens, spread your applications across firm types and make every "why this firm?" answer specific.</div>`},
+
+{id:'finance-recruitment-timeline-uk',cat:'careers',date:'2026-12-08',
+title:'The UK finance recruitment calendar: when spring weeks and internships open',
+dek:'Finance hires a year ahead. Here is roughly when each type of programme opens, and what to do in each month of the cycle.',
+body:`<p>Finance recruitment runs on a different clock from the rest of the graduate market. Firms fill summer internships the autumn before, and those internships feed most graduate jobs. If you wait until the year you want to start, you have usually missed it.</p>
+<p>Dates move a little every year and vary by firm, so treat this as a map of the usual pattern rather than a set of fixed deadlines. For the current dates of each programme, use the <a href="/#internships">live internship board</a>.</p>
+<h2>Summer before: trading firms and some hedge funds</h2>
+<p>Quantitative trading firms and several hedge funds open their summer internships earliest, often in the spring or summer of the year before. If you are interested in trading, check these in the months before the new academic year begins.</p>
+<h2>August to October: most summer internships</h2>
+<p>Most investment bank and boutique summer internships open between August and October, aimed at penultimate-year students. Many review applications as they arrive, so the strongest position is to apply in the first few weeks. Some boutiques recruit a little later, into November and beyond.</p>
+<h2>September to January: spring weeks</h2>
+<p>Spring weeks for first-years mostly open between September and January, with a handful opening earlier. They are short insight programmes held around Easter, and many lead into the following summer's internship process. See every one on our <a href="/spring-weeks/">spring weeks page</a>.</p>
+<h2>Winter and spring: interviews and assessment centres</h2>
+<p>From late autumn onwards, applications turn into online tests, video interviews, interviews and assessment centres. If you are invited to one, read <a href="/articles/superdays-assessment-centres/">how superdays and assessment centres work</a>.</p>
+<h2>All year: networking and off-cycle roles</h2>
+<p>Networking does not have a season. Cold emails and coffee chats work best when they come before an application, not after it. Smaller firms also hire off-cycle interns at other times of year. Our guide to <a href="/articles/cold-email-boutiques/">cold emailing boutiques</a> covers how to approach them.</p>
+<h2>A simple plan by year</h2>
+<ul><li><b>First year:</b> apply to spring weeks from September, build your CV through societies and part-time work, and start talking to people in the industry.</li><li><b>Penultimate year:</b> apply to summer internships from August, prepare technical questions over the summer, and track every application.</li><li><b>Final year:</b> convert your internship into an offer, or apply to graduate programmes and off-cycle roles if you need to.</li></ul>
+<div class="note"><b>Tip</b>Every programme page on Veleta has an add-to-calendar button for its opening date, so you can set up the whole cycle in a few minutes.</div>`},
+
+{id:'spring-week-vs-summer-internship',cat:'careers',date:'2026-12-08',
+title:'Spring week vs summer internship: what is the difference?',
+dek:'They sound similar but do different jobs. Here is who each one is for, what you do on them and how they connect.',
+body:`<p>Students often use "spring week" and "summer internship" as if they were the same thing at different times of year. They are not. They are aimed at different students, last very different lengths of time and lead to different outcomes.</p>
+<table><thead><tr><th></th><th>Spring week</th><th>Summer internship</th></tr></thead><tbody>
+<tr><td>Who it is for</td><td>Mostly first-years</td><td>Mostly penultimate-years</td></tr>
+<tr><td>Length</td><td>A few days to a week, usually around Easter</td><td>Usually around eight to twelve weeks</td></tr>
+<tr><td>What you do</td><td>Presentations, shadowing, a small case or project</td><td>Real work in one team, often on live deals or portfolios</td></tr>
+<tr><td>Paid?</td><td>Varies by firm</td><td>Usually yes</td></tr>
+<tr><td>What it can lead to</td><td>A fast-track or interview for next year's internship</td><td>A graduate job offer</td></tr>
+</tbody></table>
+<h2>Why spring weeks matter more than they look</h2>
+<p>A few days of presentations can seem minor, but many firms treat their spring week as the first stage of internship recruitment. Doing well can mean skipping early rounds the following year. Even without a fast-track, you come away with a much better answer to "why this firm?" and a few names to stay in touch with.</p>
+<h2>Why summer internships are the main event</h2>
+<p>Most finance graduate hiring happens through summer internships. Interns who perform well are often offered a full-time role before they start their final year, which is why the internship application cycle in your penultimate year matters so much.</p>
+<h2>Can you skip the spring week?</h2>
+<p>Yes. Plenty of people get summer internships without one, especially at boutiques and asset managers. A spring week helps, but a strong CV, good networking and early applications matter more.</p>
+<p>To see which programmes are open right now, browse <a href="/spring-weeks/">spring weeks</a> and <a href="/summer-internships/">summer internships</a>, or look up a specific firm on our <a href="/firms/">firms page</a>.</p>`},
+
+{id:'why-this-firm-answer',cat:'careers',date:'2026-12-08',
+title:'How to answer "why this firm?" without repeating the website',
+dek:'Every application asks it and most answers sound the same. A simple structure that makes yours specific.',
+body:`<p>"Why do you want to work here?" appears on almost every finance application and in almost every interview. Recruiters read hundreds of answers that say the firm is a "global leader" with a "collaborative culture". Those answers are not wrong, they are just interchangeable, so they earn you nothing.</p>
+<p>A good answer contains at least one thing that would not make sense if you swapped in a competitor's name.</p>
+<h2>A three-part structure</h2>
+<ol><li><b>What the firm does that you care about.</b> A business line, sector team, type of client or strategy. Be precise: "the restructuring team" is better than "investment banking".</li><li><b>Evidence that you looked closely.</b> A deal, fund, research piece, event or conversation, and what you took from it.</li><li><b>Why it fits you.</b> Link it to something you have done or want to learn, in one or two sentences.</li></ol>
+<h2>Where to find the specific detail</h2>
+<ul><li><b>People who work there.</b> A short message to an analyst asking for ten minutes is the best source. See our guide to <a href="/articles/networking-in-finance/">networking in finance</a>.</li><li><b>Recent news.</b> Deals the firm advised on, funds it launched, results it reported.</li><li><b>Society events and presentations.</b> Note who spoke and what they said.</li><li><b>The programme itself.</b> Rotations, training, team structure, where it runs.</li></ul>
+<h2>An example</h2>
+<p>Weak: "I want to join because you are a leading global bank with a strong culture of teamwork."</p>
+<p>Stronger: "I want to work in your consumer M&amp;A team. I followed your advisory role on a recent retail acquisition and read your analysts' notes on the sector, and when I spoke to a second-year analyst she described how much client contact juniors get on smaller deals. That is the environment I want to learn in."</p>
+<p>The stronger version is not longer because it is padded. It is longer because every sentence carries a specific fact.</p>
+<div class="note"><b>Before you write it</b>Check when the firm's programmes open on its <a href="/firms/">firm page</a>, then spend twenty minutes finding one detail you can only say about them.</div>`},
+
+
 {id:'index-funds-vs-stock-picking',cat:'investing',date:'2026-12-05',lead:true,
 title:'Why most investors should own the index, and when picking stocks still makes sense',
 dek:'The evidence on active funds is brutal. That does not make stock research pointless. It changes what research is for.',

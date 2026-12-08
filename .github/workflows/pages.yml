@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 5 * * *"   # rebuild daily so open/closed statuses on the static pages stay current
+    - cron: "40 7 * * *"   # rebuild daily (after the Payday and Paperhands data refreshes) so statuses and app data stay current
   workflow_dispatch:
 
 permissions:
@@ -27,6 +27,15 @@ jobs:
       - run: node build.js
       - run: node tools/fetch-logos.js
         continue-on-error: true
+      - uses: actions/checkout@v4
+        with:
+          repository: HugoCC06/paperhands
+          path: apps/paperhands
+      - uses: actions/checkout@v4
+        with:
+          repository: HugoCC06/divweb
+          path: apps/divweb
+      - run: node tools/embed-apps.js apps/paperhands apps/divweb
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -423,7 +423,7 @@ const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(row
 feeds();
 calendarFeeds();
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
-const urls = ['/', '/internships/'].concat(extra, IN.map(x => `/internships/${x.id}/`), A.map(a => `/articles/${a.id}/`));
+const urls = ['/', '/internships/', '/paperhands/', '/payday/'].concat(extra, IN.map(x => `/internships/${x.id}/`), A.map(a => `/articles/${a.id}/`));
 const lastmod = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 write('urls.txt', urls.map(u => SITE + u).join('\n') + '\n');

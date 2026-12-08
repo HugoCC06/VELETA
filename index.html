@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Veleta Finance</title>
-<meta name="description" content="Investing, stocks, ETFs, dividends, venture capital, startups, personal finance and finance careers.">
+<meta name="description" content="Investing explained clearly, plus opening dates and deadlines for UK finance internships and spring weeks.">
+<link rel="canonical" href="https://veletafinance.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Veleta Finance">
+<meta property="og:title" content="Veleta Finance">
+<meta property="og:description" content="Investing explained clearly, plus opening dates and deadlines for UK finance internships and spring weeks.">
+<meta property="og:url" content="https://veletafinance.com/">
+<meta property="og:image" content="https://veletafinance.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -356,6 +365,7 @@ button,input,select{font:inherit;color:inherit}
 .rx .acts{display:flex;gap:8px;flex-wrap:wrap}
 .rx select,.rx a,.rx button{font:600 12.5px Inter,sans-serif;height:32px;border-radius:8px;border:1px solid #2c3d45;background:#121b20;color:var(--txt);padding:0 11px;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
 .rx a{background:var(--amber);border-color:var(--amber);color:#111}
+.rx a.more{background:#121b20;border-color:#2c3d45;color:var(--txt)}
 .rx a:hover{filter:brightness(1.08)}
 .rx button:hover,.rx select:hover{border-color:var(--dim)}
 .empty{font-size:13px;color:var(--soft);padding:22px 18px;text-align:center}
@@ -697,7 +707,7 @@ function rowHtml(x,ph){
   else{d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase().replace(' ','·');sub='next round';line=`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Last opened ${sd(pd(x.o),1)}, so the next round should open around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`}
   const link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`,s=my[x.id]||'',op=bf.open===x.id;
   return `<li class="r${s?' t':''}"><button class="rh" type="button" data-r="${x.id}" aria-expanded="${op}"><span class="d">${d}<small>${sub}</small></span><span class="nm"><b>${esc(x.f)}</b><i>${esc(x.n)}</i></span><span class="k">${x.p==='summer'?'SUMMER':'SPRING'}</span></button>
-  <div class="rx"${op?'':' hidden'}><p>${line} ${SEC[x.s]}${x.y?' · first years can apply':''}.</p><div class="acts"><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><select data-id="${x.id}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><button type="button" data-add="${esc(x.f)}">Add to outreach</button></div></div></li>`;
+  <div class="rx"${op?'':' hidden'}><p>${line} ${SEC[x.s]}${x.y?' · first years can apply':''}.</p><div class="acts"><a href="${link}" target="_blank" rel="noopener">${x.u?'Apply':'Find it'} ↗</a><select data-id="${x.id}" aria-label="My status for ${esc(x.f)}"><option value="">My status</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select><a class="more" href="/internships/${x.id}/">Details</a><button type="button" data-add="${esc(x.f)}">Add to outreach</button></div></div></li>`;
 }
 function boardData(){return IN.map(x=>({x,ph:phase(x)}))}
 function board(){

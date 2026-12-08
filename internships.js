@@ -33,8 +33,6 @@ const out=[];
 function R(f,n,s,p,o,c,e,y,u){out.push({id:(f+'-'+n).toLowerCase().replace(/[^a-z0-9]+/g,'-'),f,n,s,p,o,c:c||'',e:e||0,y:y||0,u:u||U[f]||''})}
 
 /* ---------- Summer internships 2027 (applications opened in 2026) ---------- */
-R('Point72','Academy Investment Summer Internship 2027','HF','summer','2026-03-02');
-R('Capula Investment Management','Trading & Research Summer Internship 2027','HF','summer','2026-04-03');
 R('Citadel','2027 Associate Intern','HF','summer','2026-05-21');
 R('Citadel Securities','Trading & Quant Internship 2027','MT','summer','2026-05-21');
 R('D.E. Shaw','Trader/Analyst Intern, London','HF','summer','2026-06-01');

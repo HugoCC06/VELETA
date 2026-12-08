@@ -2,11 +2,14 @@
 
 A finance blog covering investing, stocks, ETFs, dividends, venture capital, startups, personal finance, finance careers and stock research.
 
-The site has two sections, **Invest** (articles and calculators) and **Careers** (internship board, outreach tracker and career articles). It is three files: `index.html` (design and pages), `articles.js` (every article) and `internships.js` (the internship board data). It runs on GitHub Pages with no build step.
+The site has two sections, **Invest** (articles and calculators) and **Careers** (internship board, outreach tracker and career articles).
 
-## Publish on GitHub Pages
+- `index.html` is the interactive site, `articles.js` holds every article and `internships.js` holds the internship board data.
+- `build.js` turns them into real pages Google can index: one page per internship (`/internships/<id>/`), one per article (`/articles/<id>/`), an internships index, `sitemap.xml` and `robots.txt`. It writes everything to `dist/`. Styles for those pages live in `assets/page.css`.
 
-Go to **Settings → Pages**, set the source to **Deploy from a branch**, choose `main` and `/ (root)`, then save. The site appears at `https://hugocc06.github.io/VELETA/`.
+## Publishing (Vercel)
+
+The site is hosted on Vercel at https://veletafinance.com. `vercel.json` tells Vercel to run `node build.js` and serve `dist/` on every push to `main`, so the generated pages rebuild automatically, including after the weekly internship update. To preview locally: `node build.js`, then serve `dist/` (for example `python3 -m http.server -d dist`).
 
 ## Adding an article
 

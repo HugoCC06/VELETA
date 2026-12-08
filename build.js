@@ -59,7 +59,8 @@ function ics(x, d) { /* all-day event on the opening date, with a reminder the d
 function write(rel, html) { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); }
 
 /* ---------- shared page shell ---------- */
-function page({ title, desc, url, body, type = 'website', ld = [] }) {
+function page({ title, desc, url, body, type = 'website', ld = [], img = '' }) {
+  const ogImg = img && fs.existsSync(path.join(ROOT, img)) ? SITE + '/' + img : SITE + '/assets/og.png';
   return `<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -74,7 +75,8 @@ function page({ title, desc, url, body, type = 'website', ld = [] }) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${SITE}${url}">
-<meta property="og:image" content="${SITE}/assets/og.png">
+<meta property="og:image" content="${ogImg}">
+<link rel="alternate" type="application/rss+xml" title="Veleta Finance" href="/feed.xml">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -90,7 +92,7 @@ ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/<
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
 <div><h4>Invest</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
-<div><h4>Careers</h4><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/topics/careers/">Career articles</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/topics/careers/">Career articles</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
 </body>
@@ -146,6 +148,7 @@ ${soon.length ? `<h2 class="sub">Other ${x.p === 'summer' ? 'summer internships'
     if (ph.col === 'soon') write(`internships/${x.id}/opens.ics`, ics(x, ph.d));
     write(`internships/${x.id}/index.html`, page({
       ld: [crumbLd([['Careers', '/#careers'], [x.p === 'summer' ? 'Summer internships' : 'Spring weeks', x.p === 'summer' ? '/summer-internships/' : '/spring-weeks/'], [x.f, `/firms/${firmSlug(x.f)}/`], [name, `/internships/${x.id}/`]])],
+      img: `assets/og/p/${x.id}.jpg`,
       title: `${name}: opening date and deadline | Veleta Finance`,
       desc: `When the ${x.f} ${kind} ${ph.col === 'soon' ? 'opens' : 'opened'}, the closing date, who can apply and where to apply. Updated weekly.`,
       url: `/internships/${x.id}/`, body
@@ -238,7 +241,7 @@ function landingPages(rows) {
 <nav class="crumbs"><a href="/#careers">Careers</a> / ${kind === 'spring' ? 'Spring weeks' : 'Summer internships'}</nav>
 <h1>${c.h1}</h1>
 <p class="dek">${c.dek}</p>
-<div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/${kind === 'spring' ? 'summer-internships' : 'spring-weeks'}/">${kind === 'spring' ? 'Summer internships' : 'Spring weeks'}</a></div>
+<div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/this-week/">Opening this week</a><a class="btn ghost" href="/${kind === 'spring' ? 'summer-internships' : 'spring-weeks'}/">${kind === 'spring' ? 'Summer internships' : 'Spring weeks'}</a></div>
 ${shareHtml(c.url, c.h1)}
 ${groupList(r, 'open', 'Open now', byOpen)}
 ${groupList(r, 'soon', 'Opening soon', bySoon)}
@@ -267,7 +270,7 @@ ${groupList(r, 'soon', 'Opening soon', bySoon)}
 ${groupList(r, 'closed', 'Closed for this cycle', byNext)}
 <div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/firms/">All firms</a></div>
 </div>`;
-    write(url.slice(1) + 'index.html', page({ title: `${f} internships and spring weeks (UK): dates and deadlines | Veleta Finance`, desc: `${f} UK summer internship and spring week opening dates, deadlines and how to apply. Updated every week.`, url, body, ld: [crumbLd([['Careers', '/#careers'], ['Firms', '/firms/'], [f, url]])] }));
+    write(url.slice(1) + 'index.html', page({ img: `assets/og/f/${firmSlug(f)}.jpg`, title: `${f} internships and spring weeks (UK): dates and deadlines | Veleta Finance`, desc: `${f} UK summer internship and spring week opening dates, deadlines and how to apply. Updated every week.`, url, body, ld: [crumbLd([['Careers', '/#careers'], ['Firms', '/firms/'], [f, url]])] }));
   }
   const body = `<div class="wrap narrow">
 <nav class="crumbs"><a href="/#careers">Careers</a> / Firms</nav>
@@ -297,6 +300,94 @@ ${id === 'careers' ? '<div class="cta"><a class="btn" href="/internships/">See U
   return urls;
 }
 
+/* ---------- this week: rebuilt every day ---------- */
+function thisWeekPage(rows) {
+  const t = today(), in7 = new Date(t.getTime() + 7 * DAY), in30 = new Date(t.getTime() + 30 * DAY);
+  const opening = rows.filter(r => r.ph.col === 'soon' && r.ph.d <= in7).sort(bySoon);
+  const closing = rows.filter(r => r.ph.col === 'open' && r.ph.d && r.ph.d <= in7).sort(byOpen);
+  const justOpened = rows.filter(r => r.ph.col === 'open' && (t - pd(r.x.o)) / DAY <= 7).sort((a, b) => pd(b.x.o) - pd(a.x.o));
+  const later = rows.filter(r => r.ph.col === 'soon' && r.ph.d > in7 && r.ph.d <= in30).sort(bySoon);
+  const sec = (title, l, empty) => `<h2 class="sub">${title} <span class="muted">${l.length}</span></h2>${l.length ? `<ul class="plist">${l.map(r => li(r)).join('')}</ul>` : `<p class="muted">${empty}</p>`}`;
+  const wk = `${fmt(t, { year: undefined })} to ${fmt(in7, { year: undefined })}`;
+  const body = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / This week</nav>
+<h1>Finance internships and spring weeks opening this week</h1>
+<p class="dek">What opens, closes and has just opened at UK banks, boutiques, asset managers, hedge funds and trading firms between ${fmt(t, { year: undefined })} and ${fmt(in7, { year: undefined })}. This page updates itself every morning.</p>
+<div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/spring-weeks/">All spring weeks</a></div>
+${shareHtml('/this-week/', `UK finance internships and spring weeks opening this week (${wk})`)}
+${sec('Opening in the next 7 days', opening, 'Nothing we track is expected to open in the next seven days.')}
+${sec('Closing in the next 7 days', closing, 'No published deadlines fall in the next seven days.')}
+${sec('Opened in the last 7 days', justOpened, 'Nothing new opened in the last seven days.')}
+${sec('Coming up in the next 30 days', later, 'Nothing else is expected in the next month.')}
+<p class="muted small disc">Dates marked ~ are estimates based on last year. Always confirm on the firm’s own careers site.</p>
+</div>`;
+  write('this-week/index.html', page({ title: `Finance internships and spring weeks opening this week (UK) | Veleta Finance`, desc: `UK finance spring weeks and summer internships opening and closing this week, updated every morning.`, url: '/this-week/', body, ld: [crumbLd([['Careers', '/#careers'], ['This week', '/this-week/']])] }));
+  return ['/this-week/'];
+}
+
+/* ---------- data piece: when programmes open, by month ---------- */
+function insightPages(rows) {
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const cyc = rows.filter(r => /2027/.test(r.x.n) || pd(r.x.o) < new Date(Date.UTC(2027, 0, 1)) && pd(r.x.o) >= new Date(Date.UTC(2026, 2, 1)));
+  const buckets = {}; // key YYYY-MM
+  for (const r of cyc) { const o = pd(r.x.o), k = `${o.getUTCFullYear()}-${String(o.getUTCMonth() + 1).padStart(2, '0')}`; (buckets[k] = buckets[k] || { summer: 0, spring: 0 })[r.x.p]++; }
+  const keys = Object.keys(buckets).sort();
+  const max = Math.max(...keys.map(k => buckets[k].summer + buckets[k].spring));
+  const W = 720, H = 300, pad = 34, bw = (W - pad * 2) / keys.length;
+  const bars = keys.map((k, i) => { const b = buckets[k], x = pad + i * bw + 6, w = bw - 12, hs = (b.summer / max) * (H - 70), hp = (b.spring / max) * (H - 70), base = H - 34;
+    const [y, m] = k.split('-');
+    return `<rect x="${x}" y="${base - hs}" width="${w}" height="${hs}" rx="3" fill="#2e6f8e"><title>${MON[+m - 1]} ${y}: ${b.summer} summer internships</title></rect><rect x="${x}" y="${base - hs - hp}" width="${w}" height="${hp}" rx="3" fill="#e3120b"><title>${MON[+m - 1]} ${y}: ${b.spring} spring weeks</title></rect><text x="${x + w / 2}" y="${base - hs - hp - 6}" text-anchor="middle" font-size="12" fill="currentColor">${b.summer + b.spring}</text><text x="${x + w / 2}" y="${H - 16}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${MON[+m - 1]}</text><text x="${x + w / 2}" y="${H - 3}" text-anchor="middle" font-size="9" fill="currentColor" opacity=".5">${y.slice(2)}</text>`; }).join('');
+  const chart = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Number of UK finance programmes opening each month" style="width:100%;height:auto;margin:10px 0 6px">${bars}</svg><p class="cap"><span style="color:#2e6f8e">■</span> Summer internships &nbsp; <span style="color:#e3120b">■</span> Spring weeks. Opening month of each programme in the current cycle.</p>`;
+  const med = l => { const d = l.map(r => pd(r.x.o).getTime()).sort((a, b) => a - b); return d.length ? new Date(d[Math.floor(d.length / 2)]) : null; };
+  const summer = cyc.filter(r => r.x.p === 'summer'), spring = cyc.filter(r => r.x.p === 'spring');
+  const share = (l, a, b) => Math.round(100 * l.filter(r => { const o = pd(r.x.o); return o >= a && o < b; }).length / Math.max(1, l.length));
+  const sumAugOct = share(summer, new Date(Date.UTC(2026, 7, 1)), new Date(Date.UTC(2026, 10, 1)));
+  const sumBeforeAug = share(summer, new Date(Date.UTC(2026, 0, 1)), new Date(Date.UTC(2026, 7, 1)));
+  const sprSepDec = share(spring, new Date(Date.UTC(2026, 8, 1)), new Date(Date.UTC(2027, 0, 1)));
+  const sectorRows = Object.keys(SEC).map(k => { const l = summer.filter(r => r.x.s === k); const m = med(l); return l.length ? `<tr><td>${SEC[k]}</td><td class="n">${l.length}</td><td>${m ? fmt(m, { day: undefined }) : '-'}</td></tr>` : ''; }).join('');
+  const earliest = summer.slice().sort((a, b) => pd(a.x.o) - pd(b.x.o)).slice(0, 5);
+  const url = '/insights/when-finance-internships-open/';
+  const title = 'When do UK finance internships open? We tracked ' + cyc.length + ' programmes';
+  const body = `<article class="wrap narrow">
+<nav class="crumbs"><a href="/topics/careers/">Careers</a> / Insights</nav>
+<p class="kicker">Data</p>
+<h1>${title}</h1>
+<p class="dek">The opening dates of ${summer.length} summer internships and ${spring.length} spring weeks at UK banks, boutiques, asset managers, hedge funds and trading firms, month by month.</p>
+<p class="meta">By Veleta Research · Updated ${fmt(pd(CHECKED))}</p>
+<div class="prose">
+<p>Finance recruits a year ahead, but the exact timing varies a lot by firm and by type of programme. We tracked the opening date of every programme on our <a href="/#internships">internship board</a> for the current cycle. Here is what the calendar looks like.</p>
+${chart}
+<h2>The key numbers</h2>
+<ul><li><b>${sumAugOct}%</b> of summer internships opened between August and October.</li><li><b>${sumBeforeAug}%</b> opened before August, almost all at hedge funds, trading firms and other buy-side investors.</li><li><b>${sprSepDec}%</b> of spring weeks opened between September and December.</li></ul>
+<h2>Summer internships by sector</h2>
+<table><thead><tr><th>Sector</th><th class="n">Programmes</th><th>Typical opening month</th></tr></thead><tbody>${sectorRows}</tbody></table>
+<p class="cap">Typical opening month is the median opening date for each sector.</p>
+<h2>The earliest openers</h2>
+<p>The buy side moves first: hedge funds, trading firms and private capital firms often open months before the banks. These were the earliest summer internships to open this cycle:</p>
+<ul>${earliest.map(r => `<li><a href="/internships/${r.x.id}/">${esc(r.x.f)}</a>: ${fmt(pd(r.x.o))}</li>`).join('')}</ul>
+<h2>What this means if you are applying</h2>
+<p>Many programmes review applications as they arrive and close early, so the opening date matters more than the deadline. Have your CV ready by the summer before you apply, and add the dates you care about to your calendar from each <a href="/firms/">firm page</a>.</p>
+<h2>How we collected this</h2>
+<p>Opening dates come from firms’ careers pages and public trackers, and are checked every week. Where a firm had not yet announced a date, we used last year’s date as an estimate. The numbers on this page update automatically as dates are confirmed.</p>
+</div>
+${shareHtml(url, title)}
+<div class="cta"><a class="btn" href="/this-week/">See what opens this week</a><a class="btn ghost" href="/spring-weeks/">All spring weeks</a></div>
+</article>`;
+  write(url.slice(1) + 'index.html', page({ title: `${title} | Veleta Finance`, desc: `${sumAugOct}% of UK finance summer internships open between August and October. Month-by-month opening dates for ${cyc.length} programmes.`, url, body, type: 'article', ld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: CHECKED, dateModified: CHECKED, author: { '@type': 'Organization', name: 'Veleta Finance' }, publisher: { '@type': 'Organization', name: 'Veleta Finance' } }] }));
+  return [url];
+}
+
+/* ---------- RSS feed and llms.txt ---------- */
+function feeds() {
+  const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const items = A.slice(0, 30).map(a => `<item><title>${x(strip(a.title))}</title><link>${SITE}/articles/${a.id}/</link><guid>${SITE}/articles/${a.id}/</guid><pubDate>${pd(a.date).toUTCString()}</pubDate><description>${x(strip(a.dek))}</description></item>`).join('\n');
+  write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Veleta Finance</title><link>${SITE}/</link><description>Investing explained clearly, plus UK finance internship and spring week dates.</description><language>en-gb</language>\n${items}\n</channel></rss>\n`);
+  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
+}
+
+/* ---------- IndexNow key (lets Bing and others be told about new pages) ---------- */
+const INDEXNOW_KEY = 'a7c3e9f15b2d4c86b0e4f9a1d3c5e7b2';
+
 /* ---------- run ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT);
@@ -304,9 +395,12 @@ for (const f of ['index.html', 'articles.js', 'internships.js', 'CNAME'].filter(
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 const rows = internshipPages();
 articlePages();
-const extra = [].concat(landingPages(rows), firmPages(rows), topicPages());
+const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages());
+feeds();
+write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 const urls = ['/', '/internships/'].concat(extra, IN.map(x => `/internships/${x.id}/`), A.map(a => `/articles/${a.id}/`));
 const lastmod = new Date().toISOString().slice(0, 10);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+write('urls.txt', urls.map(u => SITE + u).join('\n') + '\n');
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${urls.length} pages into dist/ (${IN.length} internships, ${A.length} articles).`);

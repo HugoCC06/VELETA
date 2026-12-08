@@ -22,3 +22,11 @@ Open `articles.js`, copy an existing entry and change `id`, `cat`, `date`, `titl
 Open `internships.js` and add or edit an `R(...)` line: firm, programme, sector (`IB`, `AM`, `HF`, `PC`, `MT`), kind (`summer` or `spring`), opening date, closing date (or `''`), `1` if the opening date is an estimate, `1` if first years can apply, and an optional careers-page link. The board sorts programmes into Opening soon, Open and Closed from today's date, so you only need to update dates once a year. Change `VELETA_CHECKED` when you re-check them.
 
 Visitors' statuses on the board and their outreach tracker entries are stored in their own browser only.
+
+## Link-preview images
+
+Each programme and firm page uses its own preview image from `assets/og/p/` and `assets/og/f/` (pages without one fall back to `assets/og.png`). To make images for new programmes, run `python3 tools/og/gen.py` from the repo root (needs Python Playwright).
+
+## Search engines
+
+Google Search Console is set up for veletafinance.com. After each push, the publish workflow also submits every page to IndexNow (Bing, Yandex and others) using the key file in the site root.

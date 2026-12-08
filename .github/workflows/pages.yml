@@ -37,3 +37,24 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # tell Bing, Yandex and other IndexNow search engines about the pages after each publish
+    needs: deploy
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node build.js
+      - name: Submit URLs to IndexNow
+        run: |
+          node -e '
+          const fs=require("fs");
+          const key=fs.readdirSync("dist").find(f=>/^[a-f0-9]{32}\.txt$/.test(f)).slice(0,-4);
+          const urlList=fs.readFileSync("dist/urls.txt","utf8").trim().split("\n").slice(0,10000);
+          fetch("https://api.indexnow.org/indexnow",{method:"POST",headers:{"Content-Type":"application/json; charset=utf-8"},
+            body:JSON.stringify({host:"veletafinance.com",key,keyLocation:`https://veletafinance.com/${key}.txt`,urlList})})
+          .then(r=>{console.log("IndexNow status",r.status);}).catch(e=>console.log("IndexNow error",e.message));'

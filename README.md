@@ -13,19 +13,27 @@ The site is published at https://veletafinance.com by GitHub Pages. The workflow
 
 To preview locally: `node build.js`, then serve `dist/` (for example `python3 -m http.server -d dist`).
 
+## Interview question bank
+
+`interview.js` holds the interview questions (`VELETA_IQ`) and their topics (`VELETA_IQ_CATS`). `build.js` turns them into `/interview-questions/` and one page per topic, with FAQ structured data and a practice mode. To add a question, copy an entry and set `c` (topic id), `l` (1 basic, 2 intermediate, 3 hard), `q` and `a`.
+
+## Renamed programmes
+
+`redirects.json` maps old programme ids to their current pages. `build.js` writes a small redirect page for each, so old links and Google results keep working. Add an entry whenever a programme's id changes.
+
 ## Adding an article
 
 Open `articles.js`, copy an existing entry and change `id`, `cat`, `date`, `title`, `dek` and `body`. `cat` must be one of: investing, stocks, research, etfs, dividends, vc, startups, personal-finance, careers. Articles are sorted by date automatically and reading time is calculated from the word count.
 
 ## Updating the internship board
 
-Open `internships.js` and add or edit an `R(...)` line: firm, programme, sector (`IB`, `AM`, `HF`, `PC`, `MT`), kind (`summer` or `spring`), opening date, closing date (or `''`), `1` if the opening date is an estimate, `1` if first years can apply, and an optional careers-page link. The board sorts programmes into Opening soon, Open and Closed from today's date, so you only need to update dates once a year. Change `VELETA_CHECKED` when you re-check them.
+Open `internships.js` and add or edit an `R(...)` line: firm, programme, sector (`IB`, `AM`, `HF`, `PC`, `MT`), kind (`summer` or `spring`), opening date, closing date (or `''`), `1` if the opening date is an estimate, `1` if first years can apply, the link, last cycle's opening date, the link type (`apply` for a direct application page, `page` for the firm's student careers page) and any eligibility note (for example `Women`). The board sorts programmes into Opening soon, Open and Closed from today's date, so you only need to update dates once a year. Change `VELETA_CHECKED` when you re-check them.
 
 Visitors' statuses on the board and their outreach tracker entries are stored in their own browser only.
 
 ## Link-preview images
 
-Each programme and firm page uses its own preview image from `assets/og/p/` and `assets/og/f/` (pages without one fall back to `assets/og.png`). To make images for new programmes, run `python3 tools/og/gen.py` from the repo root (needs Python Playwright).
+Each programme and firm page uses its own preview image from `assets/og/p/` and `assets/og/f/` (pages without one fall back to `assets/og.png`). To make images for new programmes, run `python3 tools/og/gen.py` from the repo root (needs Python Playwright). Article images live in `assets/og/a/`; run `python3 tools/og/gen_articles.py` after adding articles (it only makes the missing ones).
 
 ## Search engines
 

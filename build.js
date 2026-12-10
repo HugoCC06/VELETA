@@ -453,6 +453,18 @@ ${practice}<section class="iqs" data-cat="${esc(c.name)}">${list.map(qHtml).join
   return out;
 }
 
+
+/* ---------- redirects for programme pages that were renamed (keeps old links and Google results working) ---------- */
+function redirectPages() {
+  const f = path.join(ROOT, 'redirects.json');
+  if (!fs.existsSync(f)) return;
+  const R = JSON.parse(fs.readFileSync(f, 'utf8'));
+  for (const [oldId, to] of Object.entries(R)) {
+    if (IN.some(x => x.id === oldId)) continue;
+    write(`internships/${oldId}/index.html`, `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Moved | Veleta Finance</title><link rel="canonical" href="${SITE}${to}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head><body><p>This page has moved to <a href="${to}">${SITE}${to}</a>.</p></body></html>`);
+  }
+}
+
 /* ---------- IndexNow key (lets Bing and others be told about new pages) ---------- */
 const INDEXNOW_KEY = 'a7c3e9f15b2d4c86b0e4f9a1d3c5e7b2';
 
@@ -466,6 +478,7 @@ articlePages();
 const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages());
 feeds();
 calendarFeeds();
+redirectPages();
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 const urls = ['/', '/internships/', '/paperhands/', '/payday/'].concat(extra, IN.map(x => `/internships/${x.id}/`), A.map(a => `/articles/${a.id}/`));
 const lastmod = new Date().toISOString().slice(0, 10);

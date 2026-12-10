@@ -136,9 +136,12 @@ function internshipPages() {
 <tr><th>Applications open${x.e ? ' (estimate)' : ''}</th><td>${fmt(pd(x.o))}${x.e ? ' <span class="muted">based on last year’s date</span>' : ''}</td></tr>
 <tr><th>Closing date</th><td>${closes}</td></tr>
 <tr><th>First-year students</th><td>${x.p === 'spring' ? 'Usually the main audience' : x.y ? 'Can apply' : 'Usually penultimate year only'}</td></tr>
+${x.l ? `<tr><th>Opened last cycle</th><td>${fmt(pd(x.l))}</td></tr>` : ''}
+${x.d ? `<tr><th>Eligibility</th><td>Aimed at ${esc(x.d)} applicants</td></tr>` : ''}
+<tr><th>Where the link goes</th><td>${x.k === 'apply' ? 'Straight to the application page' : 'To ' + esc(x.f) + '’s student careers page, where this programme is listed'}</td></tr>
 <tr><th>Last checked</th><td>${fmt(pd(CHECKED))}</td></tr>
 </table>
-<div class="cta">${link ? `<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">Go to the application ↗</a>` : `<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(x.f + ' ' + x.n + ' UK')}" target="_blank" rel="noopener">Find the application ↗</a>`}${ph.col === 'soon' ? `<a class="btn ghost" href="/internships/${x.id}/opens.ics" download>Add opening date to calendar</a>` : ''}<a class="btn ghost" href="/#internships">Open the live board</a></div>
+<div class="cta">${link ? `<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">${x.k === 'apply' ? 'Apply on ' + esc(x.f) + '’s site ↗' : 'Go to ' + esc(x.f) + '’s careers page ↗'}</a>` : `<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(x.f + ' ' + x.n + ' UK')}" target="_blank" rel="noopener">Find the application ↗</a>`}${ph.col === 'soon' ? `<a class="btn ghost" href="/internships/${x.id}/opens.ics" download>Add opening date to calendar</a>` : ''}<a class="btn ghost" href="/#internships">Open the live board</a></div>
 ${shareHtml(`/internships/${x.id}/`, `${x.f} ${kind}: ${ph.col === 'soon' ? (ph.est ? 'likely opens ' : 'opens ') + fmt(ph.d) : ph.col === 'open' ? 'applications are open' : 'dates and next round'}`)}
 <p class="muted small">Dates change every year and rolling programmes can fill early. Always confirm on ${esc(x.f)}’s own careers site.</p>
 <div class="prose">${PREP[x.p]}</div>

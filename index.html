@@ -445,6 +445,7 @@ button,input,select{font:inherit;color:inherit}
 .tx{background:#0e0a04;border-bottom:1px solid #3a2507;border-left:3px solid var(--o);padding:12px 14px 14px 68px}
 .tx p{margin:0 0 6px;color:#e6e6e6}
 .tx p.ln{color:var(--o2);margin-bottom:12px}
+.tx p.src{color:#9a9a9a;font-size:12px;margin-top:-6px}
 .tx .acts{display:flex;flex-wrap:wrap;gap:6px}
 .tx .kc{padding:6px 10px}
 .tx select{background:#000;color:#e6e6e6;border:1px solid #333;padding:5px 8px;font-size:11.5px;letter-spacing:.04em}
@@ -859,9 +860,10 @@ function trow(x,ph,i){
   const s=my[x.id]||'',op=bf.open===x.id,link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`;
   const line=ph.col==='soon'?(ph.est?`Likely opens ${sd(ph.d,1)}, estimated from last year’s date.`:`Opens ${sd(ph.d,1)}.`):ph.col==='open'?(ph.d?`Open now. Closes ${sd(ph.d,1)}.`:`Opened ${sd(pd(x.o),1)}. No deadline published, and places can fill early.`):`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Next round expected around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`;
   return `<div class="tr ${cls}${i===bf.sel?' sel':''}${op?' op':''}${s?' t':''}" role="row" data-r="${x.id}" data-i="${i}" tabindex="-1">
-   <span class="n">${String(i+1).padStart(3,'0')}</span><span class="f">${logo(x)}<b>${esc(x.f)}</b></span><span class="p">${esc(x.n)}</span><span class="ty">${x.p==='summer'?'SUMMER':'SPRING'}${x.y?' <em>1Y</em>':''}</span><span class="se">${x.s}</span><span class="d">${d}<small>${sub}</small></span><span class="st">${st}</span><span class="my">${s?'■':'□'}</span></div>
-   ${op?`<div class="tx"><p>${esc(x.f)} · ${esc(x.n)} · ${SEC[x.s]}${x.y?' · first years can apply':''}</p><p class="ln">${line}</p>
-   <div class="acts"><a class="kc on" href="${link}" target="_blank" rel="noopener">${x.u?'APPLY':'FIND IT'} ↗</a><a class="kc" href="/internships/${x.id}/">DETAILS</a>${ph.col==='soon'?`<a class="kc" href="/internships/${x.id}/opens.ics" download>+ REMINDER</a>`:''}<button class="kc" type="button" data-add="${esc(x.f)}">+ OUTREACH</button>
+   <span class="n">${String(i+1).padStart(3,'0')}</span><span class="f">${logo(x)}<b>${esc(x.f)}</b></span><span class="p">${esc(x.n)}</span><span class="ty">${x.p==='summer'?'SUMMER':'SPRING'}${x.y?' <em>1Y</em>':''}${x.d?' <em>DIV</em>':''}</span><span class="se">${x.s}</span><span class="d">${d}<small>${sub}</small></span><span class="st">${st}</span><span class="my">${s?'■':'□'}</span></div>
+   ${op?`<div class="tx"><p>${esc(x.f)} · ${esc(x.n)} · ${SEC[x.s]}${x.y?' · first years can apply':''}${x.d?' · for '+esc(x.d)+' applicants':''}</p><p class="ln">${line}${x.l?` Last cycle it opened ${sd(pd(x.l),1)}.`:''}</p>
+   <p class="ln src">${x.k==='apply'?'Link goes straight to the application page':'Link goes to '+esc(x.f)+'’s own student careers page, where this programme is listed'}${x.u?' · '+esc(new URL(x.u).host.replace(/^www\./,'')):''}</p>
+   <div class="acts"><a class="kc on" href="${link}" target="_blank" rel="noopener">${x.k==='apply'?'APPLY NOW':x.u?'FIRM PAGE':'FIND IT'} ↗</a><a class="kc" href="/internships/${x.id}/">DETAILS</a>${ph.col==='soon'?`<a class="kc" href="/internships/${x.id}/opens.ics" download>+ REMINDER</a>`:''}<button class="kc" type="button" data-add="${esc(x.f)}">+ OUTREACH</button>
    <select data-id="${x.id}" aria-label="My status"><option value="">MY STATUS…</option>${ST.map(o=>`<option${o===s?' selected':''}>${o}</option>`).join('')}</select></div></div>`:''}`;
 }
 function drawBoard(){

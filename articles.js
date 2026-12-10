@@ -485,7 +485,9 @@ body:`<p>Most investing is about judging whether a business will do well. Specia
 <li>Track who owns the shares in the first months: index changes and large holders selling create the opportunity.</li>
 <li>Revisit after six to twelve months, when forced selling is over and the first standalone results are out.</li></ol>
 <h2>When it goes wrong</h2>
-<p>Not every spin-off is a hidden gem. Some parents use separations to offload their weakest businesses, along with debt or pension liabilities. Others spin off divisions that then struggle without the parent's purchasing power, shared technology or customer relationships. The discipline is to treat every special situation as a business you would be happy to own even if the event-driven logic does not play out.</p>`},
+<p>Not every spin-off is a hidden gem. Some parents use separations to offload their weakest businesses, along with debt or pension liabilities. Others spin off divisions that then struggle without the parent's purchasing power, shared technology or customer relationships. The discipline is to treat every special situation as a business you would be happy to own even if the event-driven logic does not play out.</p>
+<h2>Where to find special situations</h2>
+<p>Corporate events are announced through regulatory news services, which in the UK means RNS announcements on the London Stock Exchange website. Following announcements for "demerger", "scheme of arrangement", "rights issue" and "tender offer" will surface most UK situations. Merger timetables, including shareholder votes and regulatory deadlines, are published in the offer documents. Reading two or three of these documents in full is one of the fastest ways to learn how corporate finance works in practice.</p>`},
 
 {id:'reading-the-yield-curve',cat:'investing',date:'2026-12-10',
 title:'How to read the yield curve, and why an inverted one makes headlines',
@@ -552,7 +554,12 @@ body:`<p>Search for almost any popular index fund or ETF and you will find two v
 <li>Drawing an income: pick distributing so the cash arrives on its own.</li>
 <li>Investing outside a wrapper: either class works, but keep good records and declare the income properly, including notional distributions on accumulating funds.</li></ul>
 <p>The choice between the two is one of the few decisions in investing with no hidden cost. Get the tax treatment right and both will do the job.</p>
-<p class="cap">This is general information about UK tax treatment, not personal tax advice. Rules can change.</p>`},
+<p class="cap">This is general information about UK tax treatment, not personal tax advice. Rules can change.</p>
+<h2>A worked comparison</h2>
+<p>Imagine £10,000 invested in both versions of the same global fund, which earns a 2% dividend yield and 5% a year in price growth. In the accumulating version, the 2% is reinvested inside the fund automatically, so the holding grows at roughly 7% a year. In the distributing version, £200 or so arrives as cash in the first year. If that cash is reinvested promptly, the two outcomes are almost identical. If it sits uninvested in your account for years, the distributing investor falls behind, and the gap widens every year through lost compounding.</p>
+<p>That is why the practical difference is about behaviour, not maths. Accumulating classes protect you from the most common way income is wasted: not doing anything with it.</p>
+<h2>What the price chart will show</h2>
+<p>New investors are sometimes confused to see two versions of the same fund at very different prices, for example one at £150 and the other at £90. The price level means nothing on its own. The accumulating version has simply kept all its income inside for many years, so each unit is worth more. Compare total returns, not prices.</p>`},
 
 {id:'etf-real-costs',cat:'etfs',date:'2026-12-10',
 title:'The real cost of an ETF: beyond the ongoing charge',
@@ -590,7 +597,11 @@ body:`<p>Ask most investors how much their ETF costs and they will quote the ong
 <li>Compare each fund's five-year return with its index on the factsheet.</li>
 <li>Check your platform fee and work out what it costs on your balance.</li>
 <li>Look at your last few trades: did you pay FX fees?</li>
-<li>Add it all up as a percentage. If it is above about 0.5% a year for a simple index portfolio, there is probably room to save.</li></ol>`},
+<li>Add it all up as a percentage. If it is above about 0.5% a year for a simple index portfolio, there is probably room to save.</li></ol>
+<h2>Hidden costs inside the fund</h2>
+<p>Some costs never appear in the OCF. When an index adds or removes companies, the fund must trade, paying commissions and market impact. Funds tracking indices with high turnover or illiquid holdings, such as small caps or emerging markets, tend to have larger hidden trading costs than funds tracking a stable large-cap index. Tax inside the fund matters too: dividends from overseas companies often lose a slice to withholding tax before the fund receives them. Both effects show up in tracking difference, which is why it remains the best all-in measure.</p>
+<h2>Active funds are a different scale</h2>
+<p>Everything above concerns index funds, where total costs of a few tenths of a per cent are achievable. Actively managed funds typically charge considerably more, sometimes with performance fees on top. Active management can be worth paying for, but the hurdle is real: a fund charging 0.8% more than an index alternative must beat the market by that much every year just to match it.</p>`},
 
 {id:'msci-world-vs-ftse-all-world',cat:'etfs',date:'2026-12-10',
 title:'MSCI World, ACWI or FTSE All-World: which global index should you own?',
@@ -623,7 +634,11 @@ body:`<p>If you ask online which single fund to buy for the long term, the most 
 <li><strong>Prefer to control the emerging markets weight yourself:</strong> MSCI World plus a separate emerging markets fund, rebalanced periodically.</li></ul>
 <p>The single most important thing is not which global index you choose, but that you choose one, keep costs low and stay invested through the years when it disappoints. All of them have produced similar long-run results, and all of them beat trying to guess which country or sector will win next.</p>
 <h2>Index changes and what they mean</h2>
-<p>Index providers review their indices regularly, usually quarterly, adding companies that have grown and removing ones that have shrunk. They also review which countries count as developed or emerging. When a country is upgraded, funds tracking developed-market indices must buy its shares, and emerging-market funds must sell. These reclassifications are announced well in advance. For a long-term investor in a broad global fund they make little practical difference, because the fund simply follows the index. They matter more if you are combining separate developed and emerging funds yourself.</p>`},
+<p>Index providers review their indices regularly, usually quarterly, adding companies that have grown and removing ones that have shrunk. They also review which countries count as developed or emerging. When a country is upgraded, funds tracking developed-market indices must buy its shares, and emerging-market funds must sell. These reclassifications are announced well in advance. For a long-term investor in a broad global fund they make little practical difference, because the fund simply follows the index. They matter more if you are combining separate developed and emerging funds yourself.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Should I hold two global funds from different providers to diversify?</strong> There is little benefit. They hold almost exactly the same companies, so you double the paperwork without reducing risk. Provider failure is not a meaningful concern for UCITS funds, whose assets are held separately by a custodian.</p>
+<p><strong>What about adding a US fund for extra growth?</strong> That increases an already large US weighting. It is a legitimate choice if you understand it as a bet on the US, not as diversification. Our article on <a href="/articles/diversification-explained/">diversification</a> explains why.</p>
+<p><strong>Is a global fund enough on its own?</strong> For the equity part of a long-term portfolio, many investors decide it is. You may still want cash for emergencies and bonds if you need lower volatility.</p>`},
 
 {id:'physical-vs-synthetic-etfs',cat:'etfs',date:'2026-12-10',
 title:'Physical vs synthetic ETFs: how ETFs actually track their index',
@@ -657,7 +672,9 @@ body:`<p>An ETF promises to deliver the return of an index. There are two main w
 <h2>Which should you choose?</h2>
 <p>For most core holdings, such as a global equity fund or a broad bond fund, physical replication is the default and works well. Synthetic ETFs are a legitimate tool, not a dangerous product, and can be the better option for specific exposures where they track more closely or more cheaply. The rule of thumb: understand what the fund holds, compare tracking difference over several years, and do not let the word "synthetic" frighten you or the word "physical" reassure you without looking at the details. Our guide to <a href="/articles/how-etfs-work/">how ETFs work</a> covers the creation and redemption mechanism that keeps both kinds trading close to their value.</p>
 <h2>Leveraged and inverse products are different</h2>
-<p>Do not confuse synthetic replication with leveraged or inverse products, which also use swaps but aim to deliver multiples of an index's daily return. Those are trading tools with very different behaviour over time, explained in our piece on <a href="/articles/leveraged-inverse-etfs/">leveraged and inverse ETFs</a>.</p>`},
+<p>Do not confuse synthetic replication with leveraged or inverse products, which also use swaps but aim to deliver multiples of an index's daily return. Those are trading tools with very different behaviour over time, explained in our piece on <a href="/articles/leveraged-inverse-etfs/">leveraged and inverse ETFs</a>.</p>
+<h2>A short history</h2>
+<p>Synthetic ETFs grew rapidly in Europe in the 2000s, when they were often cheaper and tracked more closely than physical funds. After the 2008 financial crisis, regulators and investors became more wary of counterparty risk and the complexity of swap structures, and physical replication became the market standard for most mainstream exposures. Synthetic funds remain a significant niche, particularly for US equity indices and hard-to-access markets, and their disclosure is far better than it was before the crisis.</p>`},
 
 {id:'ucits-etfs-uk-investors',cat:'etfs',date:'2026-12-10',
 title:'UCITS ETFs and why UK investors cannot buy most US-listed funds',
@@ -686,7 +703,11 @@ body:`<p>A common experience for new investors: you read about a popular US ETF 
 <h2>What you might genuinely miss</h2>
 <p>A few niche US products, including some very small thematic funds, some options-based income ETFs and certain leveraged products, do not have UCITS equivalents, or exist only in modified form because UCITS rules restrict leverage and concentration. For the overwhelming majority of investors building long-term portfolios, the UCITS universe covers everything needed, often at similar or lower cost than the US originals.</p>
 <h2>The bottom line</h2>
-<p>Being unable to buy a US-listed ETF is a regulatory quirk, not a disadvantage. Look for the UCITS version, check it has UK reporting status and buy the sterling line. You will end up with essentially the same exposure, in a structure that is tax-efficient and protected by European fund rules.</p>`},
+<p>Being unable to buy a US-listed ETF is a regulatory quirk, not a disadvantage. Look for the UCITS version, check it has UK reporting status and buy the sterling line. You will end up with essentially the same exposure, in a structure that is tax-efficient and protected by European fund rules.</p>
+<h2>Common questions</h2>
+<p><strong>Is a UCITS ETF safer than a US ETF?</strong> Both operate under strong regulatory regimes. UCITS rules impose diversification and leverage limits and require independent custody of assets. The bigger practical differences for a UK investor are tax treatment and access, not safety.</p>
+<p><strong>Does domicile affect what I own?</strong> No. An Irish-domiciled S&amp;P 500 ETF owns US shares just like its American counterpart. Domicile determines the legal structure and tax treatment of the fund, not the underlying investments.</p>
+<p><strong>What about US estate tax?</strong> Non-US individuals who hold US-domiciled assets directly, including US-listed ETFs, can in some circumstances face US estate tax on large holdings. Irish-domiciled funds generally avoid this issue, which is another reason UCITS funds suit UK investors.</p>`},
 
 {id:'dividend-cover-payout-ratio',cat:'dividends',date:'2026-12-10',
 title:'Payout ratio and dividend cover: how to tell if a dividend is safe',
@@ -731,7 +752,16 @@ body:`<p>A high dividend yield is easy to find. A high dividend yield that is st
 <li>Management language changing from "progressive" to "sustainable" or "under review".</li>
 <li>Credit rating downgrades or concern about refinancing.</li></ul>
 <h2>The bottom line</h2>
-<p>A covered dividend is a promise backed by cash. An uncovered one is a promise backed by hope. Before buying any share for its income, calculate both earnings cover and free cash flow cover, check the debt, and ask what happens to the dividend in a bad year. Five minutes of arithmetic can save you from the most common mistake income investors make.</p>`},
+<p>A covered dividend is a promise backed by cash. An uncovered one is a promise backed by hope. Before buying any share for its income, calculate both earnings cover and free cash flow cover, check the debt, and ask what happens to the dividend in a bad year. Five minutes of arithmetic can save you from the most common mistake income investors make.</p>
+<h2>Banks and insurers are different</h2>
+<p>Payout ratios work differently for financial companies. Banks and insurers do not have free cash flow in the usual sense; their ability to pay dividends depends on regulatory capital. A bank's dividend capacity is set by how much capital it holds above regulatory minimums, which the Prudential Regulation Authority monitors closely. In 2020, UK regulators asked banks to suspend dividends during the pandemic regardless of their earnings. For financial stocks, check capital ratios such as the CET1 ratio and the company's stated payout policy rather than free cash flow cover.</p>
+<h2>A quick screening routine</h2>
+<ol><li>Find the dividend per share and earnings per share for the last five years.</li>
+<li>Calculate cover each year and look at the trend.</li>
+<li>Find free cash flow per share and calculate FCF cover.</li>
+<li>Check net debt relative to EBITDA.</li>
+<li>Read the dividend policy in the latest annual report.</li></ol>
+<p>Ten minutes per company is enough to rule out most of the dangerous yields on any high-income screen.</p>`},
 
 {id:'ex-dividend-dates',cat:'dividends',date:'2026-12-10',
 title:'Ex-dividend dates explained: when you need to own a share to get paid',
@@ -765,7 +795,11 @@ body:`<p>Every dividend comes with a timetable of four dates. Getting them confu
 <h2>Where to find the dates</h2>
 <p>Companies publish dividend timetables in their results announcements and on their investor relations websites. Financial data sites and many investing apps list upcoming ex-dividend dates, and our own dividend calendar, Payday, shows ex-dates and payment dates for US and UK stocks in one place so you can see when your income is due.</p>
 <h2>The one rule to remember</h2>
-<p>Own the share before the ex-dividend date and you get the dividend. But the dividend is not a gift: it comes out of the value of the company, and the share price adjusts. Dividends are a way of receiving your return, not an extra return on top of it. What creates wealth over time is the business underneath growing its profits and cash flow.</p>`},
+<p>Own the share before the ex-dividend date and you get the dividend. But the dividend is not a gift: it comes out of the value of the company, and the share price adjusts. Dividends are a way of receiving your return, not an extra return on top of it. What creates wealth over time is the business underneath growing its profits and cash flow.</p>
+<h2>Interim, final and quarterly dividends</h2>
+<p>Most UK companies pay twice a year: an interim dividend with half-year results and a final dividend with full-year results. The final dividend usually needs shareholder approval at the annual general meeting, so its payment date often falls after the AGM. Many US companies, and a growing number of UK ones, pay quarterly. Some pay monthly. The timing has no effect on the total value you receive over a year, though more frequent payments can help people who live off their income to budget. Our article on <a href="/articles/monthly-dividend-portfolio/">building a monthly dividend portfolio</a> covers how investors combine payment schedules.</p>
+<h2>Tax timing</h2>
+<p>For UK tax purposes, dividends are generally treated as income when they are paid, not when the share goes ex-dividend. A dividend with an ex-date in March and a payment date in May falls into the new tax year. That rarely matters for ISA investors, but it can matter if you are managing your dividend allowance outside one.</p>`},
 
 {id:'dividend-tax-uk',cat:'dividends',date:'2026-12-10',
 title:'How dividends are taxed in the UK in 2026/27',
@@ -806,7 +840,11 @@ body:`<p>For years, most UK investors could ignore dividend tax. The allowance w
 <li><strong>Hold growth-focused investments outside wrappers and income-focused ones inside.</strong> Gains can be managed with the annual capital gains exemption and timing; dividends arrive whether you want them or not.</li></ol>
 <h2>The bigger picture</h2>
 <p>Tax should not drive every investment decision, but it is now significant enough to plan around. For a young investor, the simplest strategy is to keep everything inside an ISA and pension from the start. Do that and none of this applies to you.</p>
-<p class="cap">General information on UK tax for 2026/27. Not personal tax advice. Check GOV.UK or a qualified adviser for your situation.</p>`},
+<p class="cap">General information on UK tax for 2026/27. Not personal tax advice. Check GOV.UK or a qualified adviser for your situation.</p>
+<h2>Dividends versus capital gains</h2>
+<p>Outside a tax wrapper, the way you receive returns affects your tax bill. Dividends are taxed every year as they arrive. Capital gains are taxed only when you sell, at rates of 18% for basic-rate taxpayers and 24% for higher and additional-rate taxpayers on most assets, after a £3,000 annual exemption. You can choose when to sell, spreading gains across tax years to use each year's exemption. This is one reason some investors outside ISAs prefer accumulating funds or companies that return cash through buybacks rather than dividends, although accumulating funds are still taxed on their reinvested income.</p>
+<h2>Running your own company</h2>
+<p>Company directors who pay themselves through dividends from their own limited company face the same dividend tax rates. The April 2026 increase raised the cost of that approach. Our guide to <a href="/articles/uk-limited-company-founders/">limited companies for founders</a> explains the trade-offs between salary and dividends.</p>`},
 
 {id:'yield-on-cost',cat:'dividends',date:'2026-12-10',
 title:'Yield on cost: a satisfying number that can mislead you',
@@ -840,7 +878,11 @@ body:`<p>Browse any dividend investing forum and you will see people proudly rep
 <h2>The bottom line</h2>
 <p>Yield on cost is a fine way to describe the past and a poor way to decide the future. Enjoy it, but make decisions using today's price, today's yield and your view of what the business will earn from here.</p>
 <h2>Why it is so popular anyway</h2>
-<p>Behavioural finance offers an explanation. People naturally anchor to the price they paid; it is the first number they associate with an investment. Yield on cost turns that anchor into a flattering figure, and it rewards a behaviour, holding for the long term, that usually helps investors. The danger is only when the satisfying number starts making decisions for you. Our article on <a href="/articles/behavioural-biases/">behavioural biases</a> covers anchoring and other traps.</p>`},
+<p>Behavioural finance offers an explanation. People naturally anchor to the price they paid; it is the first number they associate with an investment. Yield on cost turns that anchor into a flattering figure, and it rewards a behaviour, holding for the long term, that usually helps investors. The danger is only when the satisfying number starts making decisions for you. Our article on <a href="/articles/behavioural-biases/">behavioural biases</a> covers anchoring and other traps.</p>
+<h2>A worked comparison</h2>
+<p>Two investors each have a £30,000 holding today. Investor A bought years ago for £10,000 and now earns £1,200 a year in dividends: a 12% yield on cost and a 4% current yield. Investor B bought last month for £30,000 and earns the same £1,200. Their positions are identical in every way that matters: same value, same income, same future prospects. Yet Investor A may feel far more reluctant to sell, because of a number that only describes history. Whenever you notice yourself treating two identical situations differently because of the price you paid, that is anchoring at work.</p>
+<h2>When the original price does matter</h2>
+<p>There is one place where your purchase price genuinely matters: tax. Outside an ISA or pension, the gain you would realise on selling depends on what you paid, so a large unrealised gain can make selling expensive. That is a legitimate reason to hold on, but it is a tax calculation, not a reason based on yield on cost. Inside an ISA, where there is no capital gains tax, the purchase price is truly irrelevant to the decision.</p>`},
 
 {id:'dividend-investing-mistakes',cat:'dividends',date:'2026-12-10',
 title:'Seven mistakes dividend investors make, and how to avoid them',
@@ -870,7 +912,13 @@ body:`<p>Dividend investing has an appealing logic: own good businesses, collect
 <li>Review once or twice a year, not every time a share moves.</li></ol>
 <p>Dividend investing is not a shortcut to wealth, but it is a sound discipline for people who value steady, rising income and understand what sits behind it. Most of the risk comes not from the strategy itself, but from reaching too hard for yield.</p>
 <h2>Track it properly</h2>
-<p>It is easier to avoid these mistakes when you can see your income clearly: which holdings pay, when, how much, and how much of your total comes from each sector. Our free dividend calendar, Payday, shows upcoming ex-dates and payments for UK and US shares and projects how reinvesting dividends grows your income over time.</p>`},
+<p>It is easier to avoid these mistakes when you can see your income clearly: which holdings pay, when, how much, and how much of your total comes from each sector. Our free dividend calendar, Payday, shows upcoming ex-dates and payments for UK and US shares and projects how reinvesting dividends grows your income over time.</p>
+<h2>What good income portfolios have in common</h2>
+<ul><li>A blend of steady dividend growers and a smaller allocation to higher yielders.</li>
+<li>Exposure to many sectors and several countries.</li>
+<li>Dividends covered by free cash flow, with balance sheets strong enough to survive a recession.</li>
+<li>Most or all holdings inside an ISA or pension.</li>
+<li>A plan for what to do when a holding cuts its dividend, decided in advance rather than in a panic.</li></ul>`},
 
 {id:'vc-portfolio-construction',cat:'vc',date:'2026-12-10',
 title:'How VCs build a portfolio: check sizes, reserves and why most bets are meant to fail',
@@ -901,7 +949,9 @@ body:`<p>Most investors try to avoid losses. Venture capitalists build them into
 <li>An investor's reserve strategy determines whether they can support you in the next round. Ask about it.</li>
 <li>Big funds need big outcomes. A company that could sell for £100 million is a great result for the founders and a rounding error for a £1 billion fund. Matching the fund size to your ambitions avoids pressure later.</li></ul>
 <h2>What this means for students interested in VC</h2>
-<p>Understanding portfolio construction is one of the clearest ways to stand out in venture interviews. If you can explain why a fund might pass on a profitable, growing business, or calculate what exit a company needs to return a fund, you are already thinking like an investor. Our guide to <a href="/articles/getting-into-venture-capital/">getting into venture capital</a> covers the route in.</p>`},
+<p>Understanding portfolio construction is one of the clearest ways to stand out in venture interviews. If you can explain why a fund might pass on a profitable, growing business, or calculate what exit a company needs to return a fund, you are already thinking like an investor. Our guide to <a href="/articles/getting-into-venture-capital/">getting into venture capital</a> covers the route in.</p>
+<h2>Fund vintages and timing</h2>
+<p>A fund invests most of its capital over its first three to five years, so its returns depend heavily on the conditions in which it invested. Funds that deployed capital in frothy markets, paying high valuations, often perform worse than funds that invested in downturns, when prices were lower and fewer competitors were writing cheques. Investors in venture funds therefore try to commit steadily every year rather than trying to time the market, an idea known as vintage diversification.</p>`},
 
 {id:'safe-notes-explained',cat:'vc',date:'2026-12-10',
 title:'SAFEs and convertible notes: how early startups raise money without a valuation',
@@ -933,7 +983,11 @@ body:`<p>Setting a valuation for a company with two founders, a prototype and no
 <ul><li>The cap is effectively the valuation for the earliest investors, even if nobody calls it that.</li>
 <li>Post-money caps make dilution predictable; pre-money caps can surprise you.</li>
 <li>In the UK, if your investors want SEIS or EIS relief, use an ASA or a priced round, not a US-style SAFE.</li>
-<li>Always model what happens at the next round before you sign.</li></ul>`},
+<li>Always model what happens at the next round before you sign.</li></ul>
+<h2>A worked dilution example</h2>
+<p>A founder raises £150,000 on an instrument with a £3 million cap, then later another £150,000 at a £5 million cap, without modelling either. At the Series A, both convert: roughly 5% and 3% of the company respectively. The new Series A investors then buy 20%. Combined with an option pool created at the same time, the founders' stake can fall much further than they expected from a single round. Tracking every instrument in a cap table from the first cheque avoids that surprise.</p>
+<h2>MFN clauses</h2>
+<p>Some SAFEs and notes include a "most favoured nation" clause, giving the investor the right to adopt better terms granted to later investors in the same instrument. It is simple and fair, but founders should remember it exists before offering a later investor a lower cap.</p>`},
 
 {id:'liquidation-preferences',cat:'vc',date:'2026-12-10',
 title:'Liquidation preferences: who gets paid first when a startup is sold',
@@ -964,7 +1018,14 @@ body:`<p>When a startup raises £20 million at a £100 million valuation, it is 
 <h2>What is standard today</h2>
 <p>In the UK and US venture markets, the norm for seed and Series A rounds remains a 1× non-participating preference, pari passu or lightly stacked. The British Private Equity and Venture Capital Association and other bodies publish model documents reflecting this. Anything else should be a deliberate, negotiated choice, not a surprise in the small print.</p>
 <h2>The lesson</h2>
-<p>Valuation is the number founders and journalists talk about. Preferences determine who gets paid. A slightly lower valuation with clean terms often beats a higher valuation with aggressive preferences. Read our guide to <a href="/articles/term-sheets-dilution/">term sheets and dilution</a> for the other clauses that matter.</p>`},
+<p>Valuation is the number founders and journalists talk about. Preferences determine who gets paid. A slightly lower valuation with clean terms often beats a higher valuation with aggressive preferences. Read our guide to <a href="/articles/term-sheets-dilution/">term sheets and dilution</a> for the other clauses that matter.</p>
+<h2>Other terms that affect the waterfall</h2>
+<ul><li><strong>Cumulative dividends:</strong> some preferred shares accrue a dividend that is added to the preference, increasing what investors receive first. Rare in UK venture but seen in later-stage and private equity deals.</li>
+<li><strong>Anti-dilution protection:</strong> if a later round is priced lower, earlier investors may receive extra shares. Broad-based weighted average protection is standard; "full ratchet" is much harsher.</li>
+<li><strong>Management carve-outs:</strong> in a sale below the preference stack, investors sometimes agree to share part of the proceeds with management to keep the team motivated.</li></ul>
+<p>Modelling a "waterfall", the order in which sale proceeds flow to each class of shareholder, is a standard exercise in venture capital and private equity interviews. Practising one with three rounds of funding is excellent preparation.</p>
+<h2>A note on negotiation</h2>
+<p>Founders often focus negotiation energy on the headline valuation because it is the number that gets reported. Experienced founders and their lawyers usually spend at least as much attention on preferences, participation and seniority, because these terms determine outcomes in the scenarios that are most likely: modest sales rather than spectacular ones. A useful exercise before signing any term sheet is to model the payout at three exit values, such as half, equal to and three times the post-money valuation, and see who receives what.</p>`},
 
 {id:'venture-secondaries',cat:'vc',date:'2026-12-10',
 title:'Venture secondaries: how early investors and employees sell before an exit',
@@ -999,7 +1060,11 @@ body:`<p>In the past, a successful startup would typically go public within six 
 <h2>For students and job seekers</h2>
 <p>If you join a late-stage startup, ask whether the company has run tender offers for employees and how often. It tells you how seriously the company treats employee equity. And if you are interested in a career in private markets, secondaries are one of the fastest-growing areas, with specialist teams at large asset managers and dedicated firms in London. Our guide to <a href="/articles/getting-into-venture-capital/">getting into venture capital</a> covers adjacent routes.</p>
 <h2>A note on valuation marks</h2>
-<p>Venture funds report the value of their holdings to their own investors, usually quarterly. Those marks are often based on the last funding round. Secondary transactions provide independent evidence of value, and when secondary prices diverge sharply from fund marks, it suggests reported valuations may be out of date. This is one reason limited partners pay close attention to the secondary market.</p>`},
+<p>Venture funds report the value of their holdings to their own investors, usually quarterly. Those marks are often based on the last funding round. Secondary transactions provide independent evidence of value, and when secondary prices diverge sharply from fund marks, it suggests reported valuations may be out of date. This is one reason limited partners pay close attention to the secondary market.</p>
+<h2>Tax and practical points for employees</h2>
+<p>Employees selling shares in a secondary transaction should take advice before agreeing. Depending on whether they hold shares or options, and whether options were granted under a tax-advantaged scheme, a sale can trigger capital gains tax or income tax, and exercising options to sell may create a tax bill. Companies running tender offers usually provide guidance and sometimes arrange advice sessions. Our guide to <a href="/articles/emi-share-options/">startup share options</a> covers the UK basics.</p>
+<h2>Secondaries and the wider market</h2>
+<p>The growth of secondaries is part of a broader shift in which more of companies' growth happens in private markets rather than public ones. That has benefits for companies, which can avoid the costs and scrutiny of a listing, and drawbacks for ordinary investors, who cannot easily access the gains of the fastest-growing businesses until much later. Policymakers in the UK and elsewhere have discussed ways to widen access to private markets, including through long-term asset funds and pension schemes, partly because of this trend.</p>`},
 
 {id:'what-vcs-look-for-pitch-deck',cat:'vc',date:'2026-12-10',
 title:'What VCs actually look for in a pitch deck',
@@ -1043,7 +1108,11 @@ body:`<p>A typical early-stage venture fund receives thousands of pitches a year
 <h2>Two versions of the deck</h2>
 <p>Many founders keep two decks: a short, self-explanatory version to send ahead of a meeting, and a more visual version to present, where the founder supplies the narrative. The sent deck must stand on its own; the presented deck should support the conversation rather than compete with it.</p>
 <h2>What happens after the deck</h2>
-<p>If the deck works, the next steps are a first call, usually with one partner or associate, then deeper meetings, reference checks, a look at the data room and an internal investment committee. Our explainer on <a href="/articles/how-vcs-decide/">how VCs decide</a> walks through that process. The deck does not raise the money. It earns the conversation in which you can.</p>`},
+<p>If the deck works, the next steps are a first call, usually with one partner or associate, then deeper meetings, reference checks, a look at the data room and an internal investment committee. Our explainer on <a href="/articles/how-vcs-decide/">how VCs decide</a> walks through that process. The deck does not raise the money. It earns the conversation in which you can.</p>
+<h2>The one-line description test</h2>
+<p>Before building any slides, write one sentence that explains what the company does to someone outside your industry. "We help independent pharmacies reorder stock automatically, cutting waste and saving staff hours" is clear. "We are an AI-native operating system for next-generation healthcare retail" is not. Investors who understand your sentence immediately will read the rest of the deck with interest. If you cannot write the sentence, the problem is not the deck; it is clarity about the business.</p>
+<h2>Getting the deck read at all</h2>
+<p>The best route to an investor is a warm introduction from someone they trust, such as a founder they have backed or another investor. Cold emails can work, but keep them to a few lines: what you do, your strongest traction point, how much you are raising and a link to the deck. Research which partner covers your sector and address them directly. A short, specific email to the right person beats a long one sent to a general inbox.</p>`},
 
 {id:'cac-ltv-explained',cat:'startups',date:'2026-12-10',
 title:'CAC and LTV: the two numbers that decide whether a startup can grow profitably',
@@ -1082,7 +1151,9 @@ body:`<p>A startup can grow by spending money to win customers. Whether that gro
 <h2>Beyond subscriptions</h2>
 <p>For marketplaces, e-commerce and consumer apps the same logic applies, but LTV is built from repeat purchase rates, order values and contribution margin per order rather than monthly subscriptions. Our piece on <a href="/articles/marketplace-economics/">marketplace economics</a> covers the variations.</p>
 <h2>Why this matters</h2>
-<p>CAC and LTV turn the vague question "is this a good business?" into arithmetic. A founder who knows these numbers honestly, including their weaknesses, comes across as far more credible to investors than one quoting an LTV:CAC of 10 based on three months of data. If you are building a startup, set up a simple spreadsheet from the first month: spend by channel, new customers, monthly cohorts and gross margin. It will tell you whether to pour fuel on the fire or fix the engine first.</p>`},
+<p>CAC and LTV turn the vague question "is this a good business?" into arithmetic. A founder who knows these numbers honestly, including their weaknesses, comes across as far more credible to investors than one quoting an LTV:CAC of 10 based on three months of data. If you are building a startup, set up a simple spreadsheet from the first month: spend by channel, new customers, monthly cohorts and gross margin. It will tell you whether to pour fuel on the fire or fix the engine first.</p>
+<h2>Channel-level analysis</h2>
+<p>A single blended CAC hides very different economics. Paid search might cost £150 per customer, social ads £300, a referral programme £60 and outbound sales £800. If customers from each channel also churn at different rates, LTV:CAC can vary from excellent to disastrous by channel. Growth teams that calculate both numbers by channel can move budget towards the profitable ones, which often matters more than any change to product or price.</p>`},
 
 {id:'runway-and-burn',cat:'startups',date:'2026-12-10',
 title:'Burn rate and runway: how long a startup can survive, and how to extend it',
@@ -1122,7 +1193,11 @@ body:`<p>Startups rarely fail in one dramatic moment. More often, they simply ru
 <li>A plan to raise with fewer than six months of cash left.</li>
 <li>Large commitments, such as long office leases, that do not match the company's stage.</li></ul>
 <h2>For founders and early employees</h2>
-<p>If you are considering joining an early-stage startup, it is fair to ask how much runway the company has and when it plans to raise next. A good founder will answer clearly. Runway is not just a finance metric; it is the amount of time the team has to prove its idea works.</p>`},
+<p>If you are considering joining an early-stage startup, it is fair to ask how much runway the company has and when it plans to raise next. A good founder will answer clearly. Runway is not just a finance metric; it is the amount of time the team has to prove its idea works.</p>
+<h2>Scenario planning</h2>
+<p>Good founders keep three versions of their runway model: a base case, an upside case where revenue grows faster, and a downside case where growth stalls and fundraising takes twice as long. For each, they decide in advance what they would do: which hires to pause, which costs to cut and when. Deciding these triggers calmly, before they are needed, avoids making rushed decisions when cash is running low. It also reassures investors that the team understands risk.</p>
+<h2>Burn multiple</h2>
+<p>Investors increasingly use a measure called the burn multiple, popularised by venture investor David Sacks: net burn divided by net new annual recurring revenue in the same period. A company that burns £2 million to add £1 million of new recurring revenue has a burn multiple of 2. Lower is better. It captures in one number whether a startup is growing efficiently or just spending heavily, and it has become a common question in fundraising conversations since funding became harder to find.</p>`},
 
 {id:'seis-eis-founders',cat:'startups',date:'2026-12-10',
 title:'SEIS and EIS: the UK tax reliefs that help startups raise their first money',
@@ -1163,7 +1238,12 @@ body:`<p>Investing in a startup is risky. Most early-stage companies fail, and t
 <p>Once shares are issued and the company has been trading for at least four months (for SEIS) or spent enough of the money, the company files a compliance statement with HMRC. HMRC then issues certificates that investors use to claim relief. Many founders forget this step, leaving investors waiting for months. Put it on your calendar.</p>
 <h2>Why it matters beyond tax</h2>
 <p>SEIS and EIS have helped make the UK one of the strongest angel investing markets in Europe. For founders, understanding them is part of understanding your investors: an angel who knows their downside is cushioned by tax relief may be willing to back an idea earlier than they otherwise would. Our guide to <a href="/articles/angel-investing-basics/">angel investing basics</a> covers the investor's side of the table.</p>
-<p class="cap">General information as of the 2026/27 tax year. Rules are detailed and change. Founders should take professional advice.</p>`},
+<p class="cap">General information as of the 2026/27 tax year. Rules are detailed and change. Founders should take professional advice.</p>
+<h2>Common founder questions</h2>
+<p><strong>Can I use SEIS if I have already raised money?</strong> Possibly, if the earlier money was not under EIS or a VCT and the company still meets the age, size and SEIS limit conditions. Earlier grants and some other investment can affect eligibility, so check before promising investors relief.</p>
+<p><strong>Do I need advance assurance?</strong> It is not compulsory, but many investors, particularly angel networks and funds, will not invest without it.</p>
+<p><strong>What if we pivot?</strong> Relief depends on the money being used for a qualifying trade. A change of business can be fine if the new activity also qualifies, but significant changes are worth checking with an adviser.</p>
+<p><strong>Can investors get relief if they are also my friends or family?</strong> Generally yes, unless they are "connected" with the company under the rules, for example by owning more than 30% or, for EIS, being an employee. Relatives such as parents and siblings are treated as associates whose holdings are counted together, which can push an investor over the limit.</p>`},
 
 {id:'emi-share-options',cat:'startups',date:'2026-12-10',
 title:'Startup share options in the UK: EMI, vesting and what an offer is really worth',
@@ -1201,7 +1281,14 @@ body:`<p>If you join a startup, part of your pay is likely to come as share opti
 <p>The honest way to think about options is as a lottery ticket with good odds compared with real lotteries, but still most likely to pay little. Take a startup job because you want the experience, the learning and the salary is enough to live on. Treat the options as upside, not as part of your expected pay.</p>
 <h2>Founder and employee alignment</h2>
 <p>Well-run startups explain options clearly, share the cap table numbers you need, and refresh grants for people who perform well. If a company is vague about your percentage or the company's funding, that tells you something about how it will treat employees generally. Our guide to <a href="/articles/reading-a-cap-table/">reading a cap table</a> will help you ask the right questions.</p>
-<p class="cap">General information as of 2026/27. EMI rules are detailed; employees with significant options should consider professional tax advice.</p>`},
+<p class="cap">General information as of 2026/27. EMI rules are detailed; employees with significant options should consider professional tax advice.</p>
+<h2>Questions to ask before you sign</h2>
+<ul><li>How many fully diluted shares are there, and what percentage do my options represent?</li>
+<li>What was the price per preferred share in the last round, and what is the EMI valuation?</li>
+<li>How much has the company raised in total, and on what liquidation preference terms?</li>
+<li>Is there a plan for refresh grants as I progress?</li>
+<li>What happens to unvested and vested options if the company is acquired?</li></ul>
+<p>A founder who answers these openly is showing you how the company will treat you over the next few years. One who is evasive is, too.</p>`},
 
 {id:'marketplace-economics',cat:'startups',date:'2026-12-10',
 title:'How marketplaces make money: take rates, liquidity and the chicken-and-egg problem',
@@ -1243,7 +1330,11 @@ body:`<p>Some of the most valuable companies of the past two decades are marketp
 <li>Large sellers who could easily build their own channel.</li>
 <li>Take rates rising faster than the value the platform adds, which pushes sellers away.</li></ul>
 <h2>Why investors still love them</h2>
-<p>A marketplace that genuinely reaches liquidity in a large category can grow with relatively little capital, earn high margins and become very hard to displace. That is why investors keep backing them despite the high failure rate. If you are building one, focus obsessively on liquidity in a small niche before anything else. If you are analysing one, look past GMV to take rate, repeat usage and contribution margin. Our article on <a href="/articles/product-market-fit/">product-market fit</a> describes what it feels like when the flywheel starts turning.</p>`},
+<p>A marketplace that genuinely reaches liquidity in a large category can grow with relatively little capital, earn high margins and become very hard to displace. That is why investors keep backing them despite the high failure rate. If you are building one, focus obsessively on liquidity in a small niche before anything else. If you are analysing one, look past GMV to take rate, repeat usage and contribution margin. Our article on <a href="/articles/product-market-fit/">product-market fit</a> describes what it feels like when the flywheel starts turning.</p>
+<h2>Business-to-business marketplaces</h2>
+<p>Many of the most interesting recent marketplaces serve businesses rather than consumers: freight, construction materials, industrial parts, temporary staffing, wholesale food. Order values are larger, purchasing is repeated and relationships matter, which can mean better economics but slower adoption. Buyers often care more about reliability, payment terms and integration with their existing systems than about price alone. Marketplaces that offer financing, such as letting buyers pay later while sellers get paid immediately, can become deeply embedded in their customers' operations and earn more than a simple commission.</p>
+<h2>Measuring liquidity</h2>
+<p>Because liquidity is so important, good marketplace teams define measurable proxies for it: the share of searches that end in a transaction, the share of listings that sell within a set time, how long buyers wait for a match, and how many suppliers are available within a given area or category. Tracking these weekly in each market shows where the marketplace is working and where it is not, long before it shows up in GMV.</p>`},
 
 {id:'student-loan-repayments-uk',cat:'personal-finance',date:'2026-12-10',
 title:'Student loan repayments in England: how Plan 5 really works and whether to overpay',
@@ -1376,7 +1467,9 @@ body:`<p>When you receive your first job offer, the temptation is to accept imme
 <h2>Understand what you will take home</h2>
 <p>A salary of £40,000 is not £40,000 in your bank account. After income tax, national insurance, pension contributions and, if you have one, a student loan, take-home pay is considerably lower. Our <a href="/articles/student-loan-repayments-uk/">student loan guide</a> and <a href="/articles/first-salary-checklist/">first salary checklist</a> help you work out the real number and what to set up in your first month.</p>
 <h2>The confidence point</h2>
-<p>The biggest obstacle to negotiating is usually not the employer but the feeling that you have not earned the right to ask. You have: they made you an offer because they want you. A respectful conversation about pay is a normal part of professional life, and practising it early makes every future conversation easier.</p>`},
+<p>The biggest obstacle to negotiating is usually not the employer but the feeling that you have not earned the right to ask. You have: they made you an offer because they want you. A respectful conversation about pay is a normal part of professional life, and practising it early makes every future conversation easier.</p>
+<h2>Benchmarks to keep in mind</h2>
+<p>Finance salaries for graduates vary widely by type of firm. Large investment banks and top asset managers typically pay well above the national graduate average, often with a bonus on top. Boutiques may pay similar base salaries with more variable bonuses. Smaller wealth managers, financial services companies and startups may pay less in cash but offer faster responsibility or equity. Comparing offers on total compensation, hours, training and progression is fairer than comparing base salaries alone.</p>`},
 
 {id:'side-income-tax-uk',cat:'personal-finance',date:'2026-12-10',
 title:'Side income and tax in the UK: selling online, freelancing and when to tell HMRC',
@@ -1419,7 +1512,11 @@ body:`<p>Earning money outside a regular job has never been easier. Students tut
 <li>Choose between the £1,000 allowance and actual expenses.</li>
 <li>File and pay by 31 January.</li>
 <li>Set aside a percentage of side income for tax, so the bill is not a shock.</li></ol>
-<p class="cap">General information for the 2026/27 tax year. Not personal tax advice; see GOV.UK or an accountant for your situation.</p>`},
+<p class="cap">General information for the 2026/27 tax year. Not personal tax advice; see GOV.UK or an accountant for your situation.</p>
+<h2>Content creators and influencers</h2>
+<p>Income from content, including ad revenue, sponsorships, affiliate commissions and gifted products, counts as trading income if you are creating content as an activity with a view to making money. Gifted products can be taxable at their market value if received in exchange for promotion. HMRC has published guidance specifically for online content creators, and it is worth reading if a channel or account starts to earn regularly.</p>
+<h2>Keeping it simple</h2>
+<p>A separate bank account for side income makes record-keeping much easier and gives HMRC a clear picture if it ever asks. Many free bookkeeping apps can categorise transactions and estimate your tax as you go.</p>`},
 
 {id:'graduate-budget-london',cat:'personal-finance',date:'2026-12-10',
 title:'A realistic first-year budget for a graduate in London',
@@ -1465,7 +1562,13 @@ body:`<p>A graduate offer of £35,000 to £50,000 sounds like a lot of money aft
 <h2>Track for three months, then adjust</h2>
 <p>Most banking apps categorise spending automatically. Review it monthly for the first three months and compare it with your plan. You will quickly see which categories you underestimated. Adjust the budget to reality rather than trying to live on an imaginary one.</p>
 <h2>The goal for year one</h2>
-<p>By the end of your first year, aim to have: a pension running with the full employer match, an emergency fund in place, no expensive debt, and a monthly investment habit, however small. That foundation matters far more than the exact numbers, and it will make every future pay rise go further.</p>`},
+<p>By the end of your first year, aim to have: a pension running with the full employer match, an emergency fund in place, no expensive debt, and a monthly investment habit, however small. That foundation matters far more than the exact numbers, and it will make every future pay rise go further.</p>
+<h2>Saving money on the big three</h2>
+<ul><li><strong>Rent:</strong> living slightly further out on a fast train or Tube line can save hundreds a month. Compare door-to-door commute times, not just distance. Sharing with more people usually lowers rent and bills per person.</li>
+<li><strong>Transport:</strong> if you work in the office three days a week, compare pay-as-you-go capped fares against a monthly Travelcard. A bicycle or the cycle hire scheme can replace some short journeys.</li>
+<li><strong>Food:</strong> batch-cooking on Sundays and taking lunch to work two or three days a week saves more than almost any other habit.</li></ul>
+<h2>Using your employer's benefits</h2>
+<p>Many employers offer benefits that are easy to overlook: salary sacrifice pension contributions, cycle-to-work schemes, discounted gym memberships, season ticket loans, subsidised canteens and professional qualification funding. Read your benefits handbook in your first week. Some of these are worth hundreds or thousands of pounds a year.</p>`},
 
 {id:'hirevue-video-interview-tips',cat:'careers',date:'2026-12-10',
 title:'HireVue and video interviews: how to prepare for the one-way interview',
@@ -1515,7 +1618,13 @@ body:`<p>For many students, the first real interview with a bank, asset manager 
 <li><strong>Day two, afternoon:</strong> record yourself answering five practice questions on your phone with a timer. Watch them back. You will spot filler words and pacing problems immediately.</li></ol>
 <h2>After you submit</h2>
 <p>Results can take anywhere from a few days to several weeks, particularly during peak recruiting season. Firms that review applications on a rolling basis may move faster for early applicants, which is one more reason to apply early. Use our <a href="/#internships">internship board</a> to see which programmes are open and when they close.</p>
-<p>Video interviews reward preparation more than talent. A candidate who has practised five answers on camera will almost always beat an equally strong candidate who has not.</p>`},
+<p>Video interviews reward preparation more than talent. A candidate who has practised five answers on camera will almost always beat an equally strong candidate who has not.</p>
+<h2>Common mistakes</h2>
+<ul><li><strong>Generic motivation:</strong> answers that could apply to any bank or firm.</li>
+<li><strong>Running out of time:</strong> long introductions that leave no time for the action and result.</li>
+<li><strong>Too little "I":</strong> describing what the team did rather than your own contribution.</li>
+<li><strong>Weak commercial awareness:</strong> naming a news story without explaining why it matters to the firm or division.</li>
+<li><strong>Ignoring the format:</strong> recording in a noisy café or with poor lighting signals that you did not take it seriously.</li></ul>`},
 
 {id:'finance-online-tests',cat:'careers',date:'2026-12-10',
 title:'Online tests for finance applications: numerical, logical, situational and games',
@@ -1559,7 +1668,11 @@ body:`<p>Most large banks, asset managers and trading firms receive far more app
 <li>Do not ask anyone to help you. Many firms re-test shortlisted candidates later in the process, and integrity is assessed as much as ability.</li></ul>
 <h2>Accessibility</h2>
 <p>If you have a disability or condition such as dyslexia or ADHD that affects how you take timed tests, you can ask the firm for reasonable adjustments, such as extra time. Contact the recruitment team before starting. Requests are handled confidentially and do not count against you.</p>
-<p>Online tests are not a measure of whether you will be a good banker or investor. They are a filter. Treat them as a hurdle to clear efficiently, and save your energy for the interviews that follow. Our <a href="/articles/finance-recruitment-timeline-uk/">UK finance recruitment calendar</a> shows when the tests usually arrive.</p>`},
+<p>Online tests are not a measure of whether you will be a good banker or investor. They are a filter. Treat them as a hurdle to clear efficiently, and save your energy for the interviews that follow. Our <a href="/articles/finance-recruitment-timeline-uk/">UK finance recruitment calendar</a> shows when the tests usually arrive.</p>
+<h2>How the tests fit into the process</h2>
+<p>At some firms, online tests come before any human looks at your application, so a strong CV cannot rescue a weak test score. At others, tests come after an initial CV screen. Either way, completing them promptly matters for programmes that recruit on a rolling basis, because places can fill before the official deadline. Check our <a href="/#internships">internship board</a> for opening and closing dates, and plan your practice so you are ready before applications open rather than after.</p>
+<h2>Retaking tests</h2>
+<p>Most firms do not allow retakes within the same recruitment cycle. If you are applying to several programmes at the same firm, find out whether one test result is shared across them. If so, apply first to a programme you care less about only if you are confident; a poor score may follow you to every application at that firm that year.</p>`},
 
 {id:'sales-trading-interview-questions',cat:'careers',date:'2026-12-10',
 title:'Sales and trading interviews: what they ask and how to prepare',
@@ -1607,7 +1720,9 @@ body:`<p>Sales and trading interviews feel different from investment banking int
 <li><strong>Week 3:</strong> 15 minutes of mental maths a day; practise probability basics.</li>
 <li><strong>Week 4:</strong> mock interviews with friends or a careers adviser, including being interrupted and challenged on your trade idea.</li></ol>
 <h2>On the day</h2>
-<p>If you do not know an answer, say so and reason towards one. Desks value people who say "I am not sure, but here is how I would think about it" far more than people who bluff. And show energy. A trading floor is a team environment, and interviewers are partly asking themselves whether they want to sit next to you for ten hours a day.</p>`},
+<p>If you do not know an answer, say so and reason towards one. Desks value people who say "I am not sure, but here is how I would think about it" far more than people who bluff. And show energy. A trading floor is a team environment, and interviewers are partly asking themselves whether they want to sit next to you for ten hours a day.</p>
+<h2>Questions to ask your interviewer</h2>
+<p>At the end of most interviews you will be asked if you have questions. Good ones show curiosity about the desk and the job: "What does a typical day look like for a first-year analyst on your desk?", "How has the desk's business changed with electronic trading?", "What distinguishes the analysts who do best in their first year?" Avoid questions about pay or hours in early rounds, and never ask something you could have found on the firm's website.</p>`},
 
 {id:'asset-management-internship-guide',cat:'careers',date:'2026-12-10',
 title:'How to get an asset management internship in London',
@@ -1646,7 +1761,13 @@ body:`<p>Asset managers invest money on behalf of pension funds, insurers, chari
 <h2>Smaller firms and boutiques</h2>
 <p>Boutique asset managers and wealth managers may not run formal programmes, but many take interns each summer. A concise, specific email to a portfolio manager with a short investment idea attached can work well. Our guide to <a href="/articles/cold-email-boutiques/">cold emailing boutiques</a> shows how to write one.</p>
 <h2>After the internship</h2>
-<p>Many large asset managers convert a significant share of interns into graduate offers. Even without an offer, a summer in an investment team gives you a network and experience that make future applications much stronger.</p>`},
+<p>Many large asset managers convert a significant share of interns into graduate offers. Even without an offer, a summer in an investment team gives you a network and experience that make future applications much stronger.</p>
+<h2>Active versus passive: prepare a view</h2>
+<p>Almost every asset management interview touches on the growth of passive investing. Index funds and ETFs have taken a large share of new investment in recent decades because of their low costs and the difficulty most active managers have in beating the market after fees. A balanced answer acknowledges this, then explains where active management can still add value: less efficient markets such as small caps and emerging markets, private assets, fixed income, specialist strategies and tailored portfolios for clients with particular needs. Our article on <a href="/articles/index-funds-vs-stock-picking/">index funds versus stock picking</a> sets out the evidence.</p>
+<h2>Know the firm's funds</h2>
+<p>Before any interview, look up the firm's flagship funds: their strategy, performance over several years, size and fees. Being able to discuss a specific fund the firm runs, and how its approach differs from a competitor's, is one of the strongest signals of genuine interest you can give.</p>
+<h2>Wealth management as an alternative</h2>
+<p>Private banks and wealth managers also hire graduates into investment roles, managing portfolios for individuals and families rather than institutions. The work combines investment analysis with client relationships, and the career path can be more predictable than in institutional asset management. If you enjoy investing and also like working directly with clients, it is well worth considering alongside asset management applications.</p>`},
 
 {id:'hedge-fund-careers-students',cat:'careers',date:'2026-12-10',
 title:'Hedge fund careers for students: the realistic routes in',
@@ -1678,7 +1799,17 @@ body:`<p>Hedge funds have a reputation for being closed to students: small teams
 <h2>Realistic expectations</h2>
 <p>Hedge funds can be exceptional places to learn, and the best pay very well. They are also volatile employers: funds close, teams are cut after poor performance, and multi-manager platforms can remove portfolio managers, and their analysts, quickly. It is worth understanding the business model before committing your early career to it.</p>
 <h2>Start now</h2>
-<p>Whatever your route, the habits that lead to a hedge fund career are the same: read widely, invest or paper-trade with a written record, develop and test ideas, and learn to explain them clearly. Joining or founding a student investment fund is one of the best ways to do all of this at once.</p>`},
+<p>Whatever your route, the habits that lead to a hedge fund career are the same: read widely, invest or paper-trade with a written record, develop and test ideas, and learn to explain them clearly. Joining or founding a student investment fund is one of the best ways to do all of this at once.</p>
+<h2>How funds are paid, and why it matters to you</h2>
+<p>Hedge funds traditionally charge a management fee on assets plus a performance fee on profits, often described as "2 and 20", although fees across the industry have generally come down. Multi-manager platforms frequently pass through their costs to investors instead. For employees, the performance fee is what drives bonuses, which is why pay at hedge funds is closely tied to the results of the specific team you join. A great fund with a weak year can mean small bonuses; a strong team can pay exceptionally well. Understanding this helps you judge offers and ask the right questions.</p>
+<h2>Skills worth building now</h2>
+<ul><li>Financial modelling in Excel, quickly and accurately.</li>
+<li>Python for data analysis, increasingly useful even at fundamental funds.</li>
+<li>Reading annual reports, conference call transcripts and industry data.</li>
+<li>Writing short, clear investment memos.</li>
+<li>Following one sector deeply enough to have opinions the market does not share.</li></ul>
+<h2>A realistic first step</h2>
+<p>For most students, the best first step towards a hedge fund career is not applying to hedge funds at all, but building the record that makes a later application credible: a written investment journal, two or three deeply researched pitches, a role in a student investment fund and relevant internships in equity research, investment banking, trading or asset management. When the right opening appears, that record is what gets you the interview.</p>`},
 
 {id:'off-cycle-internships',cat:'careers',date:'2026-12-10',
 title:'Off-cycle internships: the overlooked route into finance',
@@ -1717,7 +1848,13 @@ body:`<p>When students think about finance internships, they usually think of th
 <h2>Making the most of it</h2>
 <p>An off-cycle internship is long enough to build genuine relationships. Ask for feedback regularly, volunteer for work, keep a list of the deals or projects you contributed to and what you did, and stay in touch with the team afterwards. Even if the role does not convert into an offer, a strong reference from a team you worked with for six months is extremely valuable when applying for graduate roles.</p>
 <h2>A practical tip</h2>
-<p>If you are aiming for a summer internship but unsure you will secure one, plan an off-cycle option in parallel. Students who land an off-cycle placement after a missed summer cycle often find themselves better prepared, and more interesting to interviewers, the following year.</p>`},
+<p>If you are aiming for a summer internship but unsure you will secure one, plan an off-cycle option in parallel. Students who land an off-cycle placement after a missed summer cycle often find themselves better prepared, and more interesting to interviewers, the following year.</p>
+<h2>Off-cycle at private equity and boutiques</h2>
+<p>Off-cycle roles are especially common in private equity, venture capital, corporate finance boutiques and family offices, which often need extra help on specific deals rather than a summer cohort. These firms rarely advertise widely. Students who keep a short list of target firms, follow their deal announcements and get in touch when the firm has just completed a fundraise or a deal often find openings that never appear on job boards. Our guide to <a href="/articles/ib-vs-am-vs-pe/">investment banking, asset management and private equity</a> explains the differences between these paths.</p>
+<h2>Applying from abroad</h2>
+<p>Many off-cycle interns in London are students from continental European universities completing a required internship. If you are applying from outside the UK, check visa rules carefully and mention your right to work, or your university's sponsorship arrangements, clearly in your application.</p>
+<h2>How to describe it on your CV</h2>
+<p>List an off-cycle internship exactly as you would a summer one, with dates, team and two or three specific achievements, such as the deals you supported, models you built or research you produced. Interviewers often find off-cycle experience more interesting than a summer programme because you will have done more real work. Be ready to explain what you contributed and what you learned from seeing projects through over several months.</p>`},
 
 {id:'apple-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: Apple, the hardware company valued like a subscription business',
@@ -1752,7 +1889,14 @@ body:`<p>Apple is the clearest example of a company whose business model has qui
 <li>Evidence that new AI features drive an upgrade cycle.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>Apple is a useful case study in segment analysis: a single headline revenue number hides two businesses with very different economics. Splitting revenue and margins by segment, then asking how the mix will change, is one of the most useful habits in equity research. Our guides to <a href="/articles/profit-margins-explained/">profit margins</a> and <a href="/articles/economic-moats/">economic moats</a> cover the tools.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>Segment questions an analyst would ask</h2>
+<ul><li>How much of services revenue depends on a small number of sources, such as App Store commissions and search payments?</li>
+<li>What share of iPhone buyers are switching from Android versus upgrading from older iPhones?</li>
+<li>How quickly is the installed base growing in emerging markets such as India?</li>
+<li>Can wearables and new categories become meaningful profit contributors?</li></ul>
+<h2>Valuation framing</h2>
+<p>One way analysts frame Apple's valuation is to value products and services separately, applying a hardware-style multiple to product profits and a software-style multiple to services profits, then adding net cash. This sum-of-the-parts approach makes the debate explicit: much of the disagreement about Apple's share price is really disagreement about how much the services stream is worth and how exposed it is to regulation.</p>`},
 
 {id:'unilever-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: Unilever and the slow business of selling soap, stock cubes and deodorant',
@@ -1791,7 +1935,13 @@ body:`<p>Unilever is one of the UK's largest companies and one of the world's bi
 <li>Progress on cost savings.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>Unilever shows how to analyse a mature business: look past headline sales growth to its components, check whether margins are being protected by investment or by cutting brand support, and judge management by its capital allocation. It is also a reminder that the quality of a company's assets and the quality of its management are different things. See our guide to <a href="/articles/stock-research-checklist/">researching a stock</a>.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>How Unilever compares with peers</h2>
+<p>Investors often compare Unilever with other global staples groups such as Procter &amp; Gamble, Nestlé, L'Oréal and Colgate-Palmolive. Procter &amp; Gamble has often been held up as a benchmark for consistent execution, with focused categories and strong margins. L'Oréal, as a pure beauty company, has generally commanded a higher valuation, reflecting faster growth in its category. Part of Unilever's strategy has been to move its mix towards higher-growth categories such as beauty and wellbeing, which would, if successful, justify a richer valuation over time.</p>
+<h2>A note on dividends</h2>
+<p>Unilever has paid dividends for many decades and is a common holding in UK income portfolios. Its dividend is paid quarterly and has generally grown steadily, supported by strong free cash flow. Our guide to <a href="/articles/dividend-cover-payout-ratio/">dividend cover</a> shows how to check whether a staples dividend is sustainable.</p>
+<h2>The ice cream separation as a case study</h2>
+<p>Separating ice cream illustrates why companies demerge businesses. Ice cream needs a cold supply chain, freezers in shops and heavy seasonal investment, all very different from shampoo or stock cubes. Management argued that the two businesses would each perform better with dedicated management and capital allocation. Our article on <a href="/articles/spin-offs-special-situations/">spin-offs</a> explains why such separations can create value for shareholders and what to check.</p>`},
 
 {id:'lseg-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: London Stock Exchange Group is now mostly a data company',
@@ -1827,7 +1977,13 @@ body:`<p>Ask most people what the London Stock Exchange Group does and they will
 <li>Volumes in SwapClear and other clearing services.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>LSEG shows why a company's name can be misleading and why reading the segment reporting matters. It also illustrates how acquisitions can transform a business model, with all the integration risk that brings. If you are interviewing in London, it is an ideal company to know well: it sits at the heart of the city's financial system and touches markets, data, technology and regulation all at once.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>Why data businesses are valuable</h2>
+<p>Financial data has three attractive features. Customers rely on it daily for trading, valuation and compliance, so it is hard to cut even in downturns. Contracts usually run for a year or more and renew automatically. And once data is embedded in a customer's systems and workflows, switching is costly and risky. The challenge is that customers, particularly banks, constantly push to reduce what they pay, and new technology can lower the cost of collecting some data. Growth therefore depends on adding new datasets, better tools and deeper integration.</p>
+<h2>Interview angle</h2>
+<p>If you are asked to discuss a UK company in an interview, LSEG offers rich material: the Refinitiv acquisition and its integration, the Microsoft partnership, the value of indices in a world of passive investing, and the debate about London's competitiveness as a listing venue.</p>
+<h2>Revenue quality</h2>
+<p>When analysing a company like LSEG, it helps to split revenue into recurring subscriptions, contracted licences, and transaction-based fees. The higher the recurring share, the more predictable the business and, usually, the higher the multiple investors will pay. LSEG's management has emphasised the large and rising share of its revenue that is recurring, which is central to its argument that the group should be valued more like an information services company than a traditional exchange.</p>`},
 
 {id:'hermes-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: Hermès and the economics of saying no',
@@ -1864,7 +2020,14 @@ body:`<p>Hermès is an unusual company. It has been controlled by the same famil
 <li>Price increases announced each year.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>Hermès is the clearest example of a business that grows by restraint. When building a valuation, analysts usually model demand. At Hermès, the more useful question is what the company will choose to supply. It is a reminder that the best competitive advantages are often cultural and slow-built, which makes them hard to copy. See our article on <a href="/articles/economic-moats/">economic moats</a>.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>Why waiting lists support value</h2>
+<p>Scarcity at Hermès works on several levels. Customers who cannot simply buy a Birkin value it more highly when they eventually do. Strong resale prices for certain bags reinforce the perception that they hold value, which supports the price of new ones. And because demand is not fully met, a fall in demand during a downturn shortens queues rather than leaving stock unsold, protecting margins. The company effectively holds a reserve of unmet demand that cushions bad years.</p>
+<h2>Questions an analyst would ask</h2>
+<ul><li>How many new artisans and workshops does Hermès plan each year, and does that cap leather goods growth?</li>
+<li>Can categories beyond leather goods, such as ready-to-wear, jewellery and beauty, grow without diluting the brand?</li>
+<li>How much of demand comes from a small number of very wealthy clients, and how stable are they?</li>
+<li>What would a prolonged global downturn in luxury spending do to the waiting lists that protect pricing?</li></ul>`},
 
 {id:'tsmc-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: TSMC, the factory behind almost every advanced chip',
@@ -1897,7 +2060,11 @@ body:`<p>Most people have never bought a product from TSMC, yet almost every sma
 <li>Progress on next-generation nodes and advanced packaging capacity.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>TSMC illustrates how a business model, not just a product, can create a moat: being a neutral manufacturer for everyone attracted volume, volume created learning, and learning created a lead competitors struggle to close. It also shows that risk is not only about the business. Geopolitics can matter as much as margins. Our article on <a href="/articles/economic-moats/">economic moats</a> discusses scale advantages.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>Capital intensity and returns</h2>
+<p>Chipmaking is one of the most capital-intensive industries in the world. TSMC's annual capital spending runs to tens of billions of dollars. What makes the business attractive despite this is that its technology lead allows it to earn high returns on that capital, well above most manufacturers. Analysts watch return on invested capital closely: if overseas fabs, subsidies and competition push returns down, the investment case changes. Our article on <a href="/articles/return-on-invested-capital/">return on invested capital</a> explains the measure.</p>
+<h2>The cycle in practice</h2>
+<p>Semiconductor demand moves in cycles. When electronics sales boom, customers order more chips than they need, building inventory; when demand cools, they cut orders sharply while they work through that stock. Foundries feel these swings in their utilisation rates, the share of their capacity in use, which in turn drives margins. Even with a technology lead, TSMC has experienced years of falling revenue during inventory corrections. Understanding where the industry sits in this cycle is as important as understanding TSMC's competitive position.</p>`},
 
 {id:'nvidia-research-note',cat:'research',date:'2026-12-10',
 title:'Research note: Nvidia, from gaming graphics to the engine of the AI boom',
@@ -1933,7 +2100,11 @@ body:`<p>Few companies have changed as quickly as Nvidia. For most of its histor
 <li>Changes in export rules.</li></ul>
 <h2>Lessons for analysts</h2>
 <p>Nvidia is a reminder that long-term investments in capabilities, like CUDA, can look wasteful for years before paying off spectacularly. It also shows the difficulty of analysing companies at the centre of a boom: the key questions concern customers' returns on their spending, not just Nvidia's own numbers. When pitching a company like this in an interview, separate the quality of the business from the expectations already in the share price. Our guide to <a href="/articles/stock-pitch-structure/">structuring a stock pitch</a> shows how.</p>
-<p class="cap">This note is for education and does not recommend buying or selling any security.</p>`},
+<p class="cap">This note is for education and does not recommend buying or selling any security.</p>
+<h2>Training versus inference</h2>
+<p>AI computing has two main phases. Training builds a model by processing vast amounts of data, typically in giant clusters of GPUs over weeks or months. Inference uses the trained model to answer queries, generate text or images and power applications, and it happens continuously at enormous scale once a product is popular. Nvidia dominated the training boom. Inference may prove more competitive, because it rewards efficiency and cost per query, where custom chips and rivals can compete more effectively. How Nvidia's share of inference develops is one of the most important questions for its long-term growth.</p>
+<h2>How analysts debate the numbers</h2>
+<p>Bulls argue that AI is a multi-decade shift in computing, comparable to the move to the internet or mobile, and that Nvidia's combination of hardware, networking and software will keep it at the centre. Bears argue that today's spending reflects a race among a few very large buyers that cannot continue at this pace, and that margins will fall as competition and customers' own chips mature. Both sides agree that the key evidence will be whether AI applications generate enough revenue for Nvidia's customers to keep investing.</p>`},
 /* NEW-BATCH-END */
 
 {id:'how-to-get-a-spring-week',cat:'careers',date:'2026-12-08',

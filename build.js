@@ -14,10 +14,11 @@ const ROOT = __dirname, OUT = path.join(ROOT, 'dist');
 /* ---------- load data ---------- */
 const ctx = { window: {} };
 vm.createContext(ctx);
-for (const f of ['articles.js', 'internships.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
+for (const f of ['articles.js', 'internships.js', 'interview.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), ctx);
 const A = ctx.window.VELETA_ARTICLES.slice().sort((x, y) => y.date.localeCompare(x.date));
 const IN = ctx.window.VELETA_INTERNSHIPS;
 const CHECKED = ctx.window.VELETA_CHECKED;
+const IQ = ctx.window.VELETA_IQ || [], IQC = ctx.window.VELETA_IQ_CATS || [];
 
 const CATS = { investing: 'Investing', stocks: 'Stocks', research: 'Research', etfs: 'ETFs', dividends: 'Dividends', vc: 'Venture capital', startups: 'Startups', 'personal-finance': 'Personal finance', careers: 'Careers' };
 const SEC = { IB: 'Investment banking', AM: 'Asset management', HF: 'Hedge funds', PC: 'Private capital', MT: 'Markets & trading' };
@@ -92,7 +93,7 @@ ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/<
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
 <div><h4>Invest</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
-<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/topics/careers/">Career articles</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/topics/careers/">Career articles</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
 </body>
@@ -409,7 +410,47 @@ function feeds() {
   const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const items = A.slice(0, 30).map(a => `<item><title>${x(strip(a.title))}</title><link>${SITE}/articles/${a.id}/</link><guid>${SITE}/articles/${a.id}/</guid><pubDate>${pd(a.date).toUTCString()}</pubDate><description>${x(strip(a.dek))}</description></item>`).join('\n');
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Veleta Finance</title><link>${SITE}/</link><description>Investing explained clearly, plus UK finance internship and spring week dates.</description><language>en-gb</language>\n${items}\n</channel></rss>\n`);
-  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
+  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n- [Interview questions](${SITE}/interview-questions/): finance interview questions with model answers\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
+}
+
+
+/* ---------- interview question bank ---------- */
+function interviewPages() {
+  const lvl = ['', 'Basic', 'Intermediate', 'Hard'];
+  const qHtml = (x, i) => `<details class="iq" data-c="${x.c}" data-l="${x.l}"><summary><span class="iqn">${String(i + 1).padStart(2, '0')}</span><span class="iqq">${esc(x.q)}</span><span class="iql l${x.l}">${lvl[x.l]}</span></summary><div class="iqa">${x.a}</div></details>`;
+  const faq = list => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: list.map(x => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: strip(x.a) } })) });
+  const practice = `<section class="drill" id="drill" hidden><div class="dcard"><p class="dmeta"></p><h2 class="dq"></h2><div class="da" hidden></div><div class="dbtn"><button type="button" class="btn" data-a="show">Show answer</button><button type="button" class="btn ghost" data-a="next">Next question</button></div><p class="dprog"></p></div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){const all=[...document.querySelectorAll('details.iq')];let pool=all,i=0;const d=document.getElementById('drill');if(!d)return;const q=d.querySelector('.dq'),a=d.querySelector('.da'),m=d.querySelector('.dmeta'),pr=d.querySelector('.dprog');
+function shuffle(x){x=x.slice();for(let k=x.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[x[k],x[j]]=[x[j],x[k]]}return x}
+function show(){const e=pool[i];q.textContent=e.querySelector('.iqq').textContent;a.innerHTML=e.querySelector('.iqa').innerHTML;a.hidden=true;m.textContent=(e.closest('[data-cat]')||{dataset:{}}).dataset.cat||e.querySelector('.iql').textContent;pr.textContent='Question '+(i+1)+' of '+pool.length}
+document.querySelectorAll('[data-drill]').forEach(b=>b.addEventListener('click',()=>{const c=b.dataset.drill;pool=shuffle(c==='all'?all:all.filter(e=>e.dataset.c===c));i=0;d.hidden=false;show();d.scrollIntoView({behavior:'smooth',block:'start'})}));
+d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.a==='show')a.hidden=false;else{i=(i+1)%pool.length;show()}});});</script>`;
+  const catBlock = c => { const list = IQ.filter(x => x.c === c.id); return `<section class="iqs" data-cat="${esc(c.name)}" id="${c.id}"><div class="iqh"><h2><a href="/interview-questions/${c.id}/">${esc(c.name)}</a> <span class="muted">${list.length}</span></h2><button type="button" class="btn ghost sm" data-drill="${c.id}">Practise these</button></div><p class="muted">${esc(c.d)}</p>${list.map(qHtml).join('')}</section>`; };
+  const body = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / Interview questions</nav>
+<p class="kicker">Careers · Interview prep</p>
+<h1>Finance interview questions and answers</h1>
+<p class="dek">${IQ.length} questions that come up in investment banking, markets, asset management and private equity interviews, with clear model answers. Read them, or switch to practice mode and test yourself one card at a time.</p>
+<div class="cta"><button type="button" class="btn" data-drill="all">Start practice mode</button><a class="btn ghost" href="/#internships">See which programmes are open</a></div>
+<nav class="iqnav">${IQC.map(c => `<a href="#${c.id}">${esc(c.name)}</a>`).join('')}</nav>
+${practice}
+${IQC.map(catBlock).join('')}
+<p class="muted small">Model answers are a starting point. Interviewers want to hear your own reasoning, so practise saying answers out loud in your own words.</p>
+${shareHtml('/interview-questions/', 'Finance interview questions with model answers, plus a practice mode')}
+</div>`;
+  write('interview-questions/index.html', page({ title: `Finance interview questions and answers (${IQ.length} questions) | Veleta Finance`, desc: `${IQ.length} investment banking, markets, asset management and private equity interview questions with model answers and a free practice mode.`, url: '/interview-questions/', body, ld: [faq(IQ)] }));
+  const out = ['/interview-questions/'];
+  for (const c of IQC) {
+    const list = IQ.filter(x => x.c === c.id);
+    const b = `<div class="wrap narrow"><nav class="crumbs"><a href="/#careers">Careers</a> / <a href="/interview-questions/">Interview questions</a> / ${esc(c.name)}</nav>
+<p class="kicker">Interview prep</p><h1>${esc(c.name)} interview questions</h1><p class="dek">${esc(c.d)}</p>
+<div class="cta"><button type="button" class="btn" data-drill="${c.id}">Practise these</button><a class="btn ghost" href="/interview-questions/">All ${IQ.length} questions</a></div>
+${practice}<section class="iqs" data-cat="${esc(c.name)}">${list.map(qHtml).join('')}</section>
+<h2 class="sub">More question sets</h2><ul class="plist">${IQC.filter(o => o !== c).map(o => `<li><a href="/interview-questions/${o.id}/"><span class="pw open">${IQ.filter(x => x.c === o.id).length} Qs</span><span><b>${esc(o.name)}</b> ${esc(o.d)}</span></a></li>`).join('')}</ul></div>`;
+    write(`interview-questions/${c.id}/index.html`, page({ title: `${c.name} interview questions and answers | Veleta Finance`, desc: `${list.length} ${c.name.toLowerCase()} interview questions with model answers. ${c.d}`, url: `/interview-questions/${c.id}/`, body: b, ld: [faq(list)] }));
+    out.push(`/interview-questions/${c.id}/`);
+  }
+  return out;
 }
 
 /* ---------- IndexNow key (lets Bing and others be told about new pages) ---------- */
@@ -418,11 +459,11 @@ const INDEXNOW_KEY = 'a7c3e9f15b2d4c86b0e4f9a1d3c5e7b2';
 /* ---------- run ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT);
-for (const f of ['index.html', 'articles.js', 'internships.js', 'CNAME'].filter(f => fs.existsSync(path.join(ROOT, f)))) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
+for (const f of ['index.html', 'articles.js', 'internships.js', 'interview.js', 'CNAME'].filter(f => fs.existsSync(path.join(ROOT, f)))) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 const rows = internshipPages();
 articlePages();
-const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages());
+const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages());
 feeds();
 calendarFeeds();
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);

@@ -80,3 +80,32 @@ h1{font-size:clamp(34px,5vw,54px)}
 .flist b{display:block;font-size:16px}.flist span{font-size:13px;color:var(--soft)}
 .flist a:hover b{color:var(--red)}
 @media(max-width:700px){.flist{columns:1}}
+/* interview question bank */
+.iqnav{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 8px}
+.iqnav a{text-decoration:none;font-size:13.5px;font-weight:600;padding:7px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--panel)}
+.iqnav a:hover{border-color:var(--ink)}
+.iqs{margin-top:44px}
+.iqh{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.iqh h2 a{text-decoration:none}
+.iq{border-top:1px solid var(--rule)}
+.iq:last-of-type{border-bottom:1px solid var(--rule)}
+.iq summary{list-style:none;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:baseline;padding:16px 2px;cursor:pointer}
+.iq summary::-webkit-details-marker{display:none}
+.iqn{font:600 12px/1 "IBM Plex Mono",monospace;color:var(--soft)}
+.iqq{font:600 18px/1.35 "Source Serif 4",Georgia,serif}
+.iq[open] .iqq{color:var(--red)}
+.iql{font:600 11px/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;padding:5px 7px;border-radius:4px;background:var(--pale);color:var(--slate)}
+.iql.l3{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.iqa{padding:0 2px 20px 46px;color:var(--ink);line-height:1.7}
+.iqa a{color:var(--slate)}
+.btn.sm{min-height:34px;padding:0 14px;font-size:13.5px}
+.drill{margin:30px 0 10px}
+.dcard{border:1px solid var(--ink);border-radius:14px;padding:26px 26px 20px;background:var(--panel);box-shadow:6px 6px 0 var(--ink)}
+.dmeta{font:600 12px/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin:0 0 12px}
+.dq{font-size:clamp(22px,3vw,28px);margin-bottom:16px}
+.da{line-height:1.7;margin-bottom:16px;padding-top:14px;border-top:1px dashed var(--rule)}
+.dbtn{display:flex;gap:8px;flex-wrap:wrap}
+.dprog{font-size:13px;color:var(--soft);margin:14px 0 0}
+@media (max-width:640px){.iq summary{grid-template-columns:26px 1fr}.iql{grid-column:2;justify-self:start}.iqa{padding-left:38px}}
+button.btn{border:0;cursor:pointer;font-family:inherit}
+.drill,.iqs{scroll-margin-top:84px}

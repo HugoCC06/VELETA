@@ -134,7 +134,7 @@ button,input,select{font:inherit;color:inherit}
     <div class="fgrid">
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
       <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a><a href="/payday/">Dividend calendar</a><a href="/paperhands/">Paperhands game</a></div>
-      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="#careers-reading">Career articles</a></div>
+      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="/interview-questions/">Interview questions</a><a href="#careers-reading">Career articles</a></div>
       <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
     <div class="fine"><span>© <span id="yr"></span> Veleta Finance. Content is for education only and is not investment advice.</span><span>Past performance does not guarantee future results.</span></div>
@@ -315,7 +315,7 @@ button,input,select{font:inherit;color:inherit}
 <style>
 /* careers: hub */
 .ctag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
-.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:32px 8px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:32px 8px}
 .door{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:26px 28px;transition:transform .15s,border-color .15s}
 .door:hover{transform:translateY(-2px);border-color:var(--ink)}
 .door h2{font-size:32px}
@@ -333,7 +333,7 @@ button,input,select{font:inherit;color:inherit}
 .nextl span{font-size:14px;color:var(--soft)}
 .nextl a:hover b{color:var(--red)}
 .kind{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--pale);white-space:nowrap}
-@media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
+@media(max-width:1000px){.doors{grid-template-columns:1fr 1fr}}@media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
 /* careers: board, styled as a departures board */
 .dep{--bd:#0c1216;--bl:#1d2a31;--amber:#ffb627;--dim:#6f8591;--txt:#e8eef1;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 .dhead{padding-block:clamp(36px,5vw,60px) 22px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
@@ -946,6 +946,7 @@ function careersHub(){
   <div class="wrap"><div class="doors">
    <a class="door" href="#internships"><h2>Internship board</h2><p>${IN.length} UK summer internships and spring weeks, sorted into opening soon, open and closed.</p><div class="dstats"><div><b>${open}</b><span>Open now</span></div><div><b>${soon}</b><span>Opening soon</span></div></div><span class="go">Open the board →</span></a>
    <a class="door" href="#outreach"><h2>Outreach tracker</h2><p>Log cold emails, LinkedIn messages and coffee chats, with reminders when it’s time to follow up.</p><div class="dstats"><div><b>${OR.length}</b><span>People contacted</span></div><div><b>${due}</b><span>Follow-ups due</span></div></div><span class="go">Open the tracker →</span></a>
+   <a class="door" href="/interview-questions/"><h2>Interview prep</h2><p>Banking, markets, investing and fit questions with model answers, plus a practice mode that tests you one card at a time.</p><div class="dstats"><div><b>61</b><span>Questions</span></div><div><b>7</b><span>Topics</span></div></div><span class="go">Start practising →</span></a>
   </div></div>
   <div class="wrap topsec"><div><h2>Opening next</h2><p>The next programmes to open applications. Have your CV ready before the date.</p><a class="pill solid" href="#internships" style="margin-top:20px">See the full board</a></div>${nextList(nextOpenings(6))}</div>
   <div class="wrap topsec" style="border:0"><div><h2>Career articles</h2><p>How the finance job market works and how to get hired.</p></div><div class="cgrid" style="padding:0">${L.slice(0,8).map(row).join('')||'<p>No articles yet.</p>'}</div></div>`;

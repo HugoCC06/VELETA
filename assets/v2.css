@@ -145,3 +145,17 @@ table th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-
 .tag,.row .t,.ctag,.kicker,.dmeta{color:var(--soft)!important}
 .door .go,.go{color:var(--ink)!important;text-decoration:underline;text-underline-offset:4px}
 .news .sub button{background:var(--ink)!important;color:var(--bg)!important}
+
+.nlopt{display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:14.5px;color:var(--ink)}
+.nlopt label{display:flex;gap:10px;align-items:center;cursor:pointer}
+.nlopt input{accent-color:var(--ink);width:16px;height:16px}
+.nlfine{font-size:12.5px!important;color:var(--soft)!important;margin-top:10px!important}
+.news .soon{color:var(--ink);min-height:1.2em}
+/* compact sign-up on static pages */
+.nlbox{border:1px solid var(--rule);background:var(--panel);border-radius:3px;padding:22px;margin:40px 0 10px}
+.nlbox h2{font-size:24px;margin-bottom:6px}
+.nlbox p{margin:0;color:var(--soft)}
+.nlbox form{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.nlbox input[type=email]{flex:1;min-width:200px;min-height:42px;padding:0 12px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:2px;font:inherit}
+.nlbox button{min-height:42px;padding:0 18px;border:0;border-radius:2px;background:var(--ink);color:var(--bg);font:600 12.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.nlbox .st{font-size:14px;margin-top:10px;color:var(--ink)}

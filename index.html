@@ -599,7 +599,7 @@ function home(){
   $('#msvg').innerHTML=`<path d="M0 150 ${s.v.map((v,i)=>`L${X(i)} ${Y(v)}`).join(' ')} L600 150Z" fill="var(--red)"/><path d="M0 150 ${s.c.map((v,i)=>`L${X(i)} ${Y(v)}`).join(' ')} L600 150Z" fill="var(--b2)"/>`;
 }
 function newsBand(){
-  return `<section class="news" id="nl"><div class="wrap"><div><h2>The Vane, a weekly letter</h2><p>One idea, one chart, one company and one career note, every Sunday. Free, short and written to be read in five minutes.</p><form class="sub" novalidate><label for="nl-email" class="vh">Email address</label><input id="nl-email" type="email" placeholder="you@example.com" autocomplete="email"><button type="submit">Subscribe</button></form><p class="soon" role="status" aria-live="polite"></p></div>
+  return `<section class="news" id="nl"><div class="wrap"><div><h2>The Vane, a weekly letter</h2><p>One idea, one chart, one company and one career note, every Sunday, plus an alert when the programmes you care about open. Free, short and written to be read in five minutes.</p><form class="sub" novalidate><label for="nl-email" class="vh">Email address</label><input id="nl-email" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Subscribe</button></form><div class="nlopt"><label><input type="checkbox" name="w" value="vane" checked> The Vane, every Sunday</label><label><input type="checkbox" name="w" value="alerts" checked> Email me when spring weeks and internships open</label></div><p class="soon" role="status" aria-live="polite"></p><p class="nlfine">Free. One click to unsubscribe from any email. We only use your address to send these.</p></div>
   <div class="issue"><div class="h"><span>The Vane, a preview of the format</span><span>Sunday</span></div><ol><li><b>The idea</b><span>Why most investors should own the index</span></li><li><b>The chart</b><span>Price return versus total return over thirty years</span></li><li><b>The company</b><span>Visa: who actually takes the credit risk?</span></li><li><b>The career note</b><span>When boutique firms really hire interns</span></li></ol></div></div></section>`;
 }
 function category(id){
@@ -968,7 +968,13 @@ function careersHub(){
   <div class="wrap topsec" style="border:0"><div><h2>Career articles</h2><p>How the finance job market works and how to get hired.</p></div><div class="cgrid" style="padding:0">${L.slice(0,8).map(row).join('')||'<p>No articles yet.</p>'}</div></div>`;
 }
 
-main.addEventListener('submit',e=>{const f=e.target.closest('.sub');if(!f)return;e.preventDefault();f.nextElementSibling.textContent="Thanks for your interest. The Vane isn't live yet, so we can't take sign-ups just now. Check back soon."});
+const NLF='https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse';
+main.addEventListener('submit',e=>{const f=e.target.closest('.sub');if(!f)return;e.preventDefault();const box=f.parentElement,st=box.querySelector('.soon'),em=f.querySelector('input[type=email]').value.trim();
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}
+ const w=[...box.querySelectorAll('.nlopt input:checked')].map(i=>i.value);if(!w.length){st.textContent='Pick at least one of the two options.';return}
+ const b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':w.join(',')+' | '+(location.hash||'home')});
+ f.querySelector('button').disabled=true;st.textContent='Signing you up…';
+ fetch(NLF,{method:'POST',mode:'no-cors',body:b}).then(()=>{f.reset();st.textContent="You're on the list. Look out for the first email."}).catch(()=>{st.textContent='Something went wrong. Please try again in a minute.'}).finally(()=>{f.querySelector('button').disabled=false})});
 /* search */
 const find=$('#find'),q=$('#q'),qr=$('#qr');
 function openFind(){find.hidden=false;q.value='';results();q.focus()}

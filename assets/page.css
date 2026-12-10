@@ -109,3 +109,4 @@ h1{font-size:clamp(34px,5vw,54px)}
 @media (max-width:640px){.iq summary{grid-template-columns:26px 1fr}.iql{grid-column:2;justify-self:start}.iqa{padding-left:38px}}
 button.btn{border:0;cursor:pointer;font-family:inherit}
 .drill,.iqs{scroll-margin-top:84px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

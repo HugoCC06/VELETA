@@ -576,8 +576,8 @@ function home(){
   const dl=new Date().toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',year:'numeric'}).toUpperCase();
   const li=r=>`<li><a href="/internships/${r.x.id}/"><span class="w${r.w==='OPENS'?' s':''}">${r.ph.est?'~':''}${MON(r.ph.d)}</span><span class="f"><b>${esc(r.x.f)}</b> <span>${esc(r.x.n)}</span></span><span class="k">${r.w}</span></a></li>`;
   main.innerHTML=`<section class="fp"><div class="wrap"><div>
-   <div class="dl"><b>VELETA</b><span>${dl}</span><span>LONDON · MADRID</span><i>● LIVE BOARD</i></div>
-   <h1>Read the wind before the <em>market</em> does.</h1>
+   <div class="dl"><span>${dl}</span><span>London · Madrid</span></div>
+   <h1>Which way the wind is blowing in markets and finance careers.</h1>
    <p class="fsub">Clear writing on investing, companies and venture, and a live tracker of every UK finance internship and spring week worth applying to.</p>
    <div class="cta"><a class="pill solid" href="#internships">Open the internship board</a><a class="pill" href="/interview-questions/">Interview prep</a><a class="pill" href="#all">${A.length} articles</a></div></div>
    <aside class="qb" aria-label="Internship board summary"><div class="qh"><span>Careers monitor</span><span>${IN.length} programmes</span></div>

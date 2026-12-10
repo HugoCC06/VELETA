@@ -129,3 +129,19 @@ table th{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-
 .pw.open{color:var(--grn)}.pw{color:var(--amb)}
 .share a{border-radius:2px!important}
 .share button{font-family:var(--mono)!important}
+
+/* v2.1: calmer, less "template". One accent used sparingly, no glowing colours, no grid wallpaper. */
+.fp{background:var(--bg)!important}
+.fp h1{font-size:clamp(40px,5.2vw,72px);line-height:1.02;letter-spacing:-.03em}
+.fp .dl{color:var(--soft)}
+.pill.solid,.btn:not(.ghost){background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important}
+.pill.solid:hover,.btn:not(.ghost):hover{background:#fff!important}
+.sect a.on{background:var(--ink)!important;color:var(--bg)!important}
+.qb .qh{background:transparent!important;color:var(--ink)!important;border-bottom:1px solid var(--rule)}
+.qb .up b,.qb .sn b,.qb .dn b{color:var(--ink)!important}
+.qb li .w,.qb li .w.s{color:var(--ink)!important}
+.pw,.pw.open{color:var(--ink)!important}
+.dcard{box-shadow:none!important;border-color:var(--rule)!important}
+.tag,.row .t,.ctag,.kicker,.dmeta{color:var(--soft)!important}
+.door .go,.go{color:var(--ink)!important;text-decoration:underline;text-underline-offset:4px}
+.news .sub button{background:var(--ink)!important;color:var(--bg)!important}

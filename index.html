@@ -568,10 +568,26 @@ function appsBand(){
 }
 function home(){
   const lead=A.find(a=>a.lead)||A[0],rest=A.filter(a=>a!==lead);
-  main.innerHTML=`<section class="hero">${scene()}<div class="hname"><h1>Veleta Finance</h1><p>Which way the wind is blowing in markets, companies and finance careers.</p></div></section>
+  const rows=boardData(),t=today();
+  const openN=rows.filter(r=>r.ph.col==='open').length,soon14=rows.filter(r=>r.ph.col==='soon'&&days(r.ph.d)<=14).length;
+  const closing=rows.filter(r=>r.ph.col==='open'&&r.ph.d).sort((a,b)=>a.ph.d-b.ph.d).slice(0,3).map(r=>({...r,w:'CLOSES'}));
+  const opening=rows.filter(r=>r.ph.col==='soon').sort((a,b)=>a.ph.d-b.ph.d).slice(0,3).map(r=>({...r,w:'OPENS'}));
+  const closeN=rows.filter(r=>r.ph.col==='open'&&r.ph.d&&days(r.ph.d)<=14).length;
+  const dl=new Date().toLocaleDateString('en-GB',{weekday:'short',day:'2-digit',month:'short',year:'numeric'}).toUpperCase();
+  const li=r=>`<li><a href="/internships/${r.x.id}/"><span class="w${r.w==='OPENS'?' s':''}">${r.ph.est?'~':''}${MON(r.ph.d)}</span><span class="f"><b>${esc(r.x.f)}</b> <span>${esc(r.x.n)}</span></span><span class="k">${r.w}</span></a></li>`;
+  main.innerHTML=`<section class="fp"><div class="wrap"><div>
+   <div class="dl"><b>VELETA</b><span>${dl}</span><span>LONDON · MADRID</span><i>● LIVE BOARD</i></div>
+   <h1>Read the wind before the <em>market</em> does.</h1>
+   <p class="fsub">Clear writing on investing, companies and venture, and a live tracker of every UK finance internship and spring week worth applying to.</p>
+   <div class="cta"><a class="pill solid" href="#internships">Open the internship board</a><a class="pill" href="/interview-questions/">Interview prep</a><a class="pill" href="#all">${A.length} articles</a></div></div>
+   <aside class="qb" aria-label="Internship board summary"><div class="qh"><span>Careers monitor</span><span>${IN.length} programmes</span></div>
+   <div class="qs"><a class="up" href="#internships"><b>${openN}</b><span>Open now</span></a><a class="sn" href="#internships"><b>${soon14}</b><span>Opening in 14 days</span></a><a class="dn" href="#internships"><b>${closeN}</b><span>Closing in 14 days</span></a></div>
+   <div class="qt">Closing next</div><ol>${closing.map(li).join('')}</ol>
+   <div class="qt">Opening next</div><ol>${opening.map(li).join('')}</ol>
+   <div class="qf"><span>Checked ${MON(pd(window.VELETA_CHECKED||'2026-12-10'))}</span><a href="#internships">Full board →</a></div></aside>
+  </div></section>
   <div class="wrap lead"><article><a class="tag" href="#${lead.cat}">${catOf(lead.cat).name}</a><h2><a href="/articles/${lead.id}/">${lead.title}</a></h2><p class="dek">${lead.dek}</p>${meta(lead)}</article>
   <div class="latest"><h3 class="sec">Latest</h3>${rest.slice(0,4).map(row).join('')}</div></div>
-  <div style="background:var(--panel)"><div class="wrap topsec" style="border:0"><div><span class="ctag">Careers</span><h2>Opening next</h2><p>UK summer internships and spring weeks about to open applications.</p><a class="pill solid" href="#internships" style="margin-top:20px">Open the internship board</a></div>${nextList(nextOpenings(4))}</div></div>
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
   <div class="tlist">${C.map(c=>{const l=A.filter(a=>a.cat===c.id);return `<a href="#${c.id}"><strong>${c.name}<span>${l.length}</span></strong><small>${l[0]?l[0].title:c.d}</small></a>`}).join('')}</div></div>
   <div class="wrap topsec" style="border:0"><div><h2>More reading</h2><p>Recent articles from every desk. The full archive is one click away.</p></div><div class="cgrid" style="padding:0">${rest.slice(4,12).map(row).join('')}</div><a class="pill solid" href="#all" style="margin-top:20px">See all ${A.length} articles</a></div></div>
@@ -982,5 +998,6 @@ function route(){
 addEventListener('hashchange',route);route();
 }
 </script>
+<link rel="stylesheet" href="assets/v2.css">
 </body>
 </html>

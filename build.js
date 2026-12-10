@@ -201,7 +201,7 @@ ${a.cat === 'careers' ? `<div class="cta"><a class="btn" href="/internships/">Se
 ${more.length ? `<h2 class="sub">More in ${CATS[a.cat]}</h2><ul class="alist">${more.map(m => `<li><a href="/articles/${m.id}/"><b>${m.title}</b><span>${m.dek}</span></a></li>`).join('')}</ul>` : ''}
 </article>`;
     const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: strip(a.title), description: strip(a.dek), datePublished: a.date, dateModified: a.date, image: SITE + '/assets/og.png', mainEntityOfPage: SITE + `/articles/${a.id}/`, author: { '@type': 'Organization', name: 'Veleta Finance', url: SITE }, publisher: { '@type': 'Organization', name: 'Veleta Finance', logo: { '@type': 'ImageObject', url: SITE + '/assets/og.png' } } }, crumbLd([[CATS[a.cat], `/topics/${a.cat}/`], [strip(a.title), `/articles/${a.id}/`]])];
-    write(`articles/${a.id}/index.html`, page({ title: `${strip(a.title)} | Veleta Finance`, desc: strip(a.dek), url: `/articles/${a.id}/`, body, type: 'article', ld }));
+    write(`articles/${a.id}/index.html`, page({ title: `${strip(a.title)} | Veleta Finance`, desc: strip(a.dek), url: `/articles/${a.id}/`, body, type: 'article', ld, img: `assets/og/a/${a.id}.jpg` }));
   }
 }
 

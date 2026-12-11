@@ -37,6 +37,7 @@ h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spaci
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--slate);outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.door.wide{grid-column:1/-1}.ptag{display:inline-block;font:600 11px/1 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;padding:4px 6px;vertical-align:middle}.probar{display:flex;gap:24px;align-items:center;justify-content:space-between;border:1px solid var(--rule);padding:22px 24px;margin-top:28px;margin-bottom:8px}.probar h2{font-size:26px;margin:10px 0 6px}.probar p{margin:0;color:var(--soft);max-width:640px}.pcta{display:flex;gap:10px;flex-wrap:wrap;flex-shrink:0}@media(max-width:760px){.probar{flex-direction:column;align-items:flex-start}}
 </style>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script>
 </head>
@@ -71,7 +72,7 @@ button,input,select{font:inherit;color:inherit}
 <header class="mast">
   <div class="wrap mrow">
     <a class="logo" href="#" aria-label="Veleta Finance home"><span class="tab"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22V6M5 9h14M14 9l5-3M5 9l3 3"/><circle cx="12" cy="4" r="1.6" fill="#fff" stroke="none"/></svg></span>Veleta<em>&nbsp;Finance</em></a>
-    <nav class="sect" aria-label="Sections"><a href="#invest" id="s-invest">Invest</a><a href="#careers" id="s-careers">Careers</a></nav>
+    <nav class="sect" aria-label="Sections"><a href="#invest" id="s-invest">Invest</a><a href="#careers" id="s-careers">Careers</a><a href="/pro/" id="s-pro">Pro</a></nav>
     <nav class="mlinks">
       <a class="pill hide" href="#about">About</a>
       <a class="pill hide" href="#contact">Contact</a>
@@ -134,7 +135,7 @@ button,input,select{font:inherit;color:inherit}
     <div class="fgrid">
       <div><div class="logo" style="margin-bottom:12px">Veleta Finance</div><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
       <div><h4>Invest</h4><a href="#investing">Investing</a><a href="#stocks">Stocks</a><a href="#etfs">ETFs</a><a href="#dividends">Dividends</a><a href="#vc">Venture capital</a><a href="#tools">Calculators</a><a href="/payday/">Dividend calendar</a><a href="/paperhands/">Paperhands game</a></div>
-      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="/interview-questions/">Interview questions</a><a href="#careers-reading">Career articles</a></div>
+      <div><h4>Careers</h4><a href="#careers">Careers home</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/firms/">Firms</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="#internships">Internship board</a><a href="#outreach">Outreach tracker</a><a href="/interview-questions/">Interview questions</a><a href="#careers-reading">Career articles</a></div>
       <div><h4>Veleta</h4><a href="#tools">Tools</a><a href="#all">All articles</a><a href="#newsletter">Newsletter</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     </div>
     <div class="fine"><span>© <span id="yr"></span> Veleta Finance. Content is for education only and is not investment advice.</span><span>Past performance does not guarantee future results.</span></div>
@@ -586,6 +587,7 @@ function home(){
    <div class="qt">Opening next</div><ol>${opening.map(li).join('')}</ol>
    <div class="qf"><span>Checked ${MON(pd(window.VELETA_CHECKED||'2026-12-10'))}</span><a href="#internships">Full board →</a></div></aside>
   </div></section>
+  <div class="wrap"><div class="probar"><div><span class="ptag">Veleta Pro</span><h2>Most applicants are rejected at the online test.</h2><p>Practise the numerical, verbal, critical thinking, situational judgement and mental maths tests banks and trading firms use. Timed, with full explanations.</p></div><div class="pcta"><a class="pill solid" href="/practice/">Try a free test</a><a class="pill" href="/pro/">See Pro</a></div></div></div>
   <div class="wrap lead"><article><a class="tag" href="#${lead.cat}">${catOf(lead.cat).name}</a><h2><a href="/articles/${lead.id}/">${lead.title}</a></h2><p class="dek">${lead.dek}</p>${meta(lead)}</article>
   <div class="latest"><h3 class="sec">Latest</h3>${rest.slice(0,4).map(row).join('')}</div></div>
   <div class="wrap topsec"><div><h2>Nine desks, one notebook</h2><p>Every article sits in one of these topics. Start with whatever you are deciding right now.</p></div>
@@ -962,6 +964,7 @@ function careersHub(){
   <div class="wrap"><div class="doors">
    <a class="door" href="#internships"><h2>Internship board</h2><p>${IN.length} UK summer internships and spring weeks, sorted into opening soon, open and closed.</p><div class="dstats"><div><b>${open}</b><span>Open now</span></div><div><b>${soon}</b><span>Opening soon</span></div></div><span class="go">Open the board →</span></a>
    <a class="door" href="#outreach"><h2>Outreach tracker</h2><p>Log cold emails, LinkedIn messages and coffee chats, with reminders when it’s time to follow up.</p><div class="dstats"><div><b>${OR.length}</b><span>People contacted</span></div><div><b>${due}</b><span>Follow-ups due</span></div></div><span class="go">Open the tracker →</span></a>
+   <a class="door wide" href="/practice/"><h2>Online test practice <span class="ptag">Pro</span></h2><p>Most applicants are rejected at the online test stage. Practise numerical, verbal, critical thinking, situational judgement and mental maths tests, timed and with explanations. Free samples; unlimited with Veleta Pro.</p><span class="go">Practise free →</span></a>
    <a class="door" href="/interview-questions/"><h2>Interview prep</h2><p>Banking, markets, investing and fit questions with model answers, plus a practice mode that tests you one card at a time.</p><div class="dstats"><div><b>61</b><span>Questions</span></div><div><b>7</b><span>Topics</span></div></div><span class="go">Start practising →</span></a>
    <a class="door" href="/cv-checker/"><h2>CV checker</h2><p>Check your CV against what UK banks and trading firms look for: one page, grades, numbers, action verbs. Instant, free and private.</p><div class="dstats"><div><b>10s</b><span>To check</span></div><div><b>0</b><span>Uploads</span></div></div><span class="go">Check my CV →</span></a>
   </div></div>

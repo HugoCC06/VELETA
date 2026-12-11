@@ -6,7 +6,7 @@
    sector: IB investment banking, AM asset management, HF hedge funds, PC private capital, MT markets & trading
    kind:   'summer' or 'spring'
    estimate: 1 when the opening date is a forecast from last year's date (lastYearOpen) */
-window.VELETA_CHECKED='2026-12-10';
+window.VELETA_CHECKED='2026-12-11';
 window.VELETA_SOURCE='https://app.the-trackr.com/uk-finance/summer-internships';
 (function(){
 const out=[];
@@ -73,7 +73,7 @@ R('Barings','2027 Investment Management Summer Internship','AM','summer','2026-0
 R('Schroders','2027 Internship Programme','AM','summer','2026-08-28','2026-10-27',0,0,'https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs','2025-10-14','apply','');
 R('Fenchurch Advisory','2027 Summer Internship Programme','IB','summer','2026-08-31','2026-10-11',0,0,'https://apptrkr.io/fenchurch-advisory/fenchurch-advisory-2026-2027/fenchurch-2027-summer-internship-programme-uk','2025-08-19','apply','');
 R('Greenhill','2027 Summer Internship','IB','summer','2026-08-31','2026-10-11',0,0,'https://pod2.app.loxo.co/job/MzgwNDIteDQzM2RvbDUwdXQxcjQyNQ','2025-08-25','apply','');
-R('J.P. Morgan','2027 Summer Internship Program','IB','summer','2026-08-31','',0,0,'https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates','2025-08-31','page','');
+R('J.P. Morgan','2027 Summer Internship Program','IB','summer','2026-08-31','2026-11-01',0,0,'https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates','2025-08-31','page','');
 R('Nomura','2027 Summer Internship Programme','IB','summer','2026-08-31','2026-12-02',0,0,'https://nomuracampus.tal.net/candidate/jobboard/vacancy/1/adv/','2025-09-01','page','');
 R('PIMCO','2027 Summer Intern, Product Analyst','AM','summer','2026-08-31','2026-12-07',0,0,'https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/jobs','2025-08-31','apply','');
 R('PJT Partners','2027 Summer Analyst','IB','summer','2026-08-31','2026-10-04',0,0,'https://www.pjtpartners.com/careers/students','2025-08-31','page','');
@@ -169,7 +169,7 @@ R('Liquidnet','Summer Internship 2027','MT','summer','2026-10-30','2026-11-18',0
 R('TP ICAP','Summer Internship 2027','MT','summer','2026-10-30','2026-11-18',0,0,'https://tpicap.com/tpicap/careers/opportunities','2025-11-20','page','');
 R('Rokos Capital Management','RCM Internship Programme 2027','HF','summer','2026-11-01','',1,0,'https://www.rokoscapital.com/careers','2025-11-01','page','');
 R('BBVA','Summer Internship, Corporate & Investment Banking','IB','summer','2026-11-03','2026-11-08',0,0,'https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/BBVA-One-Canada-Square-44th-Floor-Canary-Wharf--London-E14-5AA-UK/Summer-Internship---Corporate---Investment-Banking--Industry-Coverage-_JR00119217','2026-02-10','apply','');
-R('Lloyds Banking Group','Summer Internship 2027','IB','summer','2026-11-03','2027-02-01',0,0,'https://www.lloydsbankinggrouptalent.com/our-opportunities/undergraduates/summer-internship-faqs/','2025-11-17','page','');
+R('Lloyds Banking Group','Summer Internship 2027','IB','summer','2026-11-03','2026-12-20',0,0,'https://www.lloydsbankinggrouptalent.com/our-opportunities/undergraduates/summer-internship-faqs/','2025-11-17','page','');
 R('STJ Advisors','Summer Internship Program 2027','IB','summer','2026-11-03','2026-11-15',0,0,'https://www.stjadvisors.com/careers','2025-11-22','apply','');
 R('Columbia Threadneedle','Investments Internship 2027','AM','summer','2026-11-07','',1,0,'https://www.columbiathreadneedle.com/en/gb/institutional/careers/early-careers/','2025-11-07','page','');
 R('Aspect Capital','Short Term Research Intern','HF','summer','2026-11-09','',0,0,'https://aspectcapital-42aeea.careers.hibob.com/jobs/b91988a7-fc10-4fdd-b05c-7a4ef6f72d61','2025-11-13','apply','');
@@ -185,7 +185,7 @@ R('Stifel','Investment Banking Summer Intern 2027','IB','summer','2026-11-27',''
 R('Burford Capital','Summer Analyst Internship 2027','PC','summer','2026-12-03','',1,0,'https://careers.burfordcapital.com/','2025-12-03','page','');
 R('Teza Technologies','2027 Quantitative Research Internship','MT','summer','2026-12-04','2027-02-28',0,0,'https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8','2026-01-20','apply','');
 R('Vanguard','Investment Management Internship, Summer 2027','AM','summer','2026-12-07','2027-01-10',0,0,'https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496','2025-12-02','apply','');
-R('Zeus Capital','Zeus 2027 Internship','IB','summer','2026-12-09','2026-12-18',0,0,'https://zeuscapital.co.uk/news/zeus-2027-internship/','2026-02-16','apply','');
+R('Zeus Capital','Zeus 2027 Internship','IB','summer','2026-12-07','2026-12-18',0,0,'https://zeuscapital.co.uk/zeus-2027-internship/','2026-02-16','apply','');
 R('Caxton Associates','2027 Summer Internship Programme','HF','summer','2026-12-16','',1,0,'https://www.caxton.com/careers/','2025-12-16','page','');
 R('BGF','2027 Summer Internship Programme','PC','summer','2026-12-19','',1,0,'https://bgf.breezy.hr/p/f73778c7640701-summer-internship-2027','2025-12-19','page','');
 R('Sona Asset Management','Summer Intern Programme 2027','PC','summer','2026-12-19','',1,0,'https://www.sona.com/careers/','2025-12-19','page','');
@@ -240,7 +240,7 @@ R('Dare','Spring Insight Week 2027','MT','spring','2026-10-29','',1,0,'https://c
 R('Deutsche Bank','Spring Into Banking Programme 2027','IB','spring','2026-11-02','2026-11-29',0,0,'https://careers.db.com/students-graduates/insight-programmes','2025-11-04','page','');
 R('Morgan Stanley','2027 Company and ISG Spring Insight Event','IB','spring','2026-11-04','2027-03-21',0,0,'https://www.morganstanley.com/people/students-graduates','2026-01-14','page','');
 R('HSBC','2027 Spring Insight Programme','IB','spring','2026-11-05','2026-12-02',0,0,'https://www.hsbc.com/careers/students-and-graduates/insight-programmes','2025-11-04','page','');
-R('Fidelity International','2027 Spring Insight Programme','AM','spring','2026-11-13','',0,0,'https://careers.fidelityinternational.com/early-careers-overview/interns-and-insights/internships/','2025-12-01','page','');
+R('Fidelity International','2027 Spring Insight Programme','AM','spring','2026-11-13','2027-01-31',0,0,'https://careers.fidelityinternational.com/early-careers-overview/interns-and-insights/internships/','2025-12-01','page','');
 R('RBC Capital Markets','STEM into Spring','IB','spring','2026-11-15','',1,0,'https://www.rbccm.com/en/careers/campus-recruiting','2025-11-15','page','STEM or diversity organisation');
 R('Five Rings','QT Connect 2027','MT','spring','2026-11-16','2027-01-18',0,0,'https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008','','apply','');
 R('Perella Weinberg','2027 Advisory Prep Programme','IB','spring','2026-11-17','',1,0,'https://pwpartners.com/careers/intern-graduate-recruitment/','2025-11-17','page','BAME/LGBT/Women');

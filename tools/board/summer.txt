@@ -1,5 +1,5 @@
 IB|Citi|Summer Analyst 2027|19 Oct 26||01 Sep 25|
-IB|J.P. Morgan|2027 Summer Internship Program|31 Aug 26||31 Aug 25|
+IB|J.P. Morgan|2027 Summer Internship Program|31 Aug 26|01 Nov 26|31 Aug 25|
 IB|Goldman Sachs|2027 Summer Analyst Programme|15 Aug 26||15 Aug 25|higher.gs.com/campus
 IB|Morgan Stanley|2027 Summer Analyst Programme|12 Oct 26|07 Dec 26|31 Aug 25|
 IB|Deutsche Bank|Internship Programme 2027|06 Oct 26|30 Oct 26|07 Sep 25|
@@ -18,9 +18,9 @@ IB|Perella Weinberg|2027 Advisory Summer Analyst Programme|21 Aug 26|01 Oct 26|2
 IB|Rothschild & Co|2027 Summer Analyst Programme|19 Aug 26|27 Sep 26|12 Aug 25|rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-d1e4b70a3b97/candidate/jobboard/vacancy/2/adv/
 IB|LionTree|2027 Summer Internship Programme|17 Aug 26|21 Sep 26||job-boards.greenhouse.io/liontree/jobs/5213296007
 IB|Qatalyst Partners|2027 M&A Advisory Summer Internship|05 Aug 26|22 Oct 26|18 Aug 25|apptrkr.io/qatalyst-partners/intern-campaign-2027
-IB|Zeus Capital|Zeus 2027 Internship|09 Dec 26|18 Dec 26|16 Feb 26|zeuscapital.co.uk/news/zeus-2027-internship/
+IB|Zeus Capital|Zeus 2027 Internship|07 Dec 26|18 Dec 26|16 Feb 26|zeuscapital.co.uk/zeus-2027-internship/
 IB|Standard Chartered|Internship Programme UK 2027|27 Nov 26|31 Dec 26|03 Sep 25|
-IB|Lloyds Banking Group|Summer Internship 2027|03 Nov 26|01 Feb 27|17 Nov 25|
+IB|Lloyds Banking Group|Summer Internship 2027|03 Nov 26|20 Dec 26|17 Nov 25|
 IB|RBC Capital Markets|2027 Summer Analyst|12 Oct 26||09 Sep 25|
 IB|Santander CIB|2027 Summer Internship Program|||23 Aug 25|
 IB|Gleacher Shacklock|Investment Banking Summer Internship 2027|||27 Aug 25|

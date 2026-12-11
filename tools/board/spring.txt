@@ -43,7 +43,7 @@ PC|Orchard Global|Insight Week 2027|16 Oct 26|16 Oct 26||job-boards.eu.greenhous
 PC|Future Planet Capital|Venture Capital Micro-Internship|06 Oct 26|02 Nov 26|04 Oct 25||
 HF|Point72|2027 Point72 Academy Spring Insight Programme|29 Sep 26|15 Nov 26|20 Sep 25|job-boards.greenhouse.io/point72/jobs/8845395002|
 PC|Blackstone|2027 Spring Insight Programme|17 Sep 26|16 Oct 26|16 Sep 25|blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529|
-AM|Fidelity International|2027 Spring Insight Programme|13 Nov 26||01 Dec 25||
+AM|Fidelity International|2027 Spring Insight Programme|13 Nov 26|31 Jan 27|01 Dec 25||
 AM|Barings|2027 See the Possibilities Programme|||13 Jan 26||
 AM|Legal & General|Spring Start 2027|||18 Feb 26||Women
 AM|PIMCO|PIMCO Prep 2027|||25 Feb 26||

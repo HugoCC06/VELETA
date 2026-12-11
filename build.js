@@ -97,7 +97,7 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
 <div><h4>Invest</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
-<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
 </body>
@@ -471,7 +471,7 @@ function feeds() {
   const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const items = A.slice(0, 30).map(a => `<item><title>${x(strip(a.title))}</title><link>${SITE}/articles/${a.id}/</link><guid>${SITE}/articles/${a.id}/</guid><pubDate>${pd(a.date).toUTCString()}</pubDate><description>${x(strip(a.dek))}</description></item>`).join('\n');
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Veleta Finance</title><link>${SITE}/</link><description>Investing explained clearly, plus UK finance internship and spring week dates.</description><language>en-gb</language>\n${items}\n</channel></rss>\n`);
-  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n- [Interview questions](${SITE}/interview-questions/): finance interview questions with model answers\n- [How we check the data](${SITE}/about/methodology/): sources and update schedule\n\n## Data\n- [Full programme list](${SITE}/llms-full.txt): every programme with dates, in plain text\n- [JSON](${SITE}/data/internships.json) and [CSV](${SITE}/data/internships.csv): free to use with a link back\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
+  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n- [Interview questions](${SITE}/interview-questions/): finance interview questions with model answers\n- [CV checker](${SITE}/cv-checker/): free finance CV checker, runs in the browser\n- [Compare firms](${SITE}/compare/): two firms' spring weeks and internships side by side\n- [How we check the data](${SITE}/about/methodology/): sources and update schedule\n\n## Data\n- [Full programme list](${SITE}/llms-full.txt): every programme with dates, in plain text\n- [JSON](${SITE}/data/internships.json) and [CSV](${SITE}/data/internships.csv): free to use with a link back\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
 }
 
 
@@ -526,6 +526,96 @@ function redirectPages() {
   }
 }
 
+/* ---------- CV checker, comparison pages, embed widget ---------- */
+function toolPages(rows) {
+  const urls = ['/cv-checker/', '/compare/', '/embed/'];
+  /* CV checker */
+  const cvBody = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / CV checker</nav>
+<p class="kicker">Free tool</p>
+<h1>Finance CV checker</h1>
+<p class="dek">Check your CV against what UK banks, asset managers and trading firms look for in spring week and internship applications. It takes ten seconds and runs in your browser: your CV is never uploaded or stored.</p>
+<div class="cvin">
+<label class="cvfile">Upload a PDF or text file<input id="cvfile" type="file" accept=".pdf,.txt,.md"></label>
+<span class="muted small">or paste the text below</span>
+<label class="vh" for="cvtext">CV text</label>
+<textarea id="cvtext" rows="14" placeholder="Paste your CV here…"></textarea>
+<button id="cvgo" class="btn" type="button">Check my CV</button>
+<p id="cvst" class="muted" role="status" aria-live="polite"></p>
+</div>
+<div id="cvout"></div>
+<div class="prose">
+<h2>What the checker looks for</h2>
+<ul><li><b>One page.</b> UK finance recruiters expect a one-page CV from students.</li>
+<li><b>Grades.</b> Degree classification or predicted grade, plus A-levels or equivalent. Many firms screen on these first.</li>
+<li><b>Numbers.</b> Bullet points with results (how many, how much, what percentage) stand out far more than lists of duties.</li>
+<li><b>Action verbs.</b> Each bullet should start with what you did: led, built, analysed, presented.</li>
+<li><b>Finance interest.</b> Evidence such as a stock pitch, an investment society, a trading competition, Excel or modelling skills.</li>
+<li><b>UK conventions.</b> No photo, date of birth or marital status, and UK spelling.</li></ul>
+<h2>After you fix your CV</h2>
+<p>See which <a href="/spring-weeks/">spring weeks</a> and <a href="/summer-internships/">summer internships</a> are open now, and practise the <a href="/interview-questions/">interview questions</a> firms ask most.</p>
+</div></div>
+<script src="/assets/cv.js" defer></script>`;
+  write('cv-checker/index.html', page({ title: 'Free finance CV checker for spring weeks and internships | Veleta Finance', desc: 'Check your CV against what UK banks and finance firms look for: one page, grades, numbers, action verbs and finance interest. Free, instant and private.', url: '/cv-checker/', body: cvBody,
+    ld: [crumbLd([['Careers', '/#careers'], ['CV checker', '/cv-checker/']]), { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Veleta Finance CV checker', url: SITE + '/cv-checker/', applicationCategory: 'BusinessApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' } }] }));
+
+  /* comparison pages */
+  const POP = ['Goldman Sachs', 'J.P. Morgan', 'Morgan Stanley', 'Barclays', 'Citi', 'BofA Securities', 'Bank of America', 'UBS', 'Deutsche Bank', 'HSBC', 'Lazard', 'Evercore', 'Rothschild & Co', 'Centerview Partners', 'PJT Partners', 'Jane Street', 'Citadel', 'Citadel Securities', 'Optiver', 'IMC', 'Jump Trading', 'DRW', 'Hudson River Trading', 'Five Rings', 'D.E. Shaw', 'Point72', 'Millennium', 'BlackRock', 'Fidelity International', 'Schroders', 'Nomura', 'BNP Paribas', 'RBC Capital Markets', 'Jefferies', 'Houlihan Lokey', 'Moelis & Company', 'Perella Weinberg'];
+  const have = new Set(rows.map(r => r.x.f));
+  const firms = POP.filter(f => have.has(f));
+  const groups = [['Goldman Sachs', 'J.P. Morgan', 'Morgan Stanley', 'Barclays', 'Citi', 'BofA Securities', 'Bank of America', 'UBS', 'Deutsche Bank', 'HSBC', 'Nomura', 'BNP Paribas', 'RBC Capital Markets', 'Jefferies'],
+    ['Lazard', 'Evercore', 'Rothschild & Co', 'Centerview Partners', 'PJT Partners', 'Houlihan Lokey', 'Moelis & Company', 'Perella Weinberg', 'Goldman Sachs', 'J.P. Morgan'],
+    ['Jane Street', 'Citadel', 'Citadel Securities', 'Optiver', 'IMC', 'Jump Trading', 'DRW', 'Hudson River Trading', 'Five Rings', 'D.E. Shaw'],
+    ['Point72', 'Millennium', 'Citadel', 'D.E. Shaw', 'BlackRock', 'Fidelity International', 'Schroders']];
+  const pairs = new Set();
+  for (const g of groups) { const l = g.filter(f => have.has(f)); for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) pairs.add([l[i], l[j]].sort().join('|')); }
+  const when = z => z.ph.col === 'soon' ? `${z.ph.est ? '~' : ''}${fmt(z.ph.d)}` : z.ph.col === 'open' ? 'Open now' : `Closed (next ~${fmt(z.ph.next, { day: undefined })})`;
+  const firstOpen = l => l.map(z => pd(z.x.l || z.x.o)).filter(Boolean).sort((a, b) => a - b)[0];
+  const list = [];
+  for (const p of pairs) {
+    const [a, b] = p.split('|'), ra = rows.filter(z => z.x.f === a), rb = rows.filter(z => z.x.f === b);
+    const slug = `${firmSlug(a)}-vs-${firmSlug(b)}`, url = `/compare/${slug}/`; urls.push(url); list.push([a, b, url]);
+    const col = (f, r) => `<div class="cmpcol"><h2><a href="/firms/${firmSlug(f)}/">${esc(f)}</a></h2><p class="muted">${[...new Set(r.map(z => SEC[z.x.s]))].join(', ')}</p><ul class="cmpl">${r.map(z => `<li><a href="/internships/${z.x.id}/"><b>${esc(z.x.n)}</b><span>${z.x.p === 'summer' ? 'Summer internship' : 'Spring week'} · ${when(z)}${z.x.c && z.x.c !== 'ongoing' && z.ph.col === 'open' ? ' · closes ' + fmt(pd(z.x.c)) : ''}</span></a></li>`).join('')}</ul></div>`;
+    const typ = ['summer', 'spring'].find(k => ra.some(z => z.x.p === k) && rb.some(z => z.x.p === k));
+    const fa = typ && firstOpen(ra.filter(z => z.x.p === typ)), fb = typ && firstOpen(rb.filter(z => z.x.p === typ));
+    const earlier = fa && fb ? (fa.getMonth() * 31 + fa.getDate() === fb.getMonth() * 31 + fb.getDate() ? null : ((fa.getMonth() + 4) % 12) * 31 + fa.getDate() < ((fb.getMonth() + 4) % 12) * 31 + fb.getDate() ? a : b) : null;
+    const spA = ra.some(z => z.x.p === 'spring'), spB = rb.some(z => z.x.p === 'spring');
+    const summary = `${a} has ${ra.length} UK programme${ra.length > 1 ? 's' : ''} on Veleta Finance and ${b} has ${rb.length}. ${earlier ? `In the last cycle ${earlier} opened its ${typ === 'summer' ? 'summer internship' : 'spring week'} applications first.` : ''} ${spA && spB ? 'Both run spring weeks for first-year students.' : spA ? `Only ${a} runs a spring week we track.` : spB ? `Only ${b} runs a spring week we track.` : 'Neither runs a spring week we track; both recruit through summer internships.'} Dates last checked ${fmt(pd(CHECKED))}.`;
+    const qa = [[`Which opens first, ${a} or ${b}?`, earlier ? `In the last cycle ${earlier} opened its ${typ === 'summer' ? 'summer internship' : 'spring week'} applications first.` : 'They opened at a similar time in the last cycle.'], [`Do ${a} and ${b} offer spring weeks?`, spA && spB ? 'Yes, both run spring weeks in the UK.' : spA ? `${a} does; we do not track a spring week at ${b}.` : spB ? `${b} does; we do not track a spring week at ${a}.` : 'Neither has a spring week we track.'], [`Can I apply to both ${a} and ${b}?`, 'Yes. Firms do not see where else you apply, and most students apply to 15 to 40 programmes in a cycle.']];
+    const body = `<div class="wrap">
+<nav class="crumbs"><a href="/#careers">Careers</a> / <a href="/compare/">Compare firms</a> / ${esc(a)} vs ${esc(b)}</nav>
+<div class="narrow0"><h1>${esc(a)} vs ${esc(b)}: spring weeks and internships</h1>
+<p class="dek">Opening dates, deadlines and programmes at ${esc(a)} and ${esc(b)} in the UK, side by side.</p>
+<p class="answer"><b>Short answer:</b> ${esc(summary.replace(/\s+/g, ' ').trim())}</p></div>
+<div class="cmp">${col(a, ra)}${col(b, rb)}</div>
+<div class="narrow0"><h2 class="sub">Quick answers</h2><dl class="qa">${qa.map(([q, an]) => `<dt>${esc(q)}</dt><dd>${esc(an)}</dd>`).join('')}</dl>
+<div class="cta"><a class="btn" href="/cv-checker/">Check your CV</a><a class="btn ghost" href="/#internships">Open the live board</a></div></div>
+</div>`;
+    write(url.slice(1) + 'index.html', page({ title: `${a} vs ${b} spring weeks and internships (UK) | Veleta Finance`, desc: `${a} vs ${b}: UK spring week and summer internship opening dates, deadlines and which opens first. Updated weekly.`, url, body, ld: [crumbLd([['Careers', '/#careers'], ['Compare firms', '/compare/'], [`${a} vs ${b}`, url]]), faqLd(qa)] }));
+  }
+  write('compare/index.html', page({ title: 'Compare finance firms: spring weeks and internships | Veleta Finance', desc: `${list.length} side-by-side comparisons of UK finance firms’ spring weeks and internships: opening dates, deadlines and programmes.`, url: '/compare/',
+    body: `<div class="wrap narrow"><nav class="crumbs"><a href="/#careers">Careers</a> / Compare firms</nav><h1>Compare finance firms</h1><p class="dek">Spring weeks and internships at two firms side by side: which opens first, deadlines and programmes.</p><ul class="flist">${list.sort((x, y) => x[0].localeCompare(y[0])).map(([a, b, u]) => `<li><a href="${u}"><b>${esc(a)} vs ${esc(b)}</b></a></li>`).join('')}</ul></div>`,
+    ld: [crumbLd([['Careers', '/#careers'], ['Compare firms', '/compare/']])] }));
+
+  /* embed widget: a tiny standalone page, plus a page explaining how to use it */
+  const t = today(), soon = rows.filter(r => r.ph.col === 'soon').sort(bySoon).slice(0, 6), closing = rows.filter(r => r.ph.col === 'open' && r.ph.d).sort(byOpen).slice(0, 4);
+  const sd = d => d.getDate() + ' ' + d.toLocaleString('en-GB', { month: 'short' });
+  const it = r => `<li><a href="${SITE}/internships/${r.x.id}/" target="_blank" rel="noopener"><span class="d">${r.ph.col === 'soon' ? (r.ph.est ? '~' : '') + sd(r.ph.d) : 'closes<br>' + sd(r.ph.d)}</span><span class="f">${esc(r.x.f)}</span><span class="n">${esc(r.x.n)}</span></a></li>`;
+  write('embed/soon/index.html', `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>UK finance internships opening soon · Veleta Finance</title><style>
+:root{color-scheme:light dark}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#0a0e10;color:#eef2f3}.w{padding:14px 16px}h1{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#93a3ab;margin:0 0 10px}h2{font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#93a3ab;margin:14px 0 6px}ul{list-style:none;margin:0;padding:0}li a{display:grid;grid-template-columns:72px 1fr;gap:0 10px;padding:7px 0;border-top:1px solid #20292e;color:inherit;text-decoration:none}li a:hover .f{text-decoration:underline}.d{font:600 12px ui-monospace,Menlo,monospace;color:#eef2f3;grid-row:span 2}.f{font-weight:600}.n{color:#93a3ab;font-size:12.5px}.by{display:block;margin-top:12px;font:600 11px ui-monospace,Menlo,monospace;color:#93a3ab;text-decoration:none}.by b{color:#eef2f3}
+@media (prefers-color-scheme:light){body.auto{background:#fff;color:#111}body.auto .d{color:#111}body.auto li a{border-color:#e5e7eb}}</style></head><body class="auto"><div class="w">
+<h1>UK finance internships · ${fmt(t, { year: undefined })}</h1><h2>Opening soon</h2><ul>${soon.map(it).join('')}</ul>${closing.length ? `<h2>Closing soon</h2><ul>${closing.map(it).join('')}</ul>` : ''}
+<a class="by" href="${SITE}/?ref=embed" target="_blank" rel="noopener">All ${IN.length} programmes on <b>Veleta Finance ↗</b></a></div></body></html>`);
+  const code = `<iframe src="${SITE}/embed/soon/" width="100%" height="520" style="border:0;max-width:420px" title="UK finance internships opening soon" loading="lazy"></iframe>`;
+  write('embed/index.html', page({ title: 'Free internship tracker widget for your site | Veleta Finance', desc: 'Add a free, self-updating list of UK finance spring weeks and internships opening soon to your website, blog or Notion page.', url: '/embed/',
+    body: `<div class="wrap narrow"><nav class="crumbs"><a href="/#careers">Careers</a> / Widget</nav><p class="kicker">Free widget</p><h1>Put the internship tracker on your site</h1><p class="dek">A small list of UK finance spring weeks and internships opening and closing soon. It updates itself every morning. Free for student blogs, careers pages, newsletters and Notion pages.</p>
+<h2 class="sub">Copy this code</h2><textarea class="embcode" rows="4" readonly onclick="this.select()">${esc(code)}</textarea><button class="btn" type="button" onclick="navigator.clipboard.writeText(document.querySelector('.embcode').value);this.textContent='Copied'">Copy code</button>
+<h2 class="sub">Preview</h2>${code}
+<div class="prose"><p>In Notion, type /embed and paste <code>${SITE}/embed/soon/</code>. On WordPress, add a Custom HTML block and paste the code.</p></div></div>`,
+    ld: [crumbLd([['Careers', '/#careers'], ['Widget', '/embed/']])] }));
+  return urls;
+}
+
 /* ---------- IndexNow key (lets Bing and others be told about new pages) ---------- */
 const INDEXNOW_KEY = 'a7c3e9f15b2d4c86b0e4f9a1d3c5e7b2';
 
@@ -536,7 +626,7 @@ for (const f of ['index.html', 'articles.js', 'internships.js', 'interview.js', 
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 const rows = internshipPages();
 articlePages();
-const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages());
+const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages(), toolPages(rows));
 feeds();
 dataFiles();
 calendarFeeds();

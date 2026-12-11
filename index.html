@@ -315,7 +315,7 @@ button,input,select{font:inherit;color:inherit}
 <style>
 /* careers: hub */
 .ctag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
-.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-block:32px 8px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding-block:32px 8px}
 .door{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--panel);border:1px solid var(--rule);border-radius:24px;padding:26px 28px;transition:transform .15s,border-color .15s}
 .door:hover{transform:translateY(-2px);border-color:var(--ink)}
 .door h2{font-size:32px}
@@ -333,7 +333,7 @@ button,input,select{font:inherit;color:inherit}
 .nextl span{font-size:14px;color:var(--soft)}
 .nextl a:hover b{color:var(--red)}
 .kind{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--pale);white-space:nowrap}
-@media(max-width:1000px){.doors{grid-template-columns:1fr 1fr}}@media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
+@media(max-width:760px){.doors{grid-template-columns:1fr}.nextl a{grid-template-columns:4.6em minmax(0,1fr)}.nextl .kind{display:none}}
 /* careers: board, styled as a departures board */
 .dep{--bd:#0c1216;--bl:#1d2a31;--amber:#ffb627;--dim:#6f8591;--txt:#e8eef1;font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace}
 .dhead{padding-block:clamp(36px,5vw,60px) 22px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
@@ -579,7 +579,7 @@ function home(){
    <div class="dl"><span>${dl}</span><span>London · Madrid</span></div>
    <h1>Which way the wind is blowing in markets and finance careers.</h1>
    <p class="fsub">Clear writing on investing, companies and venture, and a live tracker of every UK finance internship and spring week worth applying to.</p>
-   <div class="cta"><a class="pill solid" href="#internships">Open the internship board</a><a class="pill" href="/interview-questions/">Interview prep</a><a class="pill" href="#all">${A.length} articles</a></div></div>
+   <div class="cta"><a class="pill solid" href="#internships">Open the internship board</a><a class="pill" href="/cv-checker/">CV checker</a><a class="pill" href="/interview-questions/">Interview prep</a><a class="pill" href="#all">${A.length} articles</a></div></div>
    <aside class="qb" aria-label="Internship board summary"><div class="qh"><span>Careers monitor</span><span>${IN.length} programmes</span></div>
    <div class="qs"><a class="up" href="#internships"><b>${openN}</b><span>Open now</span></a><a class="sn" href="#internships"><b>${soon14}</b><span>Opening in 14 days</span></a><a class="dn" href="#internships"><b>${closeN}</b><span>Closing in 14 days</span></a></div>
    <div class="qt">Closing next</div><ol>${closing.map(li).join('')}</ol>
@@ -963,6 +963,7 @@ function careersHub(){
    <a class="door" href="#internships"><h2>Internship board</h2><p>${IN.length} UK summer internships and spring weeks, sorted into opening soon, open and closed.</p><div class="dstats"><div><b>${open}</b><span>Open now</span></div><div><b>${soon}</b><span>Opening soon</span></div></div><span class="go">Open the board →</span></a>
    <a class="door" href="#outreach"><h2>Outreach tracker</h2><p>Log cold emails, LinkedIn messages and coffee chats, with reminders when it’s time to follow up.</p><div class="dstats"><div><b>${OR.length}</b><span>People contacted</span></div><div><b>${due}</b><span>Follow-ups due</span></div></div><span class="go">Open the tracker →</span></a>
    <a class="door" href="/interview-questions/"><h2>Interview prep</h2><p>Banking, markets, investing and fit questions with model answers, plus a practice mode that tests you one card at a time.</p><div class="dstats"><div><b>61</b><span>Questions</span></div><div><b>7</b><span>Topics</span></div></div><span class="go">Start practising →</span></a>
+   <a class="door" href="/cv-checker/"><h2>CV checker</h2><p>Check your CV against what UK banks and trading firms look for: one page, grades, numbers, action verbs. Instant, free and private.</p><div class="dstats"><div><b>10s</b><span>To check</span></div><div><b>0</b><span>Uploads</span></div></div><span class="go">Check my CV →</span></a>
   </div></div>
   <div class="wrap topsec"><div><h2>Opening next</h2><p>The next programmes to open applications. Have your CV ready before the date.</p><a class="pill solid" href="#internships" style="margin-top:20px">See the full board</a></div>${nextList(nextOpenings(6))}</div>
   <div class="wrap topsec" style="border:0"><div><h2>Career articles</h2><p>How the finance job market works and how to get hired.</p></div><div class="cgrid" style="padding:0">${L.slice(0,8).map(row).join('')||'<p>No articles yet.</p>'}</div></div>`;

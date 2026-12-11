@@ -97,7 +97,7 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
 <div><h4>Invest</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
-<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
 </body>
@@ -110,10 +110,10 @@ const progTitle = x => (x.n.toLowerCase().includes(x.f.toLowerCase()) ? x.n : `$
 const PREP = {
   summer: `<h2>How to prepare</h2>
 <p>Summer internships at UK finance firms are aimed mainly at penultimate-year students, and most lead straight to graduate offers. Many firms review applications as they arrive, so places can fill well before the closing date. Have your CV, a short cover letter and your answer to “why this firm?” ready before applications open.</p>
-<ul><li>Expect an online test or video interview, then interviews and often an assessment centre.</li><li>Learn the basics: the three financial statements, how a DCF works, and one recent deal or market story you can talk about.</li><li>Reach out to analysts at the firm before you apply. A short, specific message works best.</li></ul>`,
+<ul><li>Expect an online test or video interview, then interviews and often an assessment centre. <a href="/practice/">Practise the online tests free</a>.</li><li>Learn the basics: the three financial statements, how a DCF works, and one recent deal or market story you can talk about.</li><li>Reach out to analysts at the firm before you apply. A short, specific message works best.</li></ul>`,
   spring: `<h2>How to prepare</h2>
 <p>Spring weeks are short insight programmes, usually for first-year students, held around the Easter break. They are one of the main routes into a summer internship the following year, and many firms review applications on a rolling basis, so apply early.</p>
-<ul><li>Keep your CV to one page and lead with what you have done, not what you are like.</li><li>Expect a short online test or video interview. Practise answering “why finance?” and “why this firm?” in under a minute.</li><li>During the week, meet as many people as you can and follow up afterwards.</li></ul>`
+<ul><li>Keep your CV to one page and lead with what you have done, not what you are like.</li><li>Expect a short online test or video interview. <a href="/practice/">Practise the online tests free</a>, and practise answering “why finance?” and “why this firm?” in under a minute.</li><li>During the week, meet as many people as you can and follow up afterwards.</li></ul>`
 };
 function answerText(x, ph) { /* one plain sentence that AI tools and search snippets can quote */
   const k = kindName(x), who = x.p === 'spring' ? 'first-year students (or second-years on four-year degrees)' : x.y ? 'penultimate-year students, and first-years can also apply' : 'penultimate-year students';
@@ -471,7 +471,7 @@ function feeds() {
   const x = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const items = A.slice(0, 30).map(a => `<item><title>${x(strip(a.title))}</title><link>${SITE}/articles/${a.id}/</link><guid>${SITE}/articles/${a.id}/</guid><pubDate>${pd(a.date).toUTCString()}</pubDate><description>${x(strip(a.dek))}</description></item>`).join('\n');
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Veleta Finance</title><link>${SITE}/</link><description>Investing explained clearly, plus UK finance internship and spring week dates.</description><language>en-gb</language>\n${items}\n</channel></rss>\n`);
-  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n- [Interview questions](${SITE}/interview-questions/): finance interview questions with model answers\n- [CV checker](${SITE}/cv-checker/): free finance CV checker, runs in the browser\n- [Compare firms](${SITE}/compare/): two firms' spring weeks and internships side by side\n- [How we check the data](${SITE}/about/methodology/): sources and update schedule\n\n## Data\n- [Full programme list](${SITE}/llms-full.txt): every programme with dates, in plain text\n- [JSON](${SITE}/data/internships.json) and [CSV](${SITE}/data/internships.csv): free to use with a link back\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
+  write('llms.txt', `# Veleta Finance\n\n> Independent finance education site with a free tracker of UK finance summer internships and spring weeks (opening dates, deadlines, links to apply), updated weekly.\n\n## Careers\n- [Spring weeks](${SITE}/spring-weeks/): every UK finance spring week we track, open now / opening soon / closed\n- [Summer internships](${SITE}/summer-internships/): UK finance summer internships with opening dates and deadlines\n- [This week](${SITE}/this-week/): programmes opening and closing in the next 7 days\n- [Firms](${SITE}/firms/): one page per firm\n- [When internships open](${SITE}/insights/when-finance-internships-open/): month-by-month data\n- [Interview questions](${SITE}/interview-questions/): finance interview questions with model answers\n- [Online test practice](${SITE}/practice/): numerical, verbal, critical thinking, situational judgement and mental maths practice\n- [CV checker](${SITE}/cv-checker/): free finance CV checker, runs in the browser\n- [Compare firms](${SITE}/compare/): two firms' spring weeks and internships side by side\n- [How we check the data](${SITE}/about/methodology/): sources and update schedule\n\n## Data\n- [Full programme list](${SITE}/llms-full.txt): every programme with dates, in plain text\n- [JSON](${SITE}/data/internships.json) and [CSV](${SITE}/data/internships.csv): free to use with a link back\n\n## Articles\n${A.slice(0, 40).map(a => `- [${strip(a.title)}](${SITE}/articles/${a.id}/): ${strip(a.dek)}`).join('\n')}\n`);
 }
 
 
@@ -616,6 +616,64 @@ function toolPages(rows) {
   return urls;
 }
 
+/* ---------- Veleta Pro: online test practice ---------- */
+const PRO_HASHES = ['69b22ffb1dd35ef9df34da04682ee37e1450685c92cd7bae1b6b0d901ab04bca','f07891653757d49b57af0774ab725ab164c5abaccb60dd4259f826c834bfe7f2','e9182d6c94bf5be94b8f1093ce57d261febb537a48c338019bba948e4a3863b3','eb8a3081ab127e7e72318c0c6e1d945d154716db33de86b595a9af7c69b20d37','a18019638db8e8195fd9c49f5ac061f3cf52d7b228c86cdbf14ac52c67c6bf8c','251a4c9b549f82c273cfca659f537e805abc52c79f9a4c9cc2396ab5f9b1a74a','bdb82b6ee7c61e948dc92d8210d822834711337a1ee1e49ede979e07da1e59d1','b1fddd2bda20812f814b350f8af14cf82385af71c845c8ba1a1579eba5062bd3','84a8574a11d3e3316ed859003bd5ef60bd0500a5420c6327669f575a40bab2b6','5902cc8c18ba83e004ff044e724fc92b3192cc7871105693e89d082123130834','0a565b8257c2a5821260c4f961160f8cfd473eb8490a9ad730ca5a788aeb5142'];
+function practicePages() {
+  const T = [
+    ['numerical', 'Numerical reasoning', 'Free numerical reasoning test practice', 'Tables and charts with percentages, ratios, currency conversions and growth rates, like the SHL-style tests most banks use.', 'Used by most banks, asset managers and consultancies.'],
+    ['mental', 'Mental maths', 'Mental maths test practice for trading interviews', 'Fast arithmetic with no calculator: multiplication, division, percentages, fractions and decimals, like the tests used by Optiver, IMC, Flow Traders and other trading firms.', 'Used by market makers and trading firms.'],
+    ['verbal', 'Verbal reasoning', 'Free verbal reasoning test practice', 'Short passages about finance and business with True, False or Cannot say statements.', 'Used by most banks and graduate schemes.'],
+    ['critical', 'Critical thinking', 'Watson Glaser style critical thinking practice', 'Inference, assumptions, deduction, interpretation and evaluating arguments, in the style of the Watson Glaser test.', 'Common at law firms, some banks and consultancies.'],
+    ['sjt', 'Situational judgement', 'Situational judgement test practice', 'Realistic workplace scenarios from spring weeks and internships. Choose the most effective response.', 'Used by many banks and large employers.']
+  ];
+  const card = ([id, n, , d, who]) => `<a class="door" href="/practice/${id}/"><h2>${n}</h2><p>${d}</p><p class="muted small">${who}</p><span class="go">Practise free →</span></a>`;
+  for (const [id, name, h1, d, who] of T) {
+    const body = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / <a href="/practice/">Test practice</a> / ${name}</nav>
+<p class="kicker">Online test practice · ${who}</p>
+<h1>${h1}</h1>
+<p class="dek">${d} Timed, with full explanations. The free sample needs no sign-up.</p>
+<div id="oa" data-test="${id}"></div>
+<div class="prose">
+<h2>Why practise?</h2>
+<p>Online tests are the stage where most applicants are rejected, often before anyone reads their CV. Firms usually compare your score with other applicants, and many set the bar high. Candidates who have practised similar tests tend to work faster and feel calmer on the day.</p>
+<h2>Tips for the real test</h2>
+<ul><li>Find a quiet place and allow the full time. Most tests cannot be paused.</li><li>Do not spend too long on one question. Move on and come back if you can.</li><li>For numerical tests, have a calculator and paper ready, and read units carefully (thousands, millions, percentages).</li><li>For verbal and critical thinking tests, judge only on the information given, not on what you know.</li></ul>
+<p>More practice: <a href="/practice/">all test types</a> · <a href="/interview-questions/">interview questions</a> · <a href="/cv-checker/">CV checker</a></p>
+</div></div>
+<script src="/assets/oa-bank.js" defer></script><script src="/assets/oa.js" defer></script>`;
+    write(`practice/${id}/index.html`, page({ title: `${h1} | Veleta Finance`, desc: `${d} Free timed sample with explanations; unlimited tests with Veleta Pro.`, url: `/practice/${id}/`, body, ld: [crumbLd([['Careers', '/#careers'], ['Test practice', '/practice/'], [name, `/practice/${id}/`]])] }));
+  }
+  write('practice/index.html', page({ title: 'Free online test practice for banks and finance firms | Veleta Finance', desc: 'Practise the online tests UK banks and finance firms use: numerical, verbal, critical thinking, situational judgement and mental maths. Free samples, unlimited with Veleta Pro.', url: '/practice/',
+    body: `<div class="wrap"><nav class="crumbs"><a href="/#careers">Careers</a> / Test practice</nav><div class="narrow0"><p class="kicker">Online test practice</p><h1>Most applicants fail here. Practise first.</h1><p class="dek">Banks and finance firms reject most applicants at the online test stage, usually before a person reads their CV. Practise the five test types they use, with a timer and full explanations.</p><div class="cta"><a class="btn" href="/practice/numerical/">Start with numerical</a><a class="btn ghost" href="/pro/">See Veleta Pro</a></div></div><div class="doors">${T.map(card).join('')}</div></div>`,
+    ld: [crumbLd([['Careers', '/#careers'], ['Test practice', '/practice/']])] }));
+  /* Pro page */
+  const body = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / Veleta Pro</nav>
+<p class="kicker">Veleta Pro</p>
+<h1>Pass the online tests.</h1>
+<p class="dek">Most spring week and internship applicants are rejected at the online test stage. Veleta Pro is unlimited practice for every test type banks use, with explanations and your progress over time.</p>
+<table class="facts protab"><thead><tr><th></th><th>Free</th><th>Pro</th></tr></thead><tbody>
+<tr><th>Numerical reasoning</th><td>One 8-question sample</td><td>Unlimited new 16-question tests</td></tr>
+<tr><th>Mental maths</th><td>One round a day</td><td>Unlimited 80-question rounds</td></tr>
+<tr><th>Verbal reasoning</th><td>2 passages</td><td>Full bank, random each time</td></tr>
+<tr><th>Critical thinking</th><td>5 questions</td><td>All 5 sections</td></tr>
+<tr><th>Situational judgement</th><td>3 scenarios</td><td>All scenarios</td></tr>
+<tr><th>Score history</th><td>Yes</td><td>Yes</td></tr>
+<tr><th>Internship board, CV checker, interview questions</th><td>Free, always</td><td>Free, always</td></tr>
+</tbody></table>
+<div class="probuy"><b>Veleta Pro is launching soon.</b> Leave your email and you will be first to get it, with a launch discount.<form class="nlf" novalidate><label class="vh" for="prox">Email address</label><input id="prox" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Notify me</button></form><p class="st" role="status" aria-live="polite"></p></div>
+<h2 class="sub">Have a Pro code?</h2>
+<form id="procode" class="nlf" autocomplete="off"><label class="vh" for="pc">Pro code</label><input id="pc" placeholder="VELETA-XXXXXX" required><button type="submit">Unlock</button></form><p id="pcst" class="muted" role="status" aria-live="polite"></p>
+<div class="cta"><a class="btn" href="/practice/">Try the free tests</a></div>
+<p class="muted small">Pro is unlocked in this browser on this device. Your practice stays on your device and is never uploaded.</p>
+</div>
+<script>(function(){var H=${JSON.stringify(PRO_HASHES)},st=document.getElementById('pcst');function on(){st.innerHTML='Veleta Pro is active in this browser. <a href="/practice/">Start practising</a>.'}try{if(localStorage.getItem('veleta_pro'))on()}catch(e){}
+document.getElementById('procode').addEventListener('submit',async function(e){e.preventDefault();var c=document.getElementById('pc').value.trim().toUpperCase();if(!c)return;var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(c));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');if(H.indexOf(h)>-1){try{localStorage.setItem('veleta_pro',JSON.stringify({c:h.slice(0,8),d:new Date().toISOString()}))}catch(e){}on()}else st.textContent='That code is not valid. Check it and try again.'})})();</script>`;
+  write('pro/index.html', page({ title: 'Veleta Pro: unlimited online test practice | Veleta Finance', desc: 'Unlimited numerical, verbal, critical thinking, situational judgement and mental maths practice for bank and finance online tests, with explanations.', url: '/pro/', body, ld: [crumbLd([['Careers', '/#careers'], ['Veleta Pro', '/pro/']])] }));
+  return ['/practice/', '/pro/'].concat(T.map(t => `/practice/${t[0]}/`));
+}
+
 /* ---------- IndexNow key (lets Bing and others be told about new pages) ---------- */
 const INDEXNOW_KEY = 'a7c3e9f15b2d4c86b0e4f9a1d3c5e7b2';
 
@@ -626,7 +684,7 @@ for (const f of ['index.html', 'articles.js', 'internships.js', 'interview.js', 
 fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true });
 const rows = internshipPages();
 articlePages();
-const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages(), toolPages(rows));
+const extra = [].concat(thisWeekPage(rows), insightPages(rows), landingPages(rows), firmPages(rows), topicPages(), interviewPages(), toolPages(rows), practicePages());
 feeds();
 dataFiles();
 calendarFeeds();

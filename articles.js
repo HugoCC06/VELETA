@@ -1,6 +1,391 @@
 /* Veleta Finance articles. Add a new article by copying an entry. */
 window.VELETA_ARTICLES=[
 /* NEW-BATCH-START */
+{id:'markets-question-interview',cat:'careers',date:'2026-12-14',
+title:'"What is happening in markets?" How to answer the question every finance interview asks',
+dek:'Almost every finance interview has some version of the markets question. Here is a structure that works in two minutes, what interviewers are really testing, and how to prepare in a week.',
+body:`<p>Sooner or later, in almost every finance interview, someone asks a version of the same question. What is happening in markets right now? What have you been following? What story caught your eye this week? It sounds open and friendly. It is also one of the easiest places to tell the difference between a candidate who wants the job and one who wants any job.</p>
+<p>The good news is that this question rewards preparation more than talent. Nobody expects a first-year student to sound like a strategist. They expect you to have a view, to explain it clearly, and to hold it together when they push back.</p>
+<h2>What the interviewer is actually testing</h2>
+<p>Three things. First, whether you follow markets at all, or whether you read one article on the train to the interview. Second, whether you understand cause and effect: why one thing moved another. Third, whether you can talk about it like a colleague would, briefly and with numbers, rather than reciting a headline.</p>
+<p>They are not testing whether your view is right. Experienced investors disagree about almost everything. A clear view with a sensible reason beats a hedged non-answer every time.</p>
+<h2>A structure that works in two minutes</h2>
+<p>Pick one story, not five. Then walk through it in four steps.</p>
+<ol><li><strong>What happened.</strong> One or two sentences, with a number. "Ten-year gilt yields have risen about half a percentage point since the start of the month."</li>
+<li><strong>Why it happened.</strong> The driver, in plain words. Inflation came in higher than expected, so markets now expect the Bank of England to cut rates more slowly.</li>
+<li><strong>What it affects.</strong> This is where you show you understand how markets connect. Higher yields mean higher mortgage rates, a stronger pound, and lower valuations for companies whose profits are far in the future.</li>
+<li><strong>What you think happens next.</strong> A view, with one reason, and one thing that would change your mind.</li></ol>
+<p>That last step is the one most candidates skip, and it is the one that makes the answer memorable. "I think the market is too pessimistic because services inflation is already slowing, but if wage growth stays above five per cent I would be wrong."</p>
+<h2>Match the story to the desk</h2>
+<p>The same question has a different best answer depending on who is asking.</p>
+<ul><li><strong>Investment banking:</strong> a deal, or a trend in deals. A large acquisition, a sector consolidating, the IPO market reopening or staying shut. Our guide to <a href="/articles/talk-about-a-deal-interview/">talking about a deal</a> covers this in detail.</li>
+<li><strong>Sales and trading:</strong> a macro story. Rates, inflation, currencies, oil. Expect follow-up questions on how you would trade it.</li>
+<li><strong>Asset management and equity research:</strong> a company or a sector, ideally one you could pitch. See <a href="/articles/stock-pitch-structure/">how to structure a stock pitch</a>.</li>
+<li><strong>Private equity and venture:</strong> a business model or a sector trend, and why it matters for returns.</li></ul>
+<h2>The follow-up questions</h2>
+<p>A good interviewer will push. Prepare for these three before every interview:</p>
+<ul><li>"What would change your mind?" Have a specific answer ready.</li>
+<li>"How would you position for that?" Name an asset, a direction and a risk. You do not need a complex trade.</li>
+<li>"What does the other side of the argument say?" If you cannot state the opposing view fairly, you do not understand the story well enough yet.</li></ul>
+<p>If you do not know the answer to a follow-up, say so and reason out loud. "I am not sure, but I would expect a stronger pound to hurt exporters in the FTSE 100, since a large share of their earnings is in dollars." Reasoning in the open is far better than guessing confidently.</p>
+<h2>How to prepare in a week</h2>
+<p>You do not need to read everything. You need to follow a few stories properly.</p>
+<ol><li><strong>Day one:</strong> learn the current level of the key numbers. Bank Rate, UK inflation, the ten-year gilt yield, the FTSE 100, the S&amp;P 500, the pound against the dollar, and the oil price. Write them on one page.</li>
+<li><strong>Days two to five:</strong> read one good source every day for twenty minutes. The FT, Reuters, Bloomberg or the business pages of a broadsheet all work. Pick two stories and follow only those.</li>
+<li><strong>Day six:</strong> write each story out in the four-step structure above, in under 150 words each.</li>
+<li><strong>Day seven:</strong> say both answers out loud to a friend, or record yourself. Most people are much less clear spoken than written.</li></ol>
+<p>Keep the one-page sheet going for the whole application season. Update the numbers each week. By the time you reach an assessment centre, you will have a dozen stories you can talk about without notes.</p>
+<h2>Common mistakes</h2>
+<ul><li><strong>Picking a story that is too big.</strong> "AI" or "the US election" is not a story. One company's results, one central bank decision or one deal is.</li>
+<li><strong>No numbers.</strong> "Stocks went up a lot" sounds vague. "The S&amp;P 500 is up about 4% this month" sounds like you follow it.</li>
+<li><strong>Reciting a headline.</strong> If you cannot explain why, the interviewer will find out within one question.</li>
+<li><strong>Stale news.</strong> A story from three months ago suggests you stopped reading. Refresh the night before.</li></ul>
+<p>The markets question is not a trick. It is a chance to show you already think like someone who works in finance. Two good stories, prepared properly, will carry you through most first-round interviews.</p>`},
+
+{id:'walk-me-through-a-dcf',cat:'careers',date:'2026-12-14',
+title:'"Walk me through a DCF": the interview answer, step by step',
+dek:'The most common technical question in finance interviews. What a discounted cash flow model does, the answer in under two minutes, and the follow-ups that catch people out.',
+body:`<p>"Walk me through a DCF" is the most common technical question in investment banking, private equity and equity research interviews. It is asked at spring week interviews, summer internship superdays and graduate rounds alike. The good news is that the core answer barely changes, so you can prepare it once and use it all season.</p>
+<h2>The idea in one sentence</h2>
+<p>A company is worth the cash it will produce in the future, adjusted for the fact that money later is worth less than money now. A discounted cash flow model, or DCF, puts numbers on that idea.</p>
+<h2>The two-minute answer</h2>
+<p>Learn this structure and say it in your own words.</p>
+<ol><li><strong>Forecast free cash flow.</strong> Project the company's unlevered free cash flow for about five to ten years. Start with revenue, work down to operating profit (EBIT), take off tax, add back depreciation and amortisation because they are not cash costs, then subtract capital expenditure and any increase in working capital.</li>
+<li><strong>Work out a terminal value.</strong> The company will keep going after the forecast ends, so estimate what all the years after that are worth. Either assume cash flows grow at a steady rate forever (the perpetuity growth method) or apply a valuation multiple, such as EV/EBITDA, to the final year (the exit multiple method).</li>
+<li><strong>Discount everything back.</strong> Discount each year's cash flow and the terminal value to today using the weighted average cost of capital, or WACC. That is the blended return that both lenders and shareholders expect.</li>
+<li><strong>Add it up.</strong> The sum is the enterprise value: what the whole business is worth to all its investors.</li>
+<li><strong>Get to a share price.</strong> Subtract net debt (and other claims such as minority interests) to get equity value, then divide by the diluted number of shares.</li></ol>
+<p>That is the whole answer. Interviewers are listening for the right order, the word "unlevered", the role of WACC, and the step from enterprise value to equity value.</p>
+<h2>The formulas worth knowing</h2>
+<p>You rarely need to write these down, but you should be able to if asked.</p>
+<ul><li><strong>Unlevered free cash flow</strong> = EBIT × (1 − tax rate) + depreciation and amortisation − capital expenditure − increase in net working capital.</li>
+<li><strong>Terminal value (perpetuity growth)</strong> = final year free cash flow × (1 + g) ÷ (WACC − g), where g is the long-term growth rate.</li>
+<li><strong>Discount factor</strong> for year n = 1 ÷ (1 + WACC)<sup>n</sup>.</li>
+<li><strong>WACC</strong> = cost of equity × equity weight + cost of debt × (1 − tax rate) × debt weight.</li></ul>
+<h2>The follow-up questions</h2>
+<p>A strong interviewer will not stop at the walkthrough. These are the follow-ups that come up most.</p>
+<ul><li><strong>"Why unlevered free cash flow?"</strong> Because we want the value of the whole business, before deciding how it is split between lenders and shareholders. Interest is a payment to lenders, so it is left out, and the cost of debt is captured in WACC instead.</li>
+<li><strong>"Why add back depreciation?"</strong> It reduces profit but no cash leaves the business. The cash went out earlier, as capital expenditure, which we subtract separately.</li>
+<li><strong>"What long-term growth rate would you use?"</strong> Something close to long-run nominal GDP or inflation, usually 2% to 3% for a mature company in a developed economy. It cannot be higher than the economy forever, or the company would eventually become the economy.</li>
+<li><strong>"What happens to value if WACC goes up?"</strong> Value goes down, because future cash is discounted more heavily. The terminal value is hit hardest, since it is furthest away.</li>
+<li><strong>"What share of the value usually sits in the terminal value?"</strong> Often well over half, sometimes three quarters or more. That is the biggest weakness of a DCF: most of the answer depends on assumptions about the distant future.</li>
+<li><strong>"When would you not use a DCF?"</strong> For early-stage companies with no positive cash flow, and usually for banks and insurers, where debt is part of the operations rather than just financing. Those are valued with other methods, such as dividend models or multiples of book value.</li></ul>
+<h2>How to sound like you have built one</h2>
+<p>Interviewers can tell the difference between a memorised answer and one from someone who has opened a spreadsheet. Spend an evening building a basic DCF for a company you know. Take three years of numbers from its annual report, forecast five more with simple growth rates, and see how much the result moves when you change WACC by one percentage point. You can use the DCF calculator in <a href="/#tool-dcf">our tools</a> to check your numbers.</p>
+<p>Then, in the interview, you can add one line from experience: "When I built one for Tesco, a one-point change in WACC moved the value by about a fifth." That single sentence does more than any amount of extra theory.</p>
+<h2>Common mistakes</h2>
+<ul><li>Discounting levered cash flows at WACC. Unlevered cash flow goes with WACC; levered cash flow goes with the cost of equity.</li>
+<li>Forgetting to discount the terminal value back to today.</li>
+<li>Stopping at enterprise value when asked for a share price.</li>
+<li>Rushing. A calm, ordered answer beats a fast one.</li></ul>
+<p>For more technical questions with model answers, see the <a href="/interview-questions/">interview question bank</a> and our list of <a href="/articles/finance-technical-questions/">technical questions for finance internships</a>.</p>`},
+
+{id:'three-statements-link-interview',cat:'careers',date:'2026-12-14',
+title:'How the three financial statements link: the interview answer',
+dek:'"How do the three statements connect?" and "Depreciation goes up by £10, walk me through it" are two of the most common technical questions. Here are both answers, worked through.',
+body:`<p>If you are asked one accounting question in a finance interview, it will probably be about how the income statement, balance sheet and cash flow statement fit together. It comes up for banking, equity research, private equity and many asset management roles. The answer is mechanical, which makes it very learnable.</p>
+<h2>What each statement shows</h2>
+<ul><li><strong>Income statement:</strong> revenue, costs and profit over a period, such as a year. It ends with net income.</li>
+<li><strong>Balance sheet:</strong> what the company owns (assets) and owes (liabilities), plus shareholders' equity, at one moment in time. Assets always equal liabilities plus equity.</li>
+<li><strong>Cash flow statement:</strong> how the cash balance changed over the period, split into operating, investing and financing activities.</li></ul>
+<h2>How they link</h2>
+<p>This is the answer to learn.</p>
+<ol><li><strong>Net income</strong> from the bottom of the income statement is the first line of the cash flow statement.</li>
+<li>The cash flow statement then <strong>adjusts for non-cash items</strong>, such as depreciation, and for changes in working capital, using the movements in balance sheet items like receivables, inventory and payables.</li>
+<li>It adds the cash spent on investing, such as capital expenditure, and the cash from financing, such as borrowing, repaying debt or paying dividends.</li>
+<li>The <strong>net change in cash</strong> at the bottom of the cash flow statement updates the cash line on the balance sheet.</li>
+<li><strong>Net income</strong>, less any dividends, also flows into retained earnings within shareholders' equity on the balance sheet.</li></ol>
+<p>Said in one breath: net income links the income statement to both other statements, the cash flow statement explains the change in cash, and the ending cash appears on the balance sheet, which then balances.</p>
+<h2>The classic follow-up: depreciation goes up by £10</h2>
+<p>This is the most common worked example. Assume a 25% tax rate and that nothing else changes.</p>
+<ul><li><strong>Income statement:</strong> operating profit falls by £10. Tax falls by £2.50, because profit before tax is £10 lower. Net income falls by £7.50.</li>
+<li><strong>Cash flow statement:</strong> net income is down £7.50, but depreciation is added back, so +£10. Cash from operations rises by £2.50. The company is better off in cash terms because it paid less tax.</li>
+<li><strong>Balance sheet:</strong> on the assets side, property, plant and equipment is £10 lower and cash is £2.50 higher, so total assets are down £7.50. On the other side, retained earnings are down £7.50, so equity is down £7.50. It balances.</li></ul>
+<p>Walk through it in that order every time: income statement, then cash flow, then balance sheet, then check it balances. Interviewers care about the order and the final check as much as the numbers.</p>
+<h2>Other versions you might get</h2>
+<p><strong>"The company buys £100 of equipment with cash."</strong> Nothing on the income statement at first. On the cash flow statement, capital expenditure of −£100 in investing activities. On the balance sheet, cash down £100 and equipment up £100. Total assets unchanged.</p>
+<p><strong>"Inventory goes up by £20."</strong> Assume it was paid for in cash. No change to the income statement, because the cost is only recognised when the goods are sold. On the cash flow statement, the increase in inventory reduces operating cash flow by £20. On the balance sheet, inventory up £20 and cash down £20.</p>
+<p><strong>"The company borrows £50."</strong> No change to the income statement until interest is charged. Cash from financing rises by £50. On the balance sheet, cash up £50 and debt up £50.</p>
+<p><strong>"A £10 bonus is accrued but not yet paid."</strong> On the income statement, operating expenses up £10, net income down £7.50 at a 25% tax rate. On the cash flow statement, net income down £7.50 but the increase in accrued liabilities adds back £10, so cash up £2.50 (the tax saving). On the balance sheet, cash up £2.50, so assets up £2.50; liabilities up £10 for the accrual, equity down £7.50, so the other side is also up £2.50.</p>
+<h2>How to practise</h2>
+<p>Write out ten scenarios on cards: depreciation, capex, inventory, borrowing, repaying debt, issuing shares, paying a dividend, an accrued expense, a write-down and a sale on credit. Work through each in the three-statement order, out loud, until you can do any of them in under a minute.</p>
+<p>Then do it with a real company. Open an annual report, find each statement, and trace net income and cash from one to the next. Seeing it in a real set of accounts makes the answer stick.</p>
+<p>More questions like this, with answers, are in the <a href="/interview-questions/">interview question bank</a>, and the next step after this is usually <a href="/articles/walk-me-through-a-dcf/">walking through a DCF</a>.</p>`},
+
+{id:'enterprise-value-vs-equity-value',cat:'careers',date:'2026-12-14',
+title:'Enterprise value vs equity value: the interview question almost everyone gets',
+dek:'What each one means, how to get from one to the other, which multiples go with which, and the follow-ups about cash that trip people up.',
+body:`<p>Enterprise value and equity value come up in nearly every technical interview for banking, private equity and equity research. The concept is simple once it clicks, and the follow-up questions are predictable. Here is everything you need.</p>
+<h2>The short answer</h2>
+<p><strong>Equity value</strong> is what the company's shares are worth: the value that belongs to shareholders. For a listed company, it is the share price multiplied by the diluted number of shares, also called market capitalisation.</p>
+<p><strong>Enterprise value</strong> is what the whole business is worth to everyone who has funded it: shareholders, lenders and other claim holders. It is roughly the price you would pay to buy the entire company and take on its debts, net of the cash you would get with it.</p>
+<h2>The bridge</h2>
+<p>Enterprise value = equity value + debt + preferred shares + minority interest − cash and cash equivalents.</p>
+<p>Going the other way, equity value = enterprise value − debt − preferred shares − minority interest + cash. Many people compress this to "enterprise value equals equity value plus net debt", which is fine as a first answer if you can explain the other items when asked.</p>
+<h2>The house analogy</h2>
+<p>If you buy a house for £400,000 with a £300,000 mortgage, the house is worth £400,000. That is the enterprise value. Your stake, the equity, is £100,000. If the house came with £10,000 of cash in a drawer, you could use it to pay down the mortgage, so the effective price of the house itself would be £390,000. That is why cash is subtracted.</p>
+<h2>Why subtract cash?</h2>
+<p>This is the follow-up that catches people. Cash is subtracted because it is not part of the operating business. A buyer who acquires the company gets its cash too, which offsets part of the price they paid. Enterprise value is meant to value the operations, so the cash pile is taken out.</p>
+<p>A related trick question: "If a company raises £100 of debt and holds it as cash, what happens to enterprise value?" Nothing. Debt rises by £100 and cash rises by £100, so they cancel out. Equity value is also unchanged. What changes is the mix.</p>
+<h2>Which multiples go with which</h2>
+<p>The rule is consistency. The numerator and denominator must belong to the same group of investors.</p>
+<ul><li><strong>Enterprise value multiples</strong> use metrics before interest, which belong to all investors: EV/Revenue, EV/EBITDA, EV/EBIT.</li>
+<li><strong>Equity value multiples</strong> use metrics after interest, which belong only to shareholders: price/earnings (P/E), price/book.</li></ul>
+<p>So EV/Net income would be wrong, because net income is after interest has been paid to lenders. Equity value/EBITDA would also be wrong, because EBITDA is available to lenders too.</p>
+<h2>Why EV/EBITDA is so popular</h2>
+<p>Because it ignores how a company is financed and how it depreciates its assets, it lets you compare companies with different debt levels and accounting choices. That makes it the default multiple in many banking comps. Its weakness is that it ignores capital expenditure, so it can flatter businesses that need heavy ongoing investment.</p>
+<h2>More follow-ups to prepare</h2>
+<ul><li><strong>"Can equity value be negative?"</strong> For a listed company, the market value of equity cannot fall below zero, because shareholders' losses are limited to what they invested. Book equity on the balance sheet can be negative.</li>
+<li><strong>"Can enterprise value be negative?"</strong> Yes, if a company holds more cash than its market value plus debt. It is rare and usually means the market expects the cash to be spent badly.</li>
+<li><strong>"A company issues £50 of new shares for cash. What happens?"</strong> Equity value rises by £50. Enterprise value is unchanged, because the extra equity is offset by the extra cash.</li>
+<li><strong>"Why add minority interest?"</strong> If a company owns, say, 80% of a subsidiary, it consolidates all of that subsidiary's EBITDA in its accounts. To keep the multiple consistent, enterprise value must include the value of the 20% it does not own.</li></ul>
+<h2>Putting it together</h2>
+<p>A good answer takes about thirty seconds: define both, give the bridge, explain why cash is subtracted, and mention which multiples pair with each. If you can then handle two follow-ups calmly, you have done better than most candidates.</p>
+<p>Practise this alongside <a href="/articles/walk-me-through-a-dcf/">the DCF walkthrough</a>, which ends at enterprise value and asks you to cross this exact bridge to reach a share price. More questions are in the <a href="/interview-questions/">interview question bank</a>.</p>`},
+
+{id:'talk-about-a-deal-interview',cat:'careers',date:'2026-12-14',
+title:'How to talk about a recent deal in a banking interview',
+dek:'"Tell me about a deal you have followed" is a standard investment banking question. How to pick a deal, where to find the details, and a five-part structure that holds up under questions.',
+body:`<p>If you are applying for investment banking, expect to be asked about a deal. Sometimes it is direct: "Tell me about a deal you have followed." Sometimes it is hidden inside "Why M&amp;A?" or "What has caught your eye recently?" Either way, the interviewer wants to see whether you understand why companies buy each other, and whether you can explain it clearly.</p>
+<h2>Picking the right deal</h2>
+<p>The best deal to talk about is not the biggest one. It is one you understand well enough to answer three follow-up questions on. Look for:</p>
+<ul><li><strong>Recent:</strong> announced in the last few months, so it shows you are following the market now.</li>
+<li><strong>Understandable:</strong> two companies whose businesses you can explain in a sentence each.</li>
+<li><strong>Interesting:</strong> a clear strategic reason, a notable price, a bidding war, a regulatory fight, or a surprising buyer.</li>
+<li><strong>Relevant:</strong> if possible, one the firm you are interviewing with advised on. Most banks list their recent deals on their websites, and the press release usually names the advisers. It shows you did your research, but be ready for the interviewer to know far more about it than you.</li></ul>
+<p>Prepare two deals: one large, well-known one, and one smaller deal that fits the firm. Boutiques in particular like hearing about mid-market deals in their sectors.</p>
+<h2>Where to find the details</h2>
+<ul><li><strong>The announcement:</strong> the press release from the buyer or target, and any investor presentation. These give the price, the rationale and how it is being paid for.</li>
+<li><strong>Financial news:</strong> the FT, Reuters and Bloomberg for context and reaction.</li>
+<li><strong>The target's latest annual report:</strong> for revenue and profit, so you can work out the multiple yourself.</li>
+<li><strong>Share price reaction:</strong> how the buyer's and target's shares moved on the day tells you what the market thought.</li></ul>
+<h2>A five-part structure</h2>
+<p>Keep the whole answer to about two minutes.</p>
+<ol><li><strong>Who and what.</strong> Buyer, target, price, and whether it is a full acquisition, a merger or a stake. "Company A agreed to buy Company B for £2bn in cash, a 30% premium to B's share price."</li>
+<li><strong>Why.</strong> The strategic rationale. Common reasons are entering a new market, buying growth, gaining a product or technology, cost savings from combining operations (synergies), or removing a competitor.</li>
+<li><strong>How it is paid for.</strong> Cash, shares or a mix. Cash deals often mean the buyer is confident and has balance sheet capacity. Share deals mean the target's shareholders share in the risk and upside of the combined company.</li>
+<li><strong>The price.</strong> The implied multiple, such as EV/EBITDA, and how it compares with similar deals or the sector. Is it expensive? Can the synergies justify it?</li>
+<li><strong>Your view and the risks.</strong> Do you think it makes sense? What could go wrong: regulators, integration, overpaying, a rival bid?</li></ol>
+<h2>The follow-up questions</h2>
+<ul><li><strong>"Would you have done the deal?"</strong> Have a clear yes or no and a reason.</li>
+<li><strong>"How else could they have achieved the same goal?"</strong> For example building the capability themselves, a partnership or a smaller acquisition.</li>
+<li><strong>"Why did the target agree?"</strong> The premium, a weak standalone outlook, or a strategic fit that benefits both sides.</li>
+<li><strong>"What would the bank's role have been?"</strong> On the buy side: valuation, financing, negotiation and due diligence. On the sell side: finding buyers, running the process and getting the best price.</li>
+<li><strong>"Is this deal accretive?"</strong> Whether the buyer's earnings per share go up after the deal. In simple terms, a cash or debt-funded deal tends to be accretive if the target's earnings yield is higher than the after-tax cost of the debt used to pay for it.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Too much description, no analysis.</strong> The interviewer can read the press release. They want to hear what you think.</li>
+<li><strong>Getting numbers wrong.</strong> Check the price and the multiple twice. A wrong number undermines everything else.</li>
+<li><strong>A deal that is too old.</strong> Anything more than a year old suggests you stopped reading.</li>
+<li><strong>Not knowing the businesses.</strong> If you cannot say what the target does in one sentence, pick a different deal.</li></ul>
+<p>Write each deal on one page using the five-part structure, and refresh it the night before each interview in case anything has changed, such as a counter-bid or a regulator's decision. For the wider markets question, see <a href="/articles/markets-question-interview/">how to answer "what is happening in markets?"</a>.</p>`},
+
+{id:'interest-rates-for-interviews',cat:'careers',date:'2026-12-14',
+title:'Interest rates for finance interviews: what you need to know about the Bank of England',
+dek:'Interest rates come up in almost every finance interview, from banking to asset management. How the Bank of England sets rates, how a change spreads through markets, and the questions to prepare for.',
+body:`<p>You do not need to be an economist to get a finance internship. But you do need to understand interest rates, because they touch every part of the industry. A change in rates moves bond prices, share prices, currencies, mortgage costs, bank profits and deal activity. Interviewers know this, so rates come up constantly.</p>
+<h2>How the Bank of England sets rates</h2>
+<p>The Bank of England's Monetary Policy Committee, a group of nine people, sets Bank Rate. That is the interest rate the Bank pays on reserves that commercial banks hold with it, and it anchors short-term borrowing costs across the UK economy. The committee meets eight times a year.</p>
+<p>The committee's job is to keep inflation at a target of 2%, measured by the consumer prices index (CPI). Roughly: if inflation looks likely to stay above target, it raises rates or holds them high to cool spending. If the economy is weak and inflation is falling, it cuts rates to encourage borrowing and spending.</p>
+<p>Before any interview, know three numbers: the current Bank Rate, the latest UK CPI inflation figure, and what the market expects the next move to be. You can find all three on the Bank of England and Office for National Statistics websites, or in any financial news coverage of the latest decision.</p>
+<h2>How a rate change spreads through markets</h2>
+<p>This is the core of most interview questions. Suppose the Bank cuts rates unexpectedly. Then, broadly:</p>
+<ul><li><strong>Bonds:</strong> yields fall and bond prices rise. Existing bonds paying higher interest become more valuable.</li>
+<li><strong>Shares:</strong> tend to rise. Future profits are discounted at a lower rate, so they are worth more today, and cheaper borrowing helps companies and consumers. Growth companies, whose profits are further in the future, often benefit most.</li>
+<li><strong>The pound:</strong> tends to weaken, because holding sterling now earns less than before relative to other currencies.</li>
+<li><strong>Mortgages and loans:</strong> new borrowing gets cheaper, which helps housing and consumer spending.</li>
+<li><strong>Banks:</strong> can see lower profits on lending, because the gap between what they earn on loans and pay on deposits (the net interest margin) often narrows when rates fall.</li>
+<li><strong>Deals:</strong> cheaper debt makes leveraged buyouts easier to finance, which can support private equity and M&amp;A activity.</li></ul>
+<p>A rate rise does roughly the opposite. The key word in interviews is "expectations": markets move on what is different from what was expected. If a cut was fully expected, prices may barely move on the day.</p>
+<h2>Questions to prepare for</h2>
+<ul><li><strong>"Where do you think UK rates are heading?"</strong> Give a view with one reason, such as the latest inflation figure or wage growth, and say what would change your mind.</li>
+<li><strong>"Why do bond prices fall when yields rise?"</strong> A bond's coupon is fixed. If new bonds pay more, the old bond must fall in price until its yield matches.</li>
+<li><strong>"How do rates affect the value of a company?"</strong> Through the discount rate. Higher rates raise the cost of capital, which lowers the present value of future cash flows. This connects directly to <a href="/articles/walk-me-through-a-dcf/">the DCF</a>.</li>
+<li><strong>"What is the yield curve, and what does it mean if it inverts?"</strong> The yield curve plots yields on government bonds of different maturities. Normally longer bonds yield more. When short-term yields are higher than long-term ones, the curve is inverted, which markets often read as a sign that rates are expected to fall, often because of a coming slowdown.</li>
+<li><strong>"How would a rate cut affect a bank you are interviewing with?"</strong> Lower net interest margins on the lending side, but possibly more activity in capital markets and advisory work as financing gets cheaper.</li>
+<li><strong>"What is quantitative easing?"</strong> When a central bank buys government bonds with newly created money to push down longer-term yields. Quantitative tightening is the reverse: shrinking those holdings.</li></ul>
+<h2>Linking rates to the desk you want</h2>
+<ul><li><strong>Rates trading and sales:</strong> expect detailed questions on the yield curve, gilts and what moves them.</li>
+<li><strong>Investment banking:</strong> focus on financing costs, deal activity and valuations.</li>
+<li><strong>Asset management:</strong> focus on how rates affect different asset classes, and the trade-off between bonds and shares.</li>
+<li><strong>Private equity:</strong> focus on leverage, the cost of debt and exit valuations.</li></ul>
+<h2>How to stay current</h2>
+<p>Read the summary of each Monetary Policy Committee decision when it is published. It is short, written in plain English, and explains exactly what the committee is worried about. Combine it with the monthly inflation release and you will know more about UK rates than most candidates in the room.</p>
+<p>For a wider explanation of how rates affect every asset at once, read <a href="/articles/interest-rates-and-markets/">how interest rates move every market</a>. To structure your answer to the markets question, see <a href="/articles/markets-question-interview/">how to answer "what is happening in markets?"</a>.</p>`},
+
+{id:'commercial-awareness-finance',cat:'careers',date:'2026-12-14',
+title:'Commercial awareness for finance applications: what it means and how to build it in a month',
+dek:'Almost every finance application asks for commercial awareness. What firms actually mean by it, how they test it, and a simple routine that builds it in four weeks.',
+body:`<p>Commercial awareness is one of those phrases that appears in every graduate job advert and is rarely explained. For finance applications, it has a fairly specific meaning, and it can be built with a short, steady routine rather than hours of reading.</p>
+<h2>What firms mean by it</h2>
+<p>Commercial awareness is understanding how businesses make money and what is happening in the world around them that affects it. For a finance firm, it breaks down into three parts:</p>
+<ul><li><strong>The market:</strong> what is happening in the economy and financial markets, and why.</li>
+<li><strong>The industry:</strong> how the firm you are applying to makes money, who its competitors are, and what is changing in its business.</li>
+<li><strong>Clients:</strong> what the firm's clients care about. For a bank, that is companies raising money or doing deals. For an asset manager, that is pension funds and savers looking for returns.</li></ul>
+<h2>Where it is tested</h2>
+<ul><li><strong>Application questions:</strong> "Tell us about a recent development in financial services that interests you."</li>
+<li><strong>Interviews:</strong> "What is happening in markets?", "Tell me about a deal", "Who are our competitors?"</li>
+<li><strong>Assessment centres:</strong> case studies and group exercises where you must weigh up a business decision.</li>
+<li><strong>"Why this firm?":</strong> a good answer shows you know how the firm's business differs from its rivals. See <a href="/articles/why-this-firm-answer/">how to answer "why this firm?"</a>.</li></ul>
+<h2>A four-week routine</h2>
+<p>Twenty to thirty minutes a day is enough if it is consistent.</p>
+<h3>Week one: the basics</h3>
+<ul><li>Pick one news source and read it every day. The FT, Reuters, Bloomberg, The Economist or the business pages of a broadsheet all work. Many universities give students free access to the FT.</li>
+<li>Write down the current level of the key numbers: Bank Rate, UK inflation, the FTSE 100, the S&amp;P 500, the pound against the dollar and the oil price.</li>
+<li>Learn how each type of firm makes money. An investment bank earns fees from advising on deals and raising capital, and from trading. An asset manager earns a percentage of the money it manages. A private equity firm earns management fees and a share of the profits on its investments.</li></ul>
+<h3>Week two: follow stories</h3>
+<ul><li>Choose two ongoing stories, one about the economy and one about a company or deal, and follow them daily.</li>
+<li>For each, write a short note: what happened, why, who is affected, and what you think happens next.</li></ul>
+<h3>Week three: the firms</h3>
+<ul><li>For each firm you are applying to, read its latest results announcement or annual report summary. Note which divisions are growing and which are shrinking.</li>
+<li>Look at the deals or news it has been involved in recently. Banks list their deals on their websites.</li>
+<li>Find two competitors and one way the firm differs from each.</li></ul>
+<h3>Week four: practise out loud</h3>
+<ul><li>Say your two stories aloud in under two minutes each, using the structure in <a href="/articles/markets-question-interview/">our guide to the markets question</a>.</li>
+<li>Have a friend ask follow-up questions, or ask yourself: why did this happen, who wins and who loses, what would change my mind?</li>
+<li>Prepare one deal using <a href="/articles/talk-about-a-deal-interview/">this five-part structure</a>.</li></ul>
+<h2>Useful free sources</h2>
+<ul><li><strong>Podcasts:</strong> short daily business podcasts from the FT, Bloomberg and others are an easy way to keep up on a commute.</li>
+<li><strong>Company sources:</strong> results announcements, investor presentations and annual reports are free on every listed company's website.</li>
+<li><strong>Central banks and statistics:</strong> the Bank of England's rate decision summaries and the Office for National Statistics releases on inflation and growth.</li>
+<li><strong>Newsletters:</strong> a short weekly letter can keep the habit going. <a href="/#newsletter">The Vane</a> includes one market story to know for interviews every Sunday.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li><strong>Reading widely but shallowly.</strong> Knowing a little about twenty stories is less useful than knowing two stories well.</li>
+<li><strong>No opinion.</strong> Commercial awareness means having a view on what a development means, not just knowing it happened.</li>
+<li><strong>Ignoring the firm.</strong> General market knowledge is not enough if you cannot say how the firm you are applying to makes money.</li>
+<li><strong>Cramming.</strong> A month of short daily reading beats a weekend of panic before an assessment centre.</li></ul>
+<p>Commercial awareness is not a talent. It is a habit. Start it a month before applications open, and keep it going through the season. The <a href="/#internships">internship board</a> shows when each programme opens so you can plan backwards.</p>`},
+
+{id:'numerical-reasoning-tests-guide',cat:'careers',date:'2026-12-14',
+title:'Numerical reasoning tests for finance: the maths you actually need, with worked examples',
+dek:'Numerical tests reject more finance applicants than any other stage. The five types of question that come up again and again, worked examples for each, and how to get faster.',
+body:`<p>For many spring weeks and summer internships, the numerical reasoning test is the first real filter. It is often sent automatically after you apply, scored by a computer, and used to cut the pool before anyone reads a CV. The maths is not hard. What makes these tests difficult is time pressure and unfamiliar formats. Both can be fixed with practice.</p>
+<h2>What the tests look like</h2>
+<p>Most finance firms use tests from a small number of providers. The format is usually similar: a table or chart of data, followed by several multiple-choice questions, with roughly a minute or so per question. You are usually allowed a calculator, and you should use one. Some firms use shorter tests without calculators, or games-based assessments instead, so check the instructions in each invitation.</p>
+<p>The same five types of calculation come up again and again. Learn to recognise them and you will save most of your time.</p>
+<h2>1. Percentage change</h2>
+<p>Formula: (new − old) ÷ old × 100.</p>
+<p><strong>Example:</strong> revenue rose from £240m to £276m. What was the percentage increase?</p>
+<p>(276 − 240) ÷ 240 = 36 ÷ 240 = 0.15, so <strong>15%</strong>.</p>
+<p>The most common error is dividing by the new number instead of the old one.</p>
+<h2>2. Successive percentages</h2>
+<p>Percentages applied one after another multiply; they do not add.</p>
+<p><strong>Example:</strong> a share falls 20% and then rises 20%. What is the overall change?</p>
+<p>0.8 × 1.2 = 0.96, so an overall fall of <strong>4%</strong>, not zero.</p>
+<h2>3. Reverse percentages</h2>
+<p>When you know the value after a change and need the original.</p>
+<p><strong>Example:</strong> after a 25% price increase, a product costs £150. What did it cost before?</p>
+<p>150 ÷ 1.25 = <strong>£120</strong>. Not 150 × 0.75, which gives £112.50 and is a common trap answer.</p>
+<h2>4. Currency conversion</h2>
+<p>Read the exchange rate carefully: which currency is the base?</p>
+<p><strong>Example:</strong> €1 = £0.85. How much is €340 in pounds?</p>
+<p>340 × 0.85 = <strong>£289</strong>. To go the other way, from pounds to euros, divide by 0.85.</p>
+<h2>5. Shares, ratios and averages</h2>
+<p><strong>Example:</strong> total sales were £180m, of which Region A made £45m. What share came from Region A?</p>
+<p>45 ÷ 180 = 0.25, so <strong>25%</strong>.</p>
+<p><strong>Example:</strong> the ratio of analysts to associates is 3:2 and there are 30 people in total. How many analysts are there?</p>
+<p>3 ÷ (3 + 2) × 30 = <strong>18</strong>.</p>
+<h2>How to get faster</h2>
+<ul><li><strong>Read the question before the data.</strong> Tables often contain far more information than you need. Knowing what you are looking for saves time.</li>
+<li><strong>Check units.</strong> Thousands versus millions, percentages versus percentage points, and quarterly versus annual figures cause many wrong answers.</li>
+<li><strong>Estimate first.</strong> Before calculating, decide roughly what the answer should be. If the options are far apart, an estimate may be enough.</li>
+<li><strong>Do not get stuck.</strong> Most tests do not penalise wrong answers, but check the instructions. If a question is taking too long, make your best guess and move on.</li>
+<li><strong>Use the calculator well.</strong> Practise on the calculator you will use, and keep scrap paper for writing down intermediate results.</li></ul>
+<h2>How to practise</h2>
+<p>The most useful practice is timed and in the same format as the real thing. Untimed practice builds understanding but not speed, and speed is what most people lack.</p>
+<ol><li>Take one timed test to find your baseline.</li>
+<li>Review every wrong answer and note which of the five types it was.</li>
+<li>Drill your weakest types until they become automatic.</li>
+<li>Take timed tests regularly in the weeks before applications open, and in the days before each real test.</li></ol>
+<p>You can try a free timed numerical test with full explanations on our <a href="/practice/">practice page</a>. <a href="/pro/">Veleta Pro</a> gives you unlimited new tests, plus verbal, critical thinking, situational judgement and mental maths practice.</p>
+<h2>On the day</h2>
+<ul><li>Take the test somewhere quiet, with a stable internet connection.</li>
+<li>Have a calculator, pen and paper ready.</li>
+<li>Do it when you are fresh, not late at night.</li>
+<li>Do not take it on a phone if a laptop is available.</li>
+<li>Take it yourself. Firms often re-test candidates at a later stage, and inconsistent scores are noticed.</li></ul>
+<p>For an overview of the other test types, see our guide to <a href="/articles/finance-online-tests/">online tests for finance applications</a>.</p>`},
+
+{id:'situational-judgement-tests-banks',cat:'careers',date:'2026-12-14',
+title:'Situational judgement tests for banks: how they are scored and how to answer',
+dek:'Situational judgement tests look like common sense, which is why so many people fail them. What they measure, how they are scored, and how to prepare for the firm you are applying to.',
+body:`<p>A situational judgement test, or SJT, describes a realistic work situation and asks how you would respond. Many banks and finance firms use them early in the application process, often alongside numerical and verbal tests. They look easy. There are no sums, and most answers seem reasonable. That is exactly why they catch people out.</p>
+<h2>What an SJT looks like</h2>
+<p>A typical question sets a scene, such as:</p>
+<p><em>You are working on a client presentation due tomorrow morning. A colleague on your team has not sent their section, and your manager is in meetings all afternoon. What do you do?</em></p>
+<p>You then see four or five possible actions and are asked to rate each one, or pick the most and least effective, or rank them in order. Formats vary by firm and test provider.</p>
+<h2>What it is really measuring</h2>
+<p>SJTs measure whether your instincts match how the firm wants its people to behave. They are built around the firm's values and the competencies it hires for, such as teamwork, integrity, client focus, ownership and good judgement under pressure.</p>
+<p>This means the "right" answer can differ slightly between firms. A firm that values escalating problems early may score "tell your manager" highly. Another that values independence may prefer "resolve it with your colleague directly first". Most of the time, though, the same principles apply.</p>
+<h2>How it is scored</h2>
+<p>Each option has a score set in advance, usually based on how high performers at the firm answered. Your answers are compared with that key. In rating formats, being close to the right answer often earns partial credit, so extreme answers that are wrong cost more than moderate ones that are slightly off.</p>
+<h2>Principles that usually score well</h2>
+<ul><li><strong>Act, do not ignore.</strong> Doing nothing or waiting for the problem to go away is almost always wrong.</li>
+<li><strong>Deal with it directly first, then escalate if needed.</strong> Speak to the colleague before going over their head, unless the issue is urgent or serious.</li>
+<li><strong>Put the client and the deadline first,</strong> without cutting corners on quality or rules.</li>
+<li><strong>Integrity is not negotiable.</strong> If a scenario involves a compliance issue, confidential information, or something that looks wrong, the best answer is to raise it with the appropriate person. Never the option that hides it.</li>
+<li><strong>Be honest about mistakes.</strong> If you made an error, owning it and fixing it quickly is better than covering it up.</li>
+<li><strong>Help the team,</strong> but not by doing someone else's work in a way that leaves a problem unsolved.</li>
+<li><strong>Stay professional.</strong> Options that are rude, emotional or passive-aggressive usually score poorly.</li></ul>
+<p>In the example above, a strong answer is to contact your colleague directly, find out what is happening and offer help, while letting your manager know of the risk to the deadline if it cannot be resolved. A weak answer is to write the section yourself without telling anyone, or to wait until the morning.</p>
+<h2>How to prepare</h2>
+<ol><li><strong>Read the firm's values.</strong> Every firm publishes them on its careers site. Note the four or five words it uses most often, because the SJT will be built around them.</li>
+<li><strong>Read about the role.</strong> A spring week SJT will be set in situations a junior person faces: deadlines, teamwork, mistakes and client requests.</li>
+<li><strong>Practise in the right format.</strong> Rating, ranking and most-or-least-effective formats each need a slightly different approach. Do some of each.</li>
+<li><strong>Review your answers.</strong> When you get one wrong, work out which principle you missed.</li></ol>
+<h2>Common mistakes</h2>
+<ul><li><strong>Answering as you think you should,</strong> rather than as the firm would want. Read the values first.</li>
+<li><strong>Answering as a student,</strong> not as an employee. Choose what a good junior analyst would do, not what you might do at university.</li>
+<li><strong>Escalating everything.</strong> Going to your manager for small problems you could solve yourself can score badly.</li>
+<li><strong>Rushing.</strong> SJTs are often less time-pressured than numerical tests. Read every option carefully, because the differences between them can be small.</li></ul>
+<p>You can try free situational judgement scenarios, with explanations of why each answer scores the way it does, on our <a href="/practice/">practice page</a>. <a href="/pro/">Veleta Pro</a> unlocks every scenario, plus unlimited numerical, verbal and mental maths practice.</p>`},
+
+{id:'mental-maths-trading-tests',cat:'careers',date:'2026-12-14',
+title:'Mental maths tests for trading firms: how to get faster',
+dek:'Trading firms and some banks use fast mental arithmetic tests with no calculator. What the tests look like, the shortcuts that save the most time, and a practice plan that works.',
+body:`<p>If you apply to trading firms or markets roles, you may face a mental maths test. These are short, fast and taken without a calculator. Some trading firms use tests of around 80 questions in 8 minutes, which leaves about six seconds per question. Few people finish. The aim is to answer as many as possible, accurately, in the time.</p>
+<p>The maths itself is school level: addition, subtraction, multiplication, division, decimals, fractions and percentages. What makes it hard is speed. The good news is that speed improves quickly with the right practice.</p>
+<h2>What the questions look like</h2>
+<ul><li>Multiplication: 47 × 6, 12.5 × 8, 0.3 × 0.7</li>
+<li>Division: 728 ÷ 8, 4.5 ÷ 0.15</li>
+<li>Fractions and decimals: 3/8 as a decimal, 0.625 as a fraction</li>
+<li>Percentages: 15% of 240, 8% of 50</li>
+<li>Mixed: 25 × 48, 1,000 − 387</li></ul>
+<p>Some versions have negative marking for wrong answers, so check the instructions. If they do, accuracy matters as much as speed, and skipping a question you cannot do quickly is often the right choice.</p>
+<h2>Shortcuts that save the most time</h2>
+<h3>Multiplying by 5, 25 and 125</h3>
+<ul><li>× 5: multiply by 10 and halve. 68 × 5 = 680 ÷ 2 = 340.</li>
+<li>× 25: multiply by 100 and divide by 4. 48 × 25 = 4,800 ÷ 4 = 1,200.</li>
+<li>× 125: multiply by 1,000 and divide by 8. 24 × 125 = 24,000 ÷ 8 = 3,000.</li></ul>
+<h3>Split the number</h3>
+<p>47 × 6 = (40 × 6) + (7 × 6) = 240 + 42 = 282.</p>
+<h3>Use round numbers</h3>
+<p>99 × 7 = (100 × 7) − 7 = 693. And 1,000 − 387: count up from 387 to 400 (13), then to 1,000 (600), so 613.</p>
+<h3>Squares near a round number</h3>
+<p>48² = (50 − 2)² = 2,500 − 200 + 4 = 2,304.</p>
+<h3>Swap percentages</h3>
+<p>x% of y equals y% of x. So 8% of 50 is the same as 50% of 8, which is 4. And 15% of 240 is 10% (24) plus 5% (12), so 36.</p>
+<h3>Division with decimals</h3>
+<p>Move the decimal point in both numbers until the divisor is a whole number. 4.5 ÷ 0.15 = 450 ÷ 15 = 30.</p>
+<h2>Fractions worth memorising</h2>
+<p>Knowing these by heart saves seconds on every question that uses them.</p>
+<ul><li>1/8 = 0.125, 3/8 = 0.375, 5/8 = 0.625, 7/8 = 0.875</li>
+<li>1/3 ≈ 0.333, 2/3 ≈ 0.667</li>
+<li>1/6 ≈ 0.167, 5/6 ≈ 0.833</li>
+<li>1/9 ≈ 0.111, 1/11 ≈ 0.0909, 1/12 ≈ 0.0833</li></ul>
+<p>Also learn the times tables up to 15 × 15, and the squares up to 25². They come up constantly.</p>
+<h2>A practice plan</h2>
+<ol><li><strong>Week one: accuracy.</strong> Practise each type of question untimed until you get almost all of them right. Learn the shortcuts above.</li>
+<li><strong>Week two: speed.</strong> Do short timed rounds every day. Ten minutes a day beats an hour once a week.</li>
+<li><strong>Week three: test conditions.</strong> Take full-length timed rounds in the same format as the real test, with no calculator and no paper if the real test allows none.</li>
+<li><strong>Track your score.</strong> Write down your score after every round. Most people improve steadily for the first two or three weeks.</li></ol>
+<h2>On the day</h2>
+<ul><li>Warm up with a short round beforehand.</li>
+<li>Do not get stuck. If a question is taking more than a few seconds, skip it if the format allows.</li>
+<li>Read each question carefully. Many mistakes come from misreading a sign or a decimal point under pressure.</li>
+<li>Stay calm when you see a hard question. The next one is probably easier.</li></ul>
+<h2>Why firms use these tests</h2>
+<p>Traders make quick numerical judgements all day: prices, spreads, probabilities and position sizes. A mental maths test is a cheap way for a firm to check whether you can work with numbers quickly and accurately under pressure. It is often followed by harder probability and market-making questions in later rounds, so it is worth getting comfortable early.</p>
+<p>You can try one free 80-question mental maths round a day on our <a href="/practice/">practice page</a>. <a href="/pro/">Veleta Pro</a> gives you unlimited rounds and tracks your scores over time. For the wider interview process, see our guide to <a href="/articles/sales-trading-interview-questions/">sales and trading interviews</a>.</p>`},
 {id:'isa-guide-uk',cat:'personal-finance',date:'2026-12-10',
 title:'ISAs explained: cash, stocks and shares, Lifetime and what changes in April 2027',
 dek:'The ISA is the most useful tax wrapper most people in the UK will ever own. Here is how each type works, who it suits, and the cash ISA change coming in 2027.',

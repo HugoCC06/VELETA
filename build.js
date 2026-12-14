@@ -90,19 +90,23 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <body>
 <header class="mast"><div class="wrap mrow">
 <a class="logo" href="/" aria-label="Veleta Finance home"><span class="tab"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22V6M5 9h14M14 9l5-3M5 9l3 3"/><circle cx="12" cy="4" r="1.6" fill="#fff" stroke="none"/></svg></span>Veleta<em>&nbsp;Finance</em></a>
-<nav class="sect" aria-label="Sections"><a href="/#invest">Invest</a><a href="/#careers">Careers</a></nav>
+<nav class="sect" aria-label="Sections"><a href="/#careers">Careers</a><a href="/#internships" class="hb">Board</a><a href="/pro/">Pro</a><a href="/#invest">Markets</a></nav>
+<nav class="mlinks"><a class="pill hide" href="/#about">About</a><a class="pill hide" href="/#contact">Contact</a></nav>
 </div></header>
 <main>${body}<div class="wrap narrow"><section class="nlbox" aria-label="Email sign-up"><h2>Never miss an opening date</h2><p>Get an email when UK spring weeks and internships open, plus The Vane, our short Sunday letter. Free, unsubscribe any time.</p><form class="nlf" novalidate><label class="vh" for="nlx">Email address</label><input id="nlx" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Sign up</button></form><p class="st" role="status" aria-live="polite"></p></section></div></main>
 <script>document.addEventListener('submit',function(e){var f=e.target.closest('.nlf');if(!f)return;e.preventDefault();var st=f.parentElement.querySelector('.st'),em=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}var b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':'alerts,vane | '+location.pathname});st.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse',{method:'POST',mode:'no-cors',body:b}).then(function(){f.reset();st.textContent="You're on the list. Look out for the first email."}).catch(function(){st.textContent='Something went wrong. Please try again in a minute.'})});</script>
 <footer class="foot"><div class="wrap"><div class="fgrid">
-<div><b class="flogo">Veleta Finance</b><p>Independent writing on markets, companies, venture and the finance career. Education, never financial advice.</p></div>
-<div><h4>Invest</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
+<div><b class="flogo">Veleta Finance</b><p>Every UK finance spring week and internship, checked weekly, and the tools to get through each stage. Education, never financial advice.</p></div>
 <div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
+<div><h4>Markets</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
 </body>
 </html>`;
 }
+
+/* ---------- Pro call-out, shown on programme and firm pages ---------- */
+const proBox = who => `<aside class="probox"><p class="kicker">Next step</p><h2>Get past the online test${who ? ' for ' + esc(who) : ''}</h2><p>Most applicants are rejected at the online test, before anyone reads their CV. Practise the numerical, verbal, situational judgement and mental maths tests banks and trading firms use, timed and with explanations.</p><div class="cta"><a class="btn" href="/practice/">Try a free test</a><a class="btn ghost" href="/pro/">See Veleta Pro</a></div></aside>`;
 
 /* ---------- internship pages ---------- */
 const kindName = x => x.p === 'summer' ? 'summer internship' : 'spring week';
@@ -158,6 +162,7 @@ ${x.d ? `<tr><th>Eligibility</th><td>Aimed at ${esc(x.d)} applicants</td></tr>` 
 <div class="cta">${link ? `<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">${x.k === 'apply' ? 'Apply on ' + esc(pos(x.f)) + ' site ↗' : 'Go to ' + esc(pos(x.f)) + ' careers page ↗'}</a>` : `<a class="btn" href="https://www.google.com/search?q=${encodeURIComponent(x.f + ' ' + x.n + ' UK')}" target="_blank" rel="noopener">Find the application ↗</a>`}${ph.col === 'soon' ? `<a class="btn ghost" href="/internships/${x.id}/opens.ics" download>Add opening date to calendar</a>` : ''}<a class="btn ghost" href="/#internships">Open the live board</a></div>
 ${shareHtml(`/internships/${x.id}/`, `${x.f} ${kind}: ${ph.col === 'soon' ? (ph.est ? 'likely opens ' : 'opens ') + fmt(ph.d) : ph.col === 'open' ? 'applications are open' : 'dates and next round'}`)}
 <p class="muted small">Dates change every year and rolling programmes can fill early. Always confirm on ${esc(pos(x.f))} own careers site.</p>
+${proBox(x.f)}
 <div class="prose">${PREP[x.p]}</div>
 ${others.length ? `<h2 class="sub">Other programmes at ${esc(x.f)}</h2><ul class="plist">${others.map(r => li(r)).join('')}</ul>` : ''}
 ${soon.length ? `<h2 class="sub">Other ${x.p === 'summer' ? 'summer internships' : 'spring weeks'} opening soon</h2><ul class="plist">${soon.map(r => li(r)).join('')}</ul>` : ''}
@@ -217,7 +222,7 @@ function articlePages() {
 <div class="prose">${a.body}</div>
 ${shareHtml(`/articles/${a.id}/`, strip(a.title))}
 <p class="muted small disc">This article is for education only and is not investment, tax or legal advice. Rules and figures vary by country and change over time.</p>
-${a.cat === 'careers' ? `<div class="cta"><a class="btn" href="/internships/">See UK internship opening dates</a></div>` : ''}
+${a.cat === 'careers' ? `<div class="cta"><a class="btn" href="/internships/">See UK internship opening dates</a></div>${proBox('')}` : `<div class="cta"><a class="btn ghost" href="/#careers">Applying for finance internships? Start here</a></div>`}
 ${more.length ? `<h2 class="sub">More in ${CATS[a.cat]}</h2><ul class="alist">${more.map(m => `<li><a href="/articles/${m.id}/"><b>${m.title}</b><span>${m.dek}</span></a></li>`).join('')}</ul>` : ''}
 </article>`;
     const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: strip(a.title), description: strip(a.dek), datePublished: a.date, dateModified: a.date, image: SITE + '/assets/og.png', mainEntityOfPage: SITE + `/articles/${a.id}/`, author: { '@type': 'Organization', name: 'Veleta Finance', url: SITE }, publisher: { '@type': 'Organization', name: 'Veleta Finance', logo: { '@type': 'ImageObject', url: SITE + '/assets/og.png' } } }, crumbLd([[CATS[a.cat], `/topics/${a.cat}/`], [strip(a.title), `/articles/${a.id}/`]])];
@@ -302,6 +307,7 @@ ${groupList(r, 'open', 'Open now', byOpen)}
 ${groupList(r, 'soon', 'Opening soon', bySoon)}
 ${groupList(r, 'closed', 'Closed for this cycle', byNext)}
 <div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/firms/">All firms</a></div>
+${proBox(f)}
 </div>`;
     const fq = [[`Does ${f} offer spring weeks or internships in the UK?`, firmAnswer(f, r)]].concat(r.slice(0, 6).map(z => [`When does the ${f} ${z.x.n} open?`, strip(answerText(z.x, z.ph))]));
     write(url.slice(1) + 'index.html', page({ img: `assets/og/f/${firmSlug(f)}.jpg`, title: `${f} internships and spring weeks (UK): dates and deadlines | Veleta Finance`, desc: `${f} UK summer internship and spring week opening dates, deadlines and how to apply. Updated every week.`, url, body, ld: [crumbLd([['Careers', '/#careers'], ['Firms', '/firms/'], [f, url]]), faqLd(fq)] }));

@@ -138,3 +138,11 @@ dl.qa{margin:0 0 1.6rem}dl.qa dt{font-weight:600;margin-top:.9rem}dl.qa dd{margi
 .oarev{padding-left:1.2rem}.oarev li{margin:.9rem 0;padding-left:.4rem;border-left:3px solid var(--rule,#ccc)}.oarev li.ok{border-color:#3ddc84}.oarev li.no{border-color:var(--red,#d33)}.oarev p{margin:.2rem 0}
 .oahist{display:flex;gap:.5rem;align-items:flex-end;height:90px;margin:.5rem 0}.oahist div{flex:1;max-width:44px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}.oahist span{width:100%;background:var(--ink,#111);opacity:.75}.oahist b{font:600 .7rem "IBM Plex Mono",monospace;margin-top:.2rem}
 .protab td,.protab th{vertical-align:top}
+/* careers-first additions */
+.probox{border:1px solid var(--rule);padding:20px 22px;margin:28px 0}
+.probox h2{margin:6px 0 8px;font-size:22px}
+.probox p{margin:0 0 14px}
+.mast .mlinks{display:flex;gap:8px}
+@media(max-width:700px){.mast .mlinks{display:none}.mast .sect .hb{display:none}}
+.mast .mlinks .pill{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;font:500 12.5px/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.mast .mrow{gap:16px}

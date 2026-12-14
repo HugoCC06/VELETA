@@ -1,8 +1,8 @@
 # Veleta Finance
 
-A finance blog covering investing, stocks, ETFs, dividends, venture capital, startups, personal finance, finance careers and stock research.
+A UK finance careers site: every spring week and summer internship with opening dates checked weekly, plus test practice (Veleta Pro), a CV checker, interview prep and application guides.
 
-The site has two sections, **Invest** (articles and calculators) and **Careers** (internship board, outreach tracker and career articles).
+**Careers** is the main section and the home page. **Markets** (the old Invest section: investing articles and calculators) stays as background reading for interviews.
 
 - `index.html` is the interactive site, `articles.js` holds every article and `internships.js` holds the internship board data.
 - `build.js` turns them into real pages Google can index: one page per internship (`/internships/<id>/`), one per article (`/articles/<id>/`), an internships index, `sitemap.xml` and `robots.txt`. It writes everything to `dist/`. Styles for those pages live in `assets/page.css`.

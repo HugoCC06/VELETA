@@ -6,7 +6,7 @@
    sector: IB investment banking, AM asset management, HF hedge funds, PC private capital, MT markets & trading
    kind:   'summer' or 'spring'
    estimate: 1 when the opening date is a forecast from last year's date (lastYearOpen) */
-window.VELETA_CHECKED='2026-12-11';
+window.VELETA_CHECKED='2026-12-18';
 window.VELETA_SOURCE='https://app.the-trackr.com/uk-finance/summer-internships';
 (function(){
 const out=[];
@@ -256,7 +256,7 @@ R('Piper Sandler','2027 Spring Week Programme','IB','spring','2026-12-01','2026-
 R('Houlihan Lokey','2027 M&A Insight Day','IB','spring','2026-12-08','2027-01-03',0,0,'https://hl.com/careers/early-careers/internships-europe/','2025-12-05','page','');
 R('Capula Investment Management','Discover Capula, London','HF','spring','2026-12-09','2027-01-29',0,0,'https://apply.workable.com/capula-investment-management-ltd/j/67C15133C9/','2026-02-11','apply','');
 R('Maven Securities','Trading Spring Week','MT','spring','2026-12-12','',1,0,'https://www.mavensecurities.com/emerging-talent/','2025-12-12','page','');
-R('DRW','Discover DRW','MT','spring','2026-12-15','',1,0,'https://www.drw.com/work-at-drw/university','2025-12-15','page','');
+R('DRW','Discover DRW','MT','spring','2026-12-15','2027-01-22',1,0,'https://www.drw.com/work-at-drw/listings/discover-drw-london-3678289','2025-12-15','apply','');
 R('RBC Capital Markets','2027 Spring Insight Programme','IB','spring','2026-12-15','',1,0,'https://www.rbccm.com/en/careers/campus-recruiting','2025-12-15','page','');
 R('Rede Partners','Spring into Rede Insight Programme 2027','IB','spring','2026-12-16','',1,0,'https://www.rede-partners.com/join-the-team','2025-12-16','page','');
 R('Barings','2027 See the Possibilities Programme','AM','spring','2027-01-13','',1,0,'https://www.barings.com/guest/about/careers/student','2026-01-13','page','');

@@ -55,7 +55,7 @@ MT|Susquehanna|Discovery Programme 2027|01 Oct 26||03 Oct 25||
 MT|Optiver|FutureFocus: Quants 2027|28 Sep 26|01 Feb 27|24 Sep 25|grnh.se/z8d26oow2us|
 MT|G-Research|Spring into Quant Finance|01 Sep 26||21 Aug 25||
 MT|Dare|Spring Insight Week 2027|||29 Oct 25||
-MT|DRW|Discover DRW|||15 Dec 25||
+MT|DRW|Discover DRW||22 Jan 27|15 Dec 25|www.drw.com/work-at-drw/listings/discover-drw-london-3678289|
 MT|IMC Trading|Launchpad Programme, Trading|||16 Jan 26||
 MT|Glencore|2027 Commodities Spring Week|||23 Jan 26||
 MT|Hudson River Trading|Explore HRT|||06 Feb 26||

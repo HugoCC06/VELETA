@@ -146,3 +146,11 @@ dl.qa{margin:0 0 1.6rem}dl.qa dt{font-weight:600;margin-top:.9rem}dl.qa dd{margi
 @media(max-width:700px){.mast .mlinks{display:none}.mast .sect .hb{display:none}}
 .mast .mlinks .pill{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--rule);border-radius:3px;text-decoration:none;font:500 12.5px/1 "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
 .mast .mrow{gap:16px}
+/* door cards on static pages (practice hub) */
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:28px 0 8px}
+.door{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;background:var(--panel,rgba(127,127,127,.06));border:1px solid var(--rule,#ccc);padding:24px 26px}
+.door:hover{border-color:var(--ink,#111)}
+.door h2{font-size:1.5rem;margin:0;text-decoration:none}
+.door p{margin:0;color:var(--soft,#666);max-width:52ch;text-decoration:none}
+.door .go{margin-top:auto;font:600 .8rem/1 var(--mono,"IBM Plex Mono",monospace);text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:760px){.doors{grid-template-columns:1fr}}

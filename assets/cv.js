@@ -99,6 +99,7 @@
     else good.push('Shows finance interest and skills: ' + fin.slice(0, 6).join(', ') + '.');
 
     score = Math.max(5, Math.min(100, Math.round(score)));
+    if (window.vt) vt('cv_check', String(score));
     const band = score >= 85 ? 'Strong' : score >= 70 ? 'Good, with fixes' : score >= 50 ? 'Needs work' : 'Major changes needed';
     const order = { high: 0, med: 1, low: 2 }; fixes.sort((a, b) => order[a.sev] - order[b.sev]);
     const sevName = { high: 'Fix first', med: 'Improve', low: 'Polish' };

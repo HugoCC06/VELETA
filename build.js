@@ -86,7 +86,7 @@ function page({ title, desc, url, body, type = 'website', ld = [], img = '' }) {
 <link rel="stylesheet" href="/assets/page.css">
 <link rel="stylesheet" href="/assets/v2.css">
 ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script></head>
+<script defer src='/assets/t.js'></script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script></head>
 <body>
 <header class="mast"><div class="wrap mrow">
 <a class="logo" href="/" aria-label="Veleta Finance home"><span class="tab"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22V6M5 9h14M14 9l5-3M5 9l3 3"/><circle cx="12" cy="4" r="1.6" fill="#fff" stroke="none"/></svg></span>Veleta<em>&nbsp;Finance</em></a>
@@ -675,7 +675,7 @@ function practicePages() {
 <p class="muted small">Pro is unlocked in this browser on this device. Your practice stays on your device and is never uploaded.</p>
 </div>
 <script>(function(){var H=${JSON.stringify(PRO_HASHES)},st=document.getElementById('pcst');function on(){st.innerHTML='Veleta Pro is active in this browser. <a href="/practice/">Start practising</a>.'}try{if(localStorage.getItem('veleta_pro'))on()}catch(e){}
-document.getElementById('procode').addEventListener('submit',async function(e){e.preventDefault();var c=document.getElementById('pc').value.trim().toUpperCase();if(!c)return;var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(c));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');if(H.indexOf(h)>-1){try{localStorage.setItem('veleta_pro',JSON.stringify({c:h.slice(0,8),d:new Date().toISOString()}))}catch(e){}on()}else st.textContent='That code is not valid. Check it and try again.'})})();</script>`;
+document.getElementById('procode').addEventListener('submit',async function(e){e.preventDefault();var c=document.getElementById('pc').value.trim().toUpperCase();if(!c)return;var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(c));var h=Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('');if(window.vt)vt('pro_code',H.indexOf(h)>-1?'ok':'bad');if(H.indexOf(h)>-1){try{localStorage.setItem('veleta_pro',JSON.stringify({c:h.slice(0,8),d:new Date().toISOString()}))}catch(e){}on()}else st.textContent='That code is not valid. Check it and try again.'})})();</script>`;
   write('pro/index.html', page({ title: 'Veleta Pro: unlimited online test practice | Veleta Finance', desc: 'Unlimited numerical, verbal, critical thinking, situational judgement and mental maths practice for bank and finance online tests, with explanations.', url: '/pro/', body, ld: [crumbLd([['Careers', '/#careers'], ['Veleta Pro', '/pro/']])] }));
   return ['/practice/', '/pro/'].concat(T.map(t => `/practice/${t[0]}/`));
 }

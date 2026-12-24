@@ -134,6 +134,7 @@ ${hist.length ? `<h3 class="sub">Your recent scores</h3><div class="oahist">${hi
     const pro = isPro(), qs = pro ? CFG.pro() : CFG.free();
     if (TEST === 'mental' && !pro) LS.set('veleta_mm_day', new Date().toISOString().slice(0, 10));
     S = { qs, ans: qs.map(() => null), i: 0, left: qs.length * CFG.per, t0: Date.now(), pro };
+    if (window.vt) vt('test_start', TEST + ':' + (pro ? 'pro' : 'free'));
     timer = setInterval(() => { S.left--; const el = document.getElementById('oatime'); if (el) el.textContent = clock(S.left); if (S.left <= 0) finish(); }, 1000);
     show();
   }
@@ -161,6 +162,7 @@ ${q.typed ? `<p class="muted small">Press Enter to move on. Decimals are fine, f
   function finish() {
     clearInterval(timer); if (!S) return;
     const n = S.qs.length, ok = S.qs.filter((q, i) => right(q, S.ans[i])).length, p = Math.round(ok / n * 100), used = Math.round((Date.now() - S.t0) / 1000);
+    if (window.vt) vt('test_finish', TEST + ':' + (S.pro ? 'pro' : 'free') + ':' + p);
     const hist = LS.get('veleta_oa_hist', []); hist.push({ t: TEST, d: new Date().toISOString().slice(0, 10), p }); LS.set('veleta_oa_hist', hist.slice(-200));
     const secs = {}; S.qs.forEach((q, i) => { const s = secs[q.sec] || (secs[q.sec] = [0, 0]); s[1]++; if (right(q, S.ans[i])) s[0]++; });
     const verdict = p >= 80 ? 'Strong. Scores like this usually pass the online test stage.' : p >= 60 ? 'Borderline. Many firms set the bar around here, so a bit more practice would make you safer.' : 'Below the usual pass mark. Review the explanations below and try again.';

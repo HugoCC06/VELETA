@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Check test questions (each must have exactly one correct answer)
+        run: node tools/verify-oa.js 300
       - run: node build.js
       - run: node tools/fetch-logos.js
         continue-on-error: true

@@ -154,3 +154,17 @@ dl.qa{margin:0 0 1.6rem}dl.qa dt{font-weight:600;margin-top:.9rem}dl.qa dd{margi
 .door p{margin:0;color:var(--soft,#666);max-width:52ch;text-decoration:none}
 .door .go{margin-top:auto;font:600 .8rem/1 var(--mono,"IBM Plex Mono",monospace);text-transform:uppercase;letter-spacing:.06em}
 @media(max-width:760px){.doors{grid-template-columns:1fr}}
+/* test engine v2 */
+.door.wide{grid-column:1/-1}
+.ptag{display:inline-block;font:600 .68rem/1 var(--mono,"IBM Plex Mono",monospace);letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;padding:.25rem .4rem;vertical-align:middle}
+.oalv{display:flex;gap:0;margin:.4rem 0 1rem;border:1px solid var(--rule,#ccc);width:max-content}
+.oalvb{background:transparent;color:inherit;border:0;border-right:1px solid var(--rule,#ccc);padding:.5rem 1rem;font:600 .78rem/1 var(--mono,"IBM Plex Mono",monospace);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.oalvb:last-child{border-right:0}.oalvb.on{background:var(--ink,#111);color:var(--bg,#fff)}
+.oaseq{display:block;margin-top:.6rem;font:600 1.35rem/1.4 var(--mono,"IBM Plex Mono",monospace);letter-spacing:.02em}
+.oagrid{border-collapse:collapse;margin:.2rem 0}.oagrid td{width:3.2rem;height:2.6rem;text-align:center;border:1px solid var(--rule,#ccc);font:600 1.1rem var(--mono,"IBM Plex Mono",monospace)}
+.oarevh{display:flex;gap:1rem;font:600 .72rem/1 var(--mono,"IBM Plex Mono",monospace);text-transform:uppercase;letter-spacing:.06em;color:var(--soft,#777)}
+.oarevh .okt{color:var(--grn,#2a9d5c)}.oarevh .not{color:var(--red,#d33)}
+.oaresume{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;border:1px solid var(--rule,#ccc);padding:.6rem .8rem}
+.prprice{display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap;margin:0 0 .7rem}.prprice span{color:var(--soft,#777)}
+#probuybtn[disabled]{opacity:.55;cursor:not-allowed}
+.oasec td{color:var(--soft,#666)}

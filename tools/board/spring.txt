@@ -58,7 +58,7 @@ MT|Dare|Spring Insight Week 2027|||29 Oct 25||
 MT|DRW|Discover DRW||22 Jan 27|15 Dec 25|www.drw.com/work-at-drw/listings/discover-drw-london-3678289|
 MT|IMC Trading|Launchpad Programme, Trading|||16 Jan 26||
 MT|Glencore|2027 Commodities Spring Week|||23 Jan 26||
-MT|Hudson River Trading|Explore HRT|||06 Feb 26||
+MT|Hudson River Trading|Explore HRT|11 Dec 26||06 Feb 26|www.hudsonrivertrading.com/hrt-job/explore-hrt/|
 HF|Marshall Wace|Women in Quant Investing Spring Insights Day|||16 Mar 26||Women
 MT|Maven Securities|Women in Trading Spring Week|09 Oct 26|30 Nov 26|12 Dec 25|job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8229982|Women
 MT|Virtu Financial|Women's Winternship|04 Oct 26|30 Nov 26|03 Oct 25|job-boards.greenhouse.io/virtu/jobs/8551689002|Women

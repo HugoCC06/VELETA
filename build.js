@@ -94,7 +94,7 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <nav class="mlinks"><a class="pill hide" href="/#about">About</a><a class="pill hide" href="/#contact">Contact</a></nav>
 </div></header>
 <main>${body}<div class="wrap narrow"><section class="nlbox" aria-label="Email sign-up"><h2>Never miss an opening date</h2><p>Get an email when UK spring weeks and internships open, plus The Vane, our short Sunday letter. Free, unsubscribe any time.</p><form class="nlf" novalidate><label class="vh" for="nlx">Email address</label><input id="nlx" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Sign up</button></form><p class="st" role="status" aria-live="polite"></p></section></div></main>
-<script>document.addEventListener('submit',function(e){var f=e.target.closest('.nlf');if(!f)return;e.preventDefault();var st=f.parentElement.querySelector('.st'),em=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}var b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':'alerts,vane | '+location.pathname});st.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse',{method:'POST',mode:'no-cors',body:b}).then(function(){f.reset();st.textContent="You're on the list. Look out for the first email."}).catch(function(){st.textContent='Something went wrong. Please try again in a minute.'})});</script>
+<script>document.addEventListener('submit',function(e){var f=e.target.closest('.nlf');if(!f)return;e.preventDefault();var st=f.parentElement.querySelector('.st'),em=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}var w=f.getAttribute('data-w')||'alerts,vane',ok=f.getAttribute('data-ok')||"You're on the list. Look out for the first email.";var b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':w+' | '+location.pathname});st.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse',{method:'POST',mode:'no-cors',body:b}).then(function(){f.reset();st.textContent=ok}).catch(function(){st.textContent='Something went wrong. Please try again in a minute.'})});</script>
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Every UK finance spring week and internship, checked weekly, and the tools to get through each stage. Education, never financial advice.</p></div>
 <div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
@@ -132,6 +132,14 @@ function statusHtml(x, ph) {
   if (ph.col === 'open') return `<span class="st open">Open now</span><b>${ph.d ? 'Closes ' + fmt(ph.d) : 'No closing date published, apply early'}</b>`;
   return `<span class="st closed">Closed</span><b>Next round expected around ${fmt(ph.next, { day: undefined })}</b>`;
 }
+function alertBox(x, ph) {
+  const firm = esc(x.f), kind = x.p === 'summer' ? 'summer internship' : 'spring week';
+  const h = ph.col === 'open' ? `Remind me before ${firm} closes` : `Alert me when ${firm} opens`;
+  const p = ph.col === 'open' ? `One email a few days before the ${kind} closes. Free, and you can unsubscribe any time.`
+    : `One email the day the ${firm} ${kind} opens${ph.col === 'soon' && ph.d ? ' (' + (ph.est ? 'expected around ' : '') + fmt(ph.d) + ')' : ''}, plus our short Sunday deadline letter. Free, unsubscribe any time.`;
+  const w = (ph.col === 'open' ? 'close:' : 'open:') + x.id;
+  return `<section class="nlbox nlalert" aria-label="Email alert for this programme"><h2>${h}</h2><p>${p}</p><form class="nlf" novalidate data-w="${w}" data-ok="Done. We will email you ${ph.col === 'open' ? 'before it closes' : 'the day it opens'}."><label class="vh" for="al-${x.id}">Email address</label><input id="al-${x.id}" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">${ph.col === 'open' ? 'Remind me' : 'Alert me'}</button></form><p class="st" role="status" aria-live="polite"></p></section>`;
+}
 function internshipPages() {
   const t = today(), rows = IN.map(x => ({ x, ph: phase(x, t) }));
   for (const { x, ph } of rows) {
@@ -146,6 +154,7 @@ function internshipPages() {
 <p class="dek">When the ${esc(x.f)} ${kind} opens and closes, who it is for, and where to apply.</p>
 <div class="status">${statusHtml(x, ph)}</div>
 <p class="answer"><b>Short answer:</b> ${esc(answerText(x, ph))}</p>
+${alertBox(x, ph)}
 <table class="facts">
 <tr><th>Firm</th><td>${esc(x.f)}</td></tr>
 <tr><th>Programme</th><td>${esc(x.n)}</td></tr>

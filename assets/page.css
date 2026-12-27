@@ -168,3 +168,5 @@ dl.qa{margin:0 0 1.6rem}dl.qa dt{font-weight:600;margin-top:.9rem}dl.qa dd{margi
 .prprice{display:flex;gap:.8rem;align-items:baseline;flex-wrap:wrap;margin:0 0 .7rem}.prprice span{color:var(--soft,#777)}
 #probuybtn[disabled]{opacity:.55;cursor:not-allowed}
 .oasec td{color:var(--soft,#666)}
+
+.nlbox.nlalert{margin:1.2rem 0;padding:16px 18px}.nlbox.nlalert h2{font-size:19px}

@@ -24,5 +24,5 @@
     try { var h = new URL(a.href).hostname; if (h.indexOf('veletafinance.com') < 0) window.vt('out', h.replace(/^www\./, '')); } catch (x) { }
   }, true);
   /* email sign-ups anywhere */
-  document.addEventListener('submit', function (e) { var f = e.target.closest && e.target.closest('.nlf, .sub'); if (f && f.id !== 'procode') window.vt(location.pathname.indexOf('/pro/') === 0 ? 'pro_notify' : 'signup'); }, true);
+  document.addEventListener('submit', function (e) { var f = e.target.closest && e.target.closest('.nlf, .sub'); if (f && f.id !== 'procode') window.vt(location.pathname.indexOf('/pro/') === 0 ? 'pro_notify' : 'signup', f.getAttribute('data-w') || ''); }, true);
 })();

@@ -18,6 +18,7 @@ for (const f of ['articles.js', 'internships.js', 'interview.js']) vm.runInConte
 const A = ctx.window.VELETA_ARTICLES.slice().sort((x, y) => y.date.localeCompare(x.date));
 const IN = ctx.window.VELETA_INTERNSHIPS;
 const CHECKED = ctx.window.VELETA_CHECKED;
+const YR = (() => { const y = IN.map(x => (x.n.match(/20\d\d/) || [])[0]).filter(Boolean).sort(); return y.length ? y[Math.floor(y.length / 2)] : String(new Date().getUTCFullYear() + 1); })();
 const IQ = ctx.window.VELETA_IQ || [], IQC = ctx.window.VELETA_IQ_CATS || [];
 
 const CATS = { investing: 'Investing', stocks: 'Stocks', research: 'Research', etfs: 'ETFs', dividends: 'Dividends', vc: 'Venture capital', startups: 'Startups', 'personal-finance': 'Personal finance', careers: 'Careers' };
@@ -97,7 +98,7 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <script>document.addEventListener('submit',function(e){var f=e.target.closest('.nlf');if(!f)return;e.preventDefault();var st=f.parentElement.querySelector('.st'),em=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}var w=f.getAttribute('data-w')||'alerts,vane',ok=f.getAttribute('data-ok')||"You're on the list. Look out for the first email.";var b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':w+' | '+location.pathname});st.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse',{method:'POST',mode:'no-cors',body:b}).then(function(){f.reset();st.textContent=ok}).catch(function(){st.textContent='Something went wrong. Please try again in a minute.'})});</script>
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Every UK finance spring week and internship, checked weekly, and the tools to get through each stage. Education, never financial advice.</p></div>
-<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks</a><a href="/summer-internships/">Summer internships</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks ${YR}</a><a href="/summer-internships/">Summer internships ${YR}</a><a href="/internships/diversity/">Diversity programmes</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
 <div><h4>Markets</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
@@ -173,6 +174,7 @@ ${shareHtml(`/internships/${x.id}/`, `${x.f} ${kind}: ${ph.col === 'soon' ? (ph.
 <p class="muted small">Dates change every year and rolling programmes can fill early. Always confirm on ${esc(pos(x.f))} own careers site.</p>
 ${proBox(x.f)}
 <div class="prose">${PREP[x.p]}</div>
+<p class="small">See all <a href="/${x.p === 'summer' ? 'summer-internships' : 'spring-weeks'}/">${x.p === 'summer' ? 'UK finance summer internships' : 'UK spring weeks'} ${YR}</a> or just <a href="/${x.p === 'summer' ? 'summer-internships' : 'spring-weeks'}/${({ IB: 'investment-banking', MT: 'trading', AM: 'asset-management', HF: 'hedge-funds', PC: 'private-equity' })[x.s]}/">${SEC[x.s].toLowerCase()} ${x.p === 'summer' ? 'internships' : 'spring weeks'}</a>.</p>
 ${others.length ? `<h2 class="sub">Other programmes at ${esc(x.f)}</h2><ul class="plist">${others.map(r => li(r)).join('')}</ul>` : ''}
 ${soon.length ? `<h2 class="sub">Other ${x.p === 'summer' ? 'summer internships' : 'spring weeks'} opening soon</h2><ul class="plist">${soon.map(r => li(r)).join('')}</ul>` : ''}
 </div>`;
@@ -273,23 +275,99 @@ function landingPages(rows) {
       ]
     }
   };
+  const out = [];
+  const upd = fmt(pd(CHECKED));
+  const nm = k => k === 'spring' ? 'spring weeks' : 'summer internships';
+  const closingTable = (r, max) => {
+    const l = r.filter(z => z.ph.col === 'open' && z.ph.d).sort(byOpen).slice(0, max);
+    return l.length ? `<h2 class="sub">Closing soonest</h2><table class="facts dl"><tr><th>Programme</th><th>Closes</th></tr>${l.map(({ x, ph }) => `<tr><td><a href="/internships/${x.id}/"><b>${esc(x.f)}</b> ${esc(x.n)}</a></td><td>${fmt(ph.d, { year: undefined })}</td></tr>`).join('')}</table>` : '';
+  };
+  const itemLd = (r, url) => ({ '@context': 'https://schema.org', '@type': 'ItemList', name: url, itemListElement: r.slice(0, 50).map((z, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + `/internships/${z.x.id}/`, name: `${z.x.f} ${z.x.n}` })) });
+  const countLine = (r, k) => { const o = r.filter(z => z.ph.col === 'open').length, s = r.filter(z => z.ph.col === 'soon').length; return `${r.length} ${nm(k)} tracked: ${o} open now, ${s} opening soon. Last checked ${upd}.`; };
+  const firmsOf = (r, col, n) => [...new Set(r.filter(z => z.ph.col === col).sort(col === 'open' ? byOpen : bySoon).map(z => z.x.f))].slice(0, n);
+  const SSLUG = { IB: 'investment-banking', MT: 'trading', AM: 'asset-management', HF: 'hedge-funds', PC: 'private-equity' };
+  const SNAME = { IB: 'investment banking', MT: 'trading and markets', AM: 'asset management', HF: 'hedge fund', PC: 'private equity and private capital' };
+  const SABOUT = {
+    IB: 'Investment banking programmes cover advisory (M&A and capital raising) and often markets too. They are the most applied-for programmes in UK finance, and the big banks fill places on a rolling basis, so early applications matter most here.',
+    MT: 'Trading and markets programmes sit on the sales and trading floor, at banks and at proprietary trading firms. Expect numerical and mental maths tests, and at trading firms, probability and market-making games instead of competency questions.',
+    AM: 'Asset management programmes cover portfolio management, research and distribution. Asset managers tend to recruit later and in smaller numbers than banks, and many value a real interest in markets, such as a stock pitch you can talk through.',
+    HF: 'Hedge fund programmes are few and very small, often a handful of places each. Several of the largest funds recruit far earlier than banks, and quantitative funds lean on coding and statistics as much as finance.',
+    PC: 'Private equity and private capital programmes cover buyouts, growth investing, private credit and infrastructure. Formal programmes are rare, so the ones that exist are competitive, and modelling skills come up early in interviews.'
+  };
+  const GUIDE = {
+    spring: `<h2 class="sub">How spring weeks work</h2><div class="prose"><p>A spring week is a paid or unpaid insight programme of one to five days, usually held around Easter. You rotate through teams, attend talks, and are often assessed on a group task or a short interview at the end.</p><p>They matter because many firms use them as the first step into their summer internship: strong attendees can be fast-tracked or offered a place for the following summer. For a first-year student, a spring week is often the easiest route into a top internship.</p><p>Most applications ask for a CV and a short form, then an online test. The tests are where most applicants drop out, so practise before you apply. Our <a href="/practice/starter/">free practice test</a> covers the numerical, logical and situational judgement questions firms use, and the <a href="/cv-checker/">CV checker</a> flags common problems in under a minute.</p></div>`,
+    summer: `<h2 class="sub">How summer internships work</h2><div class="prose"><p>A summer internship in finance usually runs for eight to ten weeks between June and September, and most are for penultimate-year students. For many firms it is the main way they hire graduates: interns who do well are offered a full-time job before their final year starts.</p><p>The process normally runs from an online application to a test or video interview, then one or two rounds of interviews or an assessment centre. Banks and trading firms open first, often in the summer before, and many review applications as they arrive, so applying early matters more than applying perfectly.</p><p>The online test is where most applications end. Try our <a href="/practice/starter/">free practice test</a>, read the <a href="/interview-questions/">interview questions</a> for your firm, and run your CV through the <a href="/cv-checker/">CV checker</a> before you apply.</p></div>`
+  };
   for (const kind of ['spring', 'summer']) {
-    const c = L[kind], r = rows.filter(z => z.x.p === kind);
+    const c = L[kind], r = rows.filter(z => z.x.p === kind), K = kind === 'spring' ? 'Spring weeks' : 'Summer internships', base = kind === 'spring' ? 'spring-weeks' : 'summer-internships';
+    const secs = Object.keys(SSLUG).filter(s => r.filter(z => z.x.s === s).length >= 5);
+    const openF = firmsOf(r, 'open', 6), soonF = firmsOf(r, 'soon', 6);
+    const faq = c.faq.concat([
+      [`Which ${nm(kind)} are open now?`, `${r.filter(z => z.ph.col === 'open').length} UK finance ${nm(kind)} are open as of ${upd}${openF.length ? ', including ' + openF.join(', ') : ''}. The full list with closing dates is on this page and updates every week.`],
+      [`Which ${nm(kind)} open next?`, soonF.length ? `The next to open include ${soonF.join(', ')}. Each programme page shows the expected date and lets you get an email when it opens.` : 'Most programmes for this cycle have already opened. Check the closed list for next year’s expected dates.']
+    ].concat(kind === 'spring' ? [['Are spring weeks only for first years?', 'Mostly. UK spring weeks are aimed at first-year students on three-year degrees and second-years on four-year degrees. A few accept other years or are run for specific groups, which is shown on each programme page.'], ['What is a spring week?', 'A short insight programme at a bank or investment firm, usually one to five days around Easter, for first-year university students. Many lead to a fast-track or offer for the next summer’s internship.']] : [['Are there finance internships for first years?', 'Yes, but most UK summer internships are for penultimate-year students. First-years usually start with spring weeks, which are designed for them and often lead to summer offers. See our spring weeks page for every one we track.']]));
     const body = `<div class="wrap narrow">
-<nav class="crumbs"><a href="/#careers">Careers</a> / ${kind === 'spring' ? 'Spring weeks' : 'Summer internships'}</nav>
+<nav class="crumbs"><a href="/#careers">Careers</a> / ${K}</nav>
 <h1>${c.h1}</h1>
 <p class="dek">${c.dek}</p>
-<div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/this-week/">Opening this week</a><a class="btn ghost" href="/${kind === 'spring' ? 'summer-internships' : 'spring-weeks'}/">${kind === 'spring' ? 'Summer internships' : 'Spring weeks'}</a></div>
+<p class="answer"><b>${countLine(r, kind)}</b></p>
+<div class="cta"><a class="btn" href="/#internships">Open the live board</a><a class="btn ghost" href="/this-week/">Opening this week</a><a class="btn ghost" href="/${kind === 'spring' ? 'summer-internships' : 'spring-weeks'}/">${kind === 'spring' ? 'Summer internships ' + yr : 'Spring weeks ' + yr}</a></div>
+<p class="small"><b>By sector:</b> ${secs.map(s => `<a href="/${base}/${SSLUG[s]}/">${SEC[s]} ${nm(kind)}</a>`).join(' · ')} · <a href="/internships/diversity/">Diversity programmes</a></p>
 ${shareHtml(c.url, c.h1)}
+${closingTable(r, 12)}
 ${groupList(r, 'open', 'Open now', byOpen)}
 ${groupList(r, 'soon', 'Opening soon', bySoon)}
+${GUIDE[kind]}
 ${groupList(r, 'closed', 'Closed for this cycle', byNext)}
-${faqHtml(c.faq)}
+${faqHtml(faq)}
 <p class="muted small disc">Dates are checked every week, and those marked ~ are estimates based on last year. Always confirm on the firm’s own careers site.</p>
 </div>`;
-    write(c.url.slice(1) + 'index.html', page({ title: c.title, desc: c.desc, url: c.url, body, ld: [faqLd(c.faq), crumbLd([['Careers', '/#careers'], [kind === 'spring' ? 'Spring weeks' : 'Summer internships', c.url]])] }));
+    const n = r.length;
+    write(c.url.slice(1) + 'index.html', page({ title: `${K} ${yr}: all ${n} UK finance deadlines, updated weekly | Veleta Finance`, desc: `${countLine(r, kind)} Every UK ${nm(kind)} at banks, asset managers, hedge funds and trading firms, with opening dates, deadlines and free email alerts.`, url: c.url, body, ld: [faqLd(faq), itemLd(r, c.h1), crumbLd([['Careers', '/#careers'], [K, c.url]])] }));
+    out.push(c.url);
+    /* sector pages */
+    for (const s of secs) {
+      const rs = r.filter(z => z.x.s === s), url = `/${base}/${SSLUG[s]}/`, title = `${({ IB: 'Investment banking', MT: 'Trading', AM: 'Asset management', HF: 'Hedge fund', PC: 'Private equity' })[s]} ${nm(kind)} ${yr} (UK)`;
+      const o2 = firmsOf(rs, 'open', 5), s2 = firmsOf(rs, 'soon', 5);
+      const sfaq = [
+        [`Which ${SNAME[s]} ${nm(kind)} are open now?`, o2.length ? `As of ${upd}: ${o2.join(', ')}${rs.filter(z => z.ph.col === 'open').length > o2.length ? ' and more' : ''}. Closing dates are listed on this page.` : `None are open as of ${upd}. The programmes opening next are listed on this page.`],
+        [`When do ${SNAME[s]} ${nm(kind)} open?`, s2.length ? `The next to open are ${s2.join(', ')}. Each programme page shows the expected date and offers a free email alert.` : `Most ${SNAME[s]} ${nm(kind)} for this cycle have already opened. The closed list shows when each is expected to reopen.`],
+        [`How many ${SNAME[s]} ${nm(kind)} are there in the UK?`, `Veleta Finance tracks ${rs.length} ${SNAME[s]} ${nm(kind)} at UK firms, checked every week.`]
+      ];
+      const sb = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / <a href="${c.url}">${K}</a> / ${SEC[s]}</nav>
+<p class="kicker">${K} ${yr} · ${SEC[s]}</p>
+<h1>${title}</h1>
+<p class="dek">${SABOUT[s]}</p>
+<p class="answer"><b>${countLine(rs, kind).replace(nm(kind), SNAME[s] + ' ' + nm(kind))}</b></p>
+<div class="cta"><a class="btn" href="${c.url}">All ${nm(kind)} ${yr}</a><a class="btn ghost" href="/practice/starter/">Free practice test</a></div>
+${closingTable(rs, 10)}
+${groupList(rs, 'open', 'Open now', byOpen)}
+${groupList(rs, 'soon', 'Opening soon', bySoon)}
+${groupList(rs, 'closed', 'Closed for this cycle', byNext)}
+${faqHtml(sfaq)}
+<p class="small"><b>Other sectors:</b> ${secs.filter(t => t !== s).map(t => `<a href="/${base}/${SSLUG[t]}/">${SEC[t]}</a>`).join(' · ')}</p>
+<p class="muted small disc">Dates are checked every week, and those marked ~ are estimates based on last year. Always confirm on the firm’s own careers site.</p>
+</div>`;
+      write(url.slice(1) + 'index.html', page({ title: `${title}: dates and deadlines | Veleta Finance`, desc: `${countLine(rs, kind).replace(nm(kind), SNAME[s] + ' ' + nm(kind))} Opening dates, deadlines and free email alerts.`, url, body: sb, ld: [faqLd(sfaq), itemLd(rs, title), crumbLd([['Careers', '/#careers'], [K, c.url], [SEC[s], url]])] }));
+      out.push(url);
+    }
   }
-  return ['/spring-weeks/', '/summer-internships/'];
+  /* diversity programmes */
+  {
+    const rd = rows.filter(z => z.x.d), url = '/internships/diversity/', title = `Diversity spring weeks and internships ${yr} (UK finance)`;
+    const dfaq = [['What are diversity spring weeks?', 'Insight programmes and internships run for groups under-represented in finance, such as women, Black students and students from lower-income backgrounds. Many lead to fast-track interviews in the same way as general programmes.'], ['Can I apply to both a diversity programme and the general one?', 'Usually yes, but check each firm’s rules: some ask you to choose one route per cycle.']];
+    write(url.slice(1) + 'index.html', page({ title: `${title} | Veleta Finance`, desc: `${rd.length} UK finance spring weeks and internships for women, Black, ethnic minority, LGBTQ+ and social mobility applicants, with dates and deadlines. Last checked ${upd}.`, url, ld: [faqLd(dfaq), itemLd(rd, title), crumbLd([['Careers', '/#careers'], ['Internships', '/internships/'], ['Diversity programmes', url]])], body: `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / <a href="/internships/">Internships</a> / Diversity programmes</nav>
+<h1>${title}</h1>
+<p class="dek">Programmes run for women, Black and ethnic minority, LGBTQ+ and social mobility applicants at UK banks and investment firms. ${rd.length} tracked, last checked ${upd}.</p>
+${rd.length ? `<ul class="plist">${rd.sort(byOpen).map(z => `<li><a href="/internships/${z.x.id}/"><span class="pw ${z.ph.col}">${z.ph.col}</span><span><b>${esc(z.x.f)}</b> ${esc(z.x.n)} <span class="muted">· ${esc(z.x.d)}</span></span></a></li>`).join('')}</ul>` : ''}
+${faqHtml(dfaq)}
+<div class="cta"><a class="btn" href="/spring-weeks/">All spring weeks ${yr}</a><a class="btn ghost" href="/summer-internships/">All summer internships ${yr}</a></div>
+</div>` }));
+    out.push(url);
+  }
+  return out;
 }
 
 /* ---------- one page per firm ---------- */

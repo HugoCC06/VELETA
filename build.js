@@ -189,7 +189,7 @@ ${soon.length ? `<h2 class="sub">Other ${x.p === 'summer' ? 'summer internships'
     write(`internships/${x.id}/index.html`, page({
       ld: [crumbLd([['Careers', '/#careers'], [x.p === 'summer' ? 'Summer internships' : 'Spring weeks', x.p === 'summer' ? '/summer-internships/' : '/spring-weeks/'], [x.f, `/firms/${firmSlug(x.f)}/`], [name, `/internships/${x.id}/`]]), faqLd(qa)],
       img: `assets/og/p/${x.id}.jpg`,
-      title: `${name}: opening date and deadline | Veleta Finance`,
+      title: `${name} Opening Date and Deadline`,
       desc: `When the ${x.f} ${kind} ${ph.col === 'soon' ? 'opens' : 'opened'}, the closing date, who can apply and where to apply. Updated weekly.`,
       url: `/internships/${x.id}/`, body
     }));
@@ -209,7 +209,7 @@ ${group('soon', 'Opening soon', (a, b) => a.ph.d - b.ph.d)}
 ${group('closed', 'Closed for this cycle', (a, b) => a.ph.next - b.ph.next)}
 </div>`;
   write('internships/index.html', page({
-    title: 'UK finance internships and spring weeks: opening dates and deadlines | Veleta Finance',
+    title: `All ${IN.length} UK Finance Internships and Spring Weeks With Opening Dates and Deadlines`,
     desc: `Opening dates and deadlines for ${IN.length} UK finance summer internships and spring weeks, from Goldman Sachs to Lazard. Updated every week.`,
     url: '/internships/', body
   }));
@@ -251,7 +251,7 @@ function landingPages(rows) {
   const yr = (() => { const y = rows.map(r => (r.x.n.match(/20\d\d/) || [])[0]).filter(Boolean).sort(); return y.length ? y[Math.floor(y.length / 2)] : String(new Date().getUTCFullYear() + 1); })();
   const L = {
     spring: {
-      url: '/spring-weeks/', h1: `Spring weeks ${yr}: UK finance opening dates and deadlines`,
+      url: '/spring-weeks/', h1: `Spring weeks ${yr} in UK finance, with every opening date and deadline`,
       title: `Spring weeks ${yr}: UK finance opening dates and deadlines | Veleta Finance`,
       desc: `Every UK finance spring week we track, from investment banks to hedge funds: which are open now, which open next and when. Updated every week.`,
       dek: 'Spring weeks are short insight programmes, mostly for first-year students. Here is every one we track at UK banks, boutiques, asset managers, hedge funds and trading firms, sorted by what is open now and what opens next.',
@@ -263,7 +263,7 @@ function landingPages(rows) {
       ]
     },
     summer: {
-      url: '/summer-internships/', h1: `Summer internships ${yr}: UK finance opening dates and deadlines`,
+      url: '/summer-internships/', h1: `Summer internships ${yr} in UK finance, with every opening date and deadline`,
       title: `Summer internships ${yr}: UK finance opening dates and deadlines | Veleta Finance`,
       desc: `Opening dates and deadlines for UK finance summer internships at banks, boutiques, asset managers, hedge funds and trading firms. Updated every week.`,
       dek: 'Summer internships are the main route into a graduate job in finance. Here is every UK programme we track, sorted by what is open now, what opens next and what has closed for this cycle.',
@@ -323,11 +323,11 @@ ${faqHtml(faq)}
 <p class="muted small disc">Dates are checked every week, and those marked ~ are estimates based on last year. Always confirm on the firm’s own careers site.</p>
 </div>`;
     const n = r.length;
-    write(c.url.slice(1) + 'index.html', page({ title: `${K} ${yr}: all ${n} UK finance deadlines, updated weekly | Veleta Finance`, desc: `${countLine(r, kind)} Every UK ${nm(kind)} at banks, asset managers, hedge funds and trading firms, with opening dates, deadlines and free email alerts.`, url: c.url, body, ld: [faqLd(faq), itemLd(r, c.h1), crumbLd([['Careers', '/#careers'], [K, c.url]])] }));
+    write(c.url.slice(1) + 'index.html', page({ title: `All ${n} UK Finance ${kind === 'spring' ? 'Spring Weeks' : 'Summer Internships'} ${yr} With Opening Dates and Deadlines`, desc: `${countLine(r, kind)} Every UK ${nm(kind)} at banks, asset managers, hedge funds and trading firms, with opening dates, deadlines and free email alerts.`, url: c.url, body, ld: [faqLd(faq), itemLd(r, c.h1), crumbLd([['Careers', '/#careers'], [K, c.url]])] }));
     out.push(c.url);
     /* sector pages */
     for (const s of secs) {
-      const rs = r.filter(z => z.x.s === s), url = `/${base}/${SSLUG[s]}/`, title = `${({ IB: 'Investment banking', MT: 'Trading', AM: 'Asset management', HF: 'Hedge fund', PC: 'Private equity' })[s]} ${nm(kind)} ${yr} (UK)`;
+      const rs = r.filter(z => z.x.s === s), url = `/${base}/${SSLUG[s]}/`, title = `${({ IB: 'Investment banking', MT: 'Trading', AM: 'Asset management', HF: 'Hedge fund', PC: 'Private equity' })[s]} ${nm(kind)} ${yr} in the UK`;
       const o2 = firmsOf(rs, 'open', 5), s2 = firmsOf(rs, 'soon', 5);
       const sfaq = [
         [`Which ${SNAME[s]} ${nm(kind)} are open now?`, o2.length ? `As of ${upd}: ${o2.join(', ')}${rs.filter(z => z.ph.col === 'open').length > o2.length ? ' and more' : ''}. Closing dates are listed on this page.` : `None are open as of ${upd}. The programmes opening next are listed on this page.`],
@@ -349,15 +349,15 @@ ${faqHtml(sfaq)}
 <p class="small"><b>Other sectors:</b> ${secs.filter(t => t !== s).map(t => `<a href="/${base}/${SSLUG[t]}/">${SEC[t]}</a>`).join(' · ')}</p>
 <p class="muted small disc">Dates are checked every week, and those marked ~ are estimates based on last year. Always confirm on the firm’s own careers site.</p>
 </div>`;
-      write(url.slice(1) + 'index.html', page({ title: `${title}: dates and deadlines | Veleta Finance`, desc: `${countLine(rs, kind).replace(nm(kind), SNAME[s] + ' ' + nm(kind))} Opening dates, deadlines and free email alerts.`, url, body: sb, ld: [faqLd(sfaq), itemLd(rs, title), crumbLd([['Careers', '/#careers'], [K, c.url], [SEC[s], url]])] }));
+      write(url.slice(1) + 'index.html', page({ title: `UK ${title.replace(' in the UK', '')} Opening Dates and Deadlines`.replace(/\b(spring weeks|summer internships|banking|management|fund|equity)\b/g, w => w.replace(/\b\w/g, c => c.toUpperCase())), desc: `${countLine(rs, kind).replace(nm(kind), SNAME[s] + ' ' + nm(kind))} Opening dates, deadlines and free email alerts.`, url, body: sb, ld: [faqLd(sfaq), itemLd(rs, title), crumbLd([['Careers', '/#careers'], [K, c.url], [SEC[s], url]])] }));
       out.push(url);
     }
   }
   /* diversity programmes */
   {
-    const rd = rows.filter(z => z.x.d), url = '/internships/diversity/', title = `Diversity spring weeks and internships ${yr} (UK finance)`;
+    const rd = rows.filter(z => z.x.d), url = '/internships/diversity/', title = `Diversity spring weeks and internships ${yr} in UK finance`;
     const dfaq = [['What are diversity spring weeks?', 'Insight programmes and internships run for groups under-represented in finance, such as women, Black students and students from lower-income backgrounds. Many lead to fast-track interviews in the same way as general programmes.'], ['Can I apply to both a diversity programme and the general one?', 'Usually yes, but check each firm’s rules: some ask you to choose one route per cycle.']];
-    write(url.slice(1) + 'index.html', page({ title: `${title} | Veleta Finance`, desc: `${rd.length} UK finance spring weeks and internships for women, Black, ethnic minority, LGBTQ+ and social mobility applicants, with dates and deadlines. Last checked ${upd}.`, url, ld: [faqLd(dfaq), itemLd(rd, title), crumbLd([['Careers', '/#careers'], ['Internships', '/internships/'], ['Diversity programmes', url]])], body: `<div class="wrap narrow">
+    write(url.slice(1) + 'index.html', page({ title: `Diversity Spring Weeks and Internships ${yr} in UK Finance`, desc: `${rd.length} UK finance spring weeks and internships for women, Black, ethnic minority, LGBTQ+ and social mobility applicants, with dates and deadlines. Last checked ${upd}.`, url, ld: [faqLd(dfaq), itemLd(rd, title), crumbLd([['Careers', '/#careers'], ['Internships', '/internships/'], ['Diversity programmes', url]])], body: `<div class="wrap narrow">
 <nav class="crumbs"><a href="/#careers">Careers</a> / <a href="/internships/">Internships</a> / Diversity programmes</nav>
 <h1>${title}</h1>
 <p class="dek">Programmes run for women, Black and ethnic minority, LGBTQ+ and social mobility applicants at UK banks and investment firms. ${rd.length} tracked, last checked ${upd}.</p>

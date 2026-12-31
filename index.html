@@ -905,7 +905,7 @@ function mark(){const rows=[...document.querySelectorAll('#tbody .tr')];rows.for
 function trow(x,ph,i){
   let d,sub,st,cls;
   if(ph.col==='soon'){const n=days(ph.d);d=(ph.est?'~':'')+MON(ph.d);sub=n<=1?(n===1?'TOMORROW':'TODAY'):'IN '+n+'D';st='◆ SOON';cls='sn'}
-  else if(ph.col==='open'){cls='up';st='▲ OPEN';if(ph.d){const n=days(ph.d);d=MON(ph.d);sub=n===0?'LAST DAY':'CLOSES IN '+n+'D'}else{d=MON(pd(x.o));sub='OPENED · ROLLING'}}
+  else if(ph.col==='open'){cls='up';st='▲ OPEN';d=(x.e?'~':'')+MON(pd(x.o));{const n=-days(pd(x.o));sub=n<=0?'OPENED TODAY':n===1?'OPENED YESTERDAY':'OPENED '+n+'D AGO'}}
   else{cls='dn';st='▼ CLOSED';d=ph.next.toLocaleDateString('en-GB',{month:'short',year:'2-digit'}).toUpperCase();sub='NEXT ROUND'}
   const s=my[x.id]||'',op=bf.open===x.id,link=x.u||`https://www.google.com/search?q=${encodeURIComponent(x.f+' '+x.n+' UK')}`;
   const line=ph.col==='soon'?(ph.est?`Likely opens ${sd(ph.d,1)}, estimated from last year’s date.`:`Opens ${sd(ph.d,1)}.`):ph.col==='open'?(ph.d?`Open now. Closes ${sd(ph.d,1)}.`:`Opened ${sd(pd(x.o),1)}. No deadline published, and places can fill early.`):`${ph.d?'Closed '+sd(ph.d,1):'Likely closed for this cycle'}. Next round expected around ${ph.next.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}.`;
@@ -919,7 +919,7 @@ function trow(x,ph,i){
 function drawBoard(){
   const q=bf.q.trim().toLowerCase();
   const rows=boardData().filter(({x,ph})=>(bf.kind==='all'||(bf.kind==='mine'?my[x.id]:x.p===bf.kind))&&(!bf.sec||x.s===bf.sec)&&(bf.st==='all'||ph.col===bf.st)&&(!q||(x.f+' '+x.n).toLowerCase().includes(q)));
-  const G=[['open','▲ OPEN NOW','up',(a,b)=>(a.ph.d?a.ph.d:Infinity)-(b.ph.d?b.ph.d:Infinity)||pd(b.x.o)-pd(a.x.o)],['soon','◆ OPENING SOON','sn',(a,b)=>a.ph.d-b.ph.d],['closed','▼ CLOSED · BACK NEXT CYCLE','dn',(a,b)=>a.ph.next-b.ph.next]];
+  const G=[['open','▲ OPEN NOW','up',(a,b)=>pd(b.x.o)-pd(a.x.o)],['soon','◆ OPENING SOON','sn',(a,b)=>a.ph.d-b.ph.d],['closed','▼ CLOSED · BACK NEXT CYCLE','dn',(a,b)=>a.ph.next-b.ph.next]];
   let i=0,html='';
   for(const[k,name,c,sort] of G){const l=rows.filter(r=>r.ph.col===k).sort(sort);if(!l.length)continue;html+=`<div class="tg ${c}">${name} <b>${l.length}</b></div>`+l.map(r=>trow(r.x,r.ph,i++)).join('')}
   $('#tbody').innerHTML=html||`<div class="tnone">NO MATCHES. TRY ANOTHER FIRM OR FILTER.</div>`;

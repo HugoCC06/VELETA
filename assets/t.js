@@ -3,7 +3,7 @@
 (function () {
   if (window.vt) return;
   var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSeqjyOYNW1rAGX9vC6Fw65DfPFH79vuxNVxRkkHYLAAxSczQA/formResponse', KEY = 'entry.1252254379';
-  var off = navigator.webdriver || /^(localhost|127\.|\[::1\])/.test(location.hostname) || location.hostname.indexOf('veletafinance.com') < 0;
+  var off = navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview|fetch|python|curl/i.test(navigator.userAgent || '') || /^(localhost|127\.|\[::1\])/.test(location.hostname) || location.hostname.indexOf('veletafinance.com') < 0;
   var sid; try { sid = sessionStorage.getItem('vt_s'); if (!sid) { sid = Math.random().toString(36).slice(2, 10); sessionStorage.setItem('vt_s', sid); } } catch (e) { sid = Math.random().toString(36).slice(2, 10); }
   var dev = matchMedia('(max-width: 760px)').matches ? 'mobile' : 'desktop', sent = 0, last = '';
   var ref = ''; try { var r = document.referrer && new URL(document.referrer).hostname; if (r && r.indexOf('veletafinance.com') < 0) ref = r.replace(/^www\./, ''); } catch (e) { }

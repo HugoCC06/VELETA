@@ -9,7 +9,7 @@ IB|Deutsche Bank|Spring Into Banking Programme 2027|02 Nov 26|29 Nov 26|04 Nov 2
 IB|J.P. Morgan|2027 Spring Into JPMorganChase|02 Oct 26|01 Nov 26|31 Aug 25||
 IB|UBS|2027 Tomorrow's Talent & Spring Insight Program|01 Oct 26|31 Oct 26|30 Sep 25||
 IB|Perella Weinberg|2027 Advisory Prep Programme|||17 Nov 25||BAME/LGBT/Women
-IB|PJT Partners|2027 Spring Insight Programme|||23 Jan 26||
+IB|PJT Partners|2027 Spring Insight Programme|31 Dec 26||23 Jan 26||
 IB|Ardea Partners|Women's Insight Day 2027|||08 Mar 26||Women
 IB|Moelis & Company|2027 Investment Banking Spring Insight|30 Nov 26|04 Dec 26||moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/508-2027-Investment-Banking-Spring-Insight-London/en-GB|
 IB|Lazard|2027 Spring Insight Programme|19 Oct 26|20 Nov 26|03 Nov 25|icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6743|
@@ -34,6 +34,7 @@ IB|Wells Fargo|Spring Week 2027|04 Sep 26|08 Nov 26|22 Oct 25|talent.wellsfargoj
 IB|Jefferies|2027 Spring Week Programme|31 Aug 26|30 Nov 26|03 Nov 25||
 HF|Capula Investment Management|Discover Capula, London|09 Dec 26|29 Jan 27|11 Feb 26|apply.workable.com/capula-investment-management-ltd/j/67C15133C9/|
 HF|Citadel|Fixed Income and Macro Central Bank Challenge|23 Nov 26|29 Jan 27|27 Jan 26|www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/|
+MT|Citadel Securities|Citadel Securities Spark|16 Dec 26|19 Feb 27||www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/apply-london/|
 MT|Citadel Securities|Discover Citadel Securities|05 Oct 26|29 Jan 27|31 Oct 25|www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/|
 PC|Blackstone|2027 Future Leaders Program|||21 Sep 25||
 AM|GIC|GIC INSPIRES Women Mentorship Programme|||01 Dec 25||Women

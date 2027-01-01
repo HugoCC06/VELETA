@@ -81,11 +81,11 @@ HF|Man Group|2027 Summer Internship|28 Sep 26|12 Oct 26||
 HF|ExodusPoint|Fixed Income Internship, Summer 2027|||23 Oct 25|
 HF|Rokos Capital Management|RCM Internship Programme 2027|||01 Nov 25|
 PC|Hayfin Capital Management|Summer Intern 2027|||14 Nov 25|
-PC|Burford Capital|Summer Analyst Internship 2027|||03 Dec 25|
+PC|Burford Capital|Summer Analyst Internship 2027|16 Dec 26||03 Dec 25|
 HF|Caxton Associates|2027 Summer Internship Programme|||16 Dec 25|
 PC|BGF|2027 Summer Internship Programme|23 Dec 26||19 Dec 25|
 PC|Sona Asset Management|Summer Intern Programme 2027|||19 Dec 25|
-HF|LMR Partners|Investments Summer Internship 2027|||30 Dec 25|
+HF|LMR Partners|Investments Summer Internship 2027|23 Dec 26||30 Dec 25|
 AM|Neuberger Berman|Summer Intern 2027|||16 Jan 26|
 AM|Pictet Asset Management|Equities Business Management Summer Internship|||11 Feb 26|
 HF|Point72|2028 Academy Investment Summer Internship|||02 Mar 26|

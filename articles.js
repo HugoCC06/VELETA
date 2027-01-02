@@ -4531,7 +4531,7 @@ body:`<p>Lenders usually require a deposit of at least 5 to 10% of the property 
 {id:'finance-cv',cat:'careers',date:'2026-07-30',
 title:'Writing a finance CV that gets past the first screen',
 dek:'Recruiters at banks and funds spend seconds on each CV. A clear, one-page format with evidence, not adjectives, is what gets you to interview.',
-body:`<p>Finance recruiting attracts enormous numbers of applicants. Screeners often scan a CV in well under a minute before deciding whether to read on. The finance CV has a fairly standard format, and following it makes your strengths easier to find.</p>
+body:`<p class="note"><strong>Want a head start?</strong> Download our <a href="/cv-template/">free finance CV template</a>, already in this format with example bullets.</p><p>Finance recruiting attracts enormous numbers of applicants. Screeners often scan a CV in well under a minute before deciding whether to read on. The finance CV has a fairly standard format, and following it makes your strengths easier to find.</p>
 <h2>The format</h2>
 <ul><li><strong>One page</strong> for students and graduates. No exceptions.</li><li><strong>Clean layout:</strong> a simple font, consistent dates aligned to the right, no photos, graphics or colour.</li><li><strong>Reverse chronological order</strong> within each section.</li><li><strong>A PDF file</strong> named sensibly, such as Firstname-Lastname-CV.pdf.</li></ul>
 <h2>The sections</h2>

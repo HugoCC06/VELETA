@@ -98,7 +98,7 @@ ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.string
 <script>document.addEventListener('submit',function(e){var f=e.target.closest('.nlf');if(!f)return;e.preventDefault();var st=f.parentElement.querySelector('.st'),em=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(em)){st.textContent='Please enter a valid email address.';return}var w=f.getAttribute('data-w')||'alerts,vane',ok=f.getAttribute('data-ok')||"You're on the list. Look out for the first email.";var b=new URLSearchParams({'entry.1299758212':em,'entry.1040740538':w+' | '+location.pathname});st.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSfFihjIVIQbMgp56ZvN_vxvg6BE-Hj_ReKJMCPJtz5Xh5VHug/formResponse',{method:'POST',mode:'no-cors',body:b}).then(function(){f.reset();st.textContent=ok}).catch(function(){st.textContent='Something went wrong. Please try again in a minute.'})});</script>
 <footer class="foot"><div class="wrap"><div class="fgrid">
 <div><b class="flogo">Veleta Finance</b><p>Every UK finance spring week and internship, checked weekly, and the tools to get through each stage. Education, never financial advice.</p></div>
-<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/spring-weeks/">Spring weeks ${YR}</a><a href="/summer-internships/">Summer internships ${YR}</a><a href="/internships/diversity/">Diversity programmes</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
+<div><h4>Careers</h4><a href="/this-week/">Opening this week</a><a href="/cv-template/">CV template</a><a href="/spring-weeks/">Spring weeks ${YR}</a><a href="/summer-internships/">Summer internships ${YR}</a><a href="/internships/diversity/">Diversity programmes</a><a href="/internships/">All internships</a><a href="/#internships">Internship board</a><a href="/#outreach">Outreach tracker</a><a href="/insights/when-finance-internships-open/">When internships open</a><a href="/interview-questions/">Interview questions</a><a href="/practice/">Test practice</a><a href="/pro/">Veleta Pro</a><a href="/cv-checker/">CV checker</a><a href="/compare/">Compare firms</a><a href="/embed/">Free widget</a><a href="/topics/careers/">Career articles</a><a href="/about/methodology/">How we check dates</a></div>
 <div><h4>Markets</h4><a href="/topics/investing/">Investing</a><a href="/topics/stocks/">Stocks</a><a href="/topics/etfs/">ETFs</a><a href="/topics/dividends/">Dividends</a><a href="/#tools">Calculators</a></div>
 <div><h4>Veleta</h4><a href="/#all">All articles</a><a href="/#about">About</a><a href="/#contact">Contact</a></div>
 </div><p class="fine">© ${new Date().getFullYear()} Veleta Finance. Content is for education only and is not investment advice.</p></div></footer>
@@ -629,6 +629,7 @@ function toolPages(rows) {
 <p class="kicker">Free tool</p>
 <h1>Finance CV checker</h1>
 <p class="dek">Check your CV against what UK banks, asset managers and trading firms look for in spring week and internship applications. It takes ten seconds and runs in your browser: your CV is never uploaded or stored.</p>
+<p class="small">Starting from scratch? Get the <a href="/cv-template/">free finance CV template</a>.</p>
 <div class="cvin">
 <label class="cvfile">Upload a PDF or text file<input id="cvfile" type="file" accept=".pdf,.txt,.md"></label>
 <span class="muted small">or paste the text below</span>
@@ -653,6 +654,59 @@ function toolPages(rows) {
   write('cv-checker/index.html', page({ title: 'Free finance CV checker for spring weeks and internships | Veleta Finance', desc: 'Check your CV against what UK banks and finance firms look for: one page, grades, numbers, action verbs and finance interest. Free, instant and private.', url: '/cv-checker/', body: cvBody,
     ld: [crumbLd([['Careers', '/#careers'], ['CV checker', '/cv-checker/']]), { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Veleta Finance CV checker', url: SITE + '/cv-checker/', applicationCategory: 'BusinessApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'GBP' } }] }));
 
+  /* CV template */
+  {
+    urls.push('/cv-template/');
+    const tfaq = [
+      ['Should a finance CV be one page?', 'Yes. UK banks and investment firms expect one page from students and graduates, and recruiters often spend under a minute on each CV. If yours runs over, cut older or less relevant detail rather than shrinking the font.'],
+      ['Should I put A-level grades on my CV?', 'Yes. Most UK finance firms screen on academic results, so list your degree grade or predicted grade and your A-levels (or equivalent) with grades.'],
+      ['Should I include a photo on a UK CV?', 'No. UK CVs leave out photos, date of birth, nationality and marital status. Just your name, phone, email, location and LinkedIn.'],
+      ['What if I have no finance experience?', 'Use a Projects section. A stock pitch, a valuation of a listed company or a simple Python backtest shows interest and skill, and first-year students can do all three on their own.'],
+      ['Can I use this template in Google Docs?', 'Yes. Upload the Word file to Google Drive and open it with Google Docs, or open it in Word, Pages or LibreOffice. It uses Times New Roman, which every program has.'],
+      ['Is the template free?', 'Yes, completely free. Enter your email to get the download and occasional emails when spring weeks and internships open. You can unsubscribe any time.']
+    ];
+    const tb = `<div class="wrap narrow">
+<nav class="crumbs"><a href="/#careers">Careers</a> / CV template</nav>
+<p class="kicker">Free download</p>
+<h1>Finance CV template for spring weeks and internships (UK)</h1>
+<p class="dek">A free one-page CV template in the plain format UK banks, asset managers and trading firms expect, with worked examples for every section. Word format, works in Google Docs.</p>
+<div class="cvtpl">
+<img src="/assets/dl/cv-template-preview.jpg" width="900" height="1273" alt="Preview of the Veleta Finance one-page CV template with Education, Experience, Projects and Skills sections" loading="eager">
+<div class="cvget">
+<section class="nlbox nlalert" id="cvget" aria-label="Get the CV template"><h2>Get the free template</h2><p>Enter your email and the download appears straight away. We will also email you when spring weeks and internships open. Unsubscribe any time.</p>
+<form class="nlf" novalidate data-w="cv-template" data-ok="Done. Your download is ready below."><label class="vh" for="cvtem">Email address</label><input id="cvtem" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Get the template</button></form><p class="st" role="status" aria-live="polite"></p>
+<div id="cvdl" hidden><a class="btn" href="/assets/dl/veleta-finance-cv-template.docx" download data-dl="docx">Download Word file</a> <a class="btn ghost" href="/assets/dl/veleta-finance-cv-template.pdf" download data-dl="pdf">PDF example</a></div></section>
+<ul class="cvfeat"><li>One page, A4, Times New Roman 11pt</li><li>Education, Experience, Projects, Skills</li><li>Example bullets with real numbers</li><li>Passes screening software: no tables, columns or graphics</li></ul>
+<p class="small">Already written yours? Run it through the <a href="/cv-checker/">free CV checker</a>.</p>
+</div></div>
+<div class="prose">
+<h2>How to fill in each section</h2>
+<h3>Header</h3>
+<p>Your name, then one line with location, phone, email and LinkedIn. Nothing else: no photo, no date of birth, no “Curriculum Vitae” heading.</p>
+<h3>Education</h3>
+<p>Put education first while you are a student. Give your degree, expected or current grade, and a few relevant modules with marks if they are strong. Add A-levels or equivalent with grades. Scholarships and prizes go here too.</p>
+<h3>Experience</h3>
+<p>Newest first. Part-time and non-finance jobs count: recruiters want to see responsibility and results. Write two or three bullets per role, each starting with a verb and ending with a number or outcome.</p>
+<table class="facts"><tr><th>Weak</th><th>Strong</th></tr>
+<tr><td>Responsible for helping customers</td><td>Handled 150+ customers a week and trained 4 new starters</td></tr>
+<tr><td>Did research on companies</td><td>Built a comparable companies analysis of 12 listed UK software firms</td></tr>
+<tr><td>Worked on Excel spreadsheets</td><td>Cut a weekly report from 3 hours to 45 minutes by rebuilding it in Excel</td></tr></table>
+<h3>Projects</h3>
+<p>This is where students without finance experience stand out. Three projects you can do alone: a valuation of a listed company with a short investment note, a stock pitch through your university’s investment society, and a simple backtest in Python or Excel. Give each a title, date, the tools you used and one or two results.</p>
+<h3>Skills and interests</h3>
+<p>Be specific: “Excel (lookups, pivot tables, three-statement models)” beats “good with Excel”. Add languages with levels, certifications such as Bloomberg Market Concepts, and two or three real interests. Interviewers often ask about them, so only list what you can talk about.</p>
+<h2>Before you send it</h2>
+<ul><li>Check it fits on one page and saves as a PDF cleanly.</li><li>Use UK spelling and the same date format throughout.</li><li>Read every number and name twice: small errors are the most common reason CVs get rejected.</li><li>Run it through the <a href="/cv-checker/">CV checker</a>, then see which <a href="/spring-weeks/">spring weeks</a> and <a href="/summer-internships/">summer internships</a> are open.</li></ul>
+</div>
+${faqHtml(tfaq)}
+<div class="cta"><a class="btn" href="/practice/starter/">Next: free online test practice</a><a class="btn ghost" href="/cv-checker/">Check your CV</a></div>
+</div>
+<script>(function(){var f=document.querySelector('#cvget .nlf'),d=document.getElementById('cvdl');try{if(localStorage.getItem('veleta_cvt')){d.hidden=false;}}catch(e){}
+f.addEventListener('submit',function(){var v=f.querySelector('input').value.trim();if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(v))return;setTimeout(function(){d.hidden=false;try{localStorage.setItem('veleta_cvt','1')}catch(e){}},400)});
+d.addEventListener('click',function(e){var a=e.target.closest('[data-dl]');if(a&&window.vt)window.vt('cv_template_dl',a.getAttribute('data-dl'))});})();</script>`;
+    write('cv-template/index.html', page({ title: 'Free finance CV template (UK) for spring weeks and internships | Veleta Finance', desc: 'Free one-page finance CV template in the format UK banks and investment firms expect, with example bullets, a Projects section and tips for every section. Word file, works in Google Docs.', url: '/cv-template/', body: tb, img: 'assets/og/cv-template.jpg',
+      ld: [faqLd(tfaq), crumbLd([['Careers', '/#careers'], ['CV template', '/cv-template/']]), { '@context': 'https://schema.org', '@type': 'DigitalDocument', name: 'Veleta Finance CV template', url: SITE + '/cv-template/', encodingFormat: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', isAccessibleForFree: true, inLanguage: 'en-GB', publisher: { '@type': 'Organization', name: 'Veleta Finance' } }] }));
+  }
   /* comparison pages */
   const POP = ['Goldman Sachs', 'J.P. Morgan', 'Morgan Stanley', 'Barclays', 'Citi', 'BofA Securities', 'Bank of America', 'UBS', 'Deutsche Bank', 'HSBC', 'Lazard', 'Evercore', 'Rothschild & Co', 'Centerview Partners', 'PJT Partners', 'Jane Street', 'Citadel', 'Citadel Securities', 'Optiver', 'IMC', 'Jump Trading', 'DRW', 'Hudson River Trading', 'Five Rings', 'D.E. Shaw', 'Point72', 'Millennium', 'BlackRock', 'Fidelity International', 'Schroders', 'Nomura', 'BNP Paribas', 'RBC Capital Markets', 'Jefferies', 'Houlihan Lokey', 'Moelis & Company', 'Perella Weinberg'];
   const have = new Set(rows.map(r => r.x.f));

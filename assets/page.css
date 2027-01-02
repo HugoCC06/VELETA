@@ -170,3 +170,7 @@ dl.qa{margin:0 0 1.6rem}dl.qa dt{font-weight:600;margin-top:.9rem}dl.qa dd{margi
 .oasec td{color:var(--soft,#666)}
 
 .nlbox.nlalert{margin:1.2rem 0;padding:16px 18px}.nlbox.nlalert h2{font-size:19px}
+.seenbar{position:fixed;right:16px;bottom:16px;z-index:50;max-width:360px;background:var(--bg);border:1px solid var(--rule,#d8d4cc);padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.12);font-size:15px}
+.seenbar b{display:block;padding-right:22px;font-size:16px}.seenbar p{margin:.35rem 0 .6rem}.seenbar .nlf{display:flex;gap:6px}.seenbar .nlf input{flex:1;min-width:0}
+.seenx{position:absolute;top:6px;right:8px;border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:inherit}
+@media(max-width:600px){.seenbar{left:10px;right:10px;bottom:10px;max-width:none}}

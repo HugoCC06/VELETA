@@ -87,7 +87,7 @@ function page({ title, desc, url, body, type = 'website', ld = [], img = '' }) {
 <link rel="stylesheet" href="/assets/page.css">
 <link rel="stylesheet" href="/assets/v2.css">
 ${[ORG_LD].concat(ld).map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
-<script defer src='/assets/t.js'></script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script></head>
+<script defer src='/assets/t.js'></script><script defer src='/assets/seen.js'></script><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ce3d54d99c8649e2a09f30cc41e08d18"}'></script></head>
 <body>
 <header class="mast"><div class="wrap mrow">
 <a class="logo" href="/" aria-label="Veleta Finance home"><span class="tab"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 22V6M5 9h14M14 9l5-3M5 9l3 3"/><circle cx="12" cy="4" r="1.6" fill="#fff" stroke="none"/></svg></span>Veleta<em>&nbsp;Finance</em></a>
@@ -191,7 +191,7 @@ ${soon.length ? `<h2 class="sub">Other ${x.p === 'summer' ? 'summer internships'
       img: `assets/og/p/${x.id}.jpg`,
       title: `${name}: opening date and deadline | Veleta Finance`,
       desc: `When the ${x.f} ${kind} ${ph.col === 'soon' ? 'opens' : 'opened'}, the closing date, who can apply and where to apply. Updated weekly.`,
-      url: `/internships/${x.id}/`, body
+      url: `/internships/${x.id}/`, body: body + `<div id="vprog" hidden data-id="${x.id}" data-f="${esc(x.f)}"></div>`
     }));
   }
   /* index page */
@@ -390,6 +390,7 @@ function firmPages(rows) {
 <h1>${esc(f)} internships and spring weeks in the UK</h1>
 <p class="dek">Every ${esc(f)} summer internship and spring week we track, with opening dates, deadlines and links to apply. ${nOpen ? `${nOpen} open now.` : nSoon ? `${nSoon} opening soon.` : 'All closed for this cycle.'}</p>
 <p class="answer"><b>Short answer:</b> ${esc(firmAnswer(f, r))}</p>
+<section class="nlbox nlalert" aria-label="Email alerts for ${esc(f)}"><h2>Get ${esc(f)} alerts</h2><p>One email when any ${esc(f)} spring week or internship opens, plus a reminder before it closes. Free, unsubscribe any time.</p><form class="nlf" novalidate data-w="firm:${firmSlug(f)}" data-ok="Done. We will email you when ${esc(f)} opens."><label class="vh" for="fa-${firmSlug(f)}">Email address</label><input id="fa-${firmSlug(f)}" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Alert me</button></form><p class="st" role="status" aria-live="polite"></p></section>
 ${groupList(r, 'open', 'Open now', byOpen)}
 ${groupList(r, 'soon', 'Opening soon', bySoon)}
 ${groupList(r, 'closed', 'Closed for this cycle', byNext)}
